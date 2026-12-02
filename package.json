@@ -1,0 +1,32 @@
+{
+  "name": "language-switcher",
+  "displayName": "Language Switcher",
+  "version": "0.1.0",
+  "description": "Detects the real language of a page and corrects its HTML lang attribute for Chrome Translate.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite -c vite.chrome.config.ts",
+    "build": "vite build -c vite.chrome.config.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "vue-tsc --noEmit",
+    "format": "prettier --write ."
+  },
+  "dependencies": {
+    "vue": "^3.5.28"
+  },
+  "devDependencies": {
+    "@crxjs/vite-plugin": "^2.3.0",
+    "@types/node": "^22.19.1",
+    "@vitejs/plugin-vue": "^6.0.4",
+    "chrome-types": "^0.1.415",
+    "jsdom": "^31.0.1",
+    "prettier": "^3.8.1",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.1",
+    "vite-plugin-zip-pack": "^1.2.4",
+    "vitest": "^5.1.1",
+    "vue-tsc": "^3.2.4"
+  }
+}
