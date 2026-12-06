@@ -120,7 +120,7 @@ async function refreshState(): Promise<void> {
 
   if (result.status === "unavailable") {
     errorMessage.value =
-      "Language Switcher can only inspect normal HTTP and HTTPS pages. Open a regular web page and try again."
+      "Correct Page Language can only inspect normal HTTP and HTTPS pages. Open a regular web page and try again."
     return
   }
 
@@ -209,7 +209,7 @@ onMounted(async () => {
   <main class="popup-shell stack">
     <header class="row space-between">
       <div>
-        <h1>Language Switcher</h1>
+        <h1>Correct Page Language</h1>
         <p class="muted">Fix the page language for Chrome Translate.</p>
       </div>
       <span

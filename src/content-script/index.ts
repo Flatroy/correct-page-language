@@ -339,7 +339,7 @@ chrome.runtime.onMessage.addListener((rawMessage, _sender, sendResponse) => {
   handleMessage(message)
     .then(sendResponse)
     .catch((error: unknown) => {
-      console.warn("Language Switcher: message handling failed", error)
+      console.warn("Correct Page Language: message handling failed", error)
       sendResponse(createSnapshot())
     })
 

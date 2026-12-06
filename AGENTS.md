@@ -1,4 +1,4 @@
-# Language Switcher agent notes
+# Correct Page Language agent notes
 
 ## Commands
 
@@ -8,6 +8,7 @@
 - `npm run typecheck` - run Vue and TypeScript checks.
 - `npm run build` - create `dist/chrome` and `dist/chrome-0.1.0.zip`.
 - `npm run format` - format files with Prettier.
+- `npm run store:assets` - create Chrome Web Store screenshots in `store/assets`.
 
 ## Manual browser check
 

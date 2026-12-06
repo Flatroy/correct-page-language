@@ -90,7 +90,7 @@ onMounted(async () => {
 <template>
   <main class="options-shell stack">
     <header>
-      <h1>Language Switcher Options</h1>
+      <h1>Correct Page Language Options</h1>
       <p class="muted">
         Control automatic detection and the language corrections stored for each
         site.

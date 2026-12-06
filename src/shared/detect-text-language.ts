@@ -25,7 +25,10 @@ export async function detectTextLanguage(
     const detection = await chrome.i18n.detectLanguage(text)
     return normalizeChromeDetection(detection)
   } catch (error) {
-    console.warn("Language Switcher: Chrome language detection failed", error)
+    console.warn(
+      "Correct Page Language: Chrome language detection failed",
+      error,
+    )
     return createUnavailableDetection()
   }
 }
