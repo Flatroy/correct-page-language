@@ -1,0 +1,286 @@
+{
+  "extensionName": {
+    "message": "Correctie van de paginataal",
+    "description": "Extension name shown in Chrome and the Chrome Web Store."
+  },
+  "extensionDescription": {
+    "message": "Corrigeert onjuiste metagegevens over de paginataal, zodat Chrome Translate de juiste brontaal gebruikt.",
+    "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  },
+  "popupTagline": {
+    "message": "Corrigeer de paginataal die door Chrome Translate wordt gebruikt.",
+    "description": "Short explanation below the popup title."
+  },
+  "statusActive": {
+    "message": "Actief",
+    "description": "Badge shown when a language correction is active."
+  },
+  "statusWatching": {
+    "message": "Geen correctie",
+    "description": "Badge shown when no language correction is active."
+  },
+  "statusLoading": {
+    "message": "De taal van de pagina wordt gelezen…",
+    "description": "Loading message in the popup."
+  },
+  "errorUnsupportedPage": {
+    "message": "Deze extensie kan alleen normale HTTP- en HTTPS-pagina's controleren. Open een gewone webpagina en probeer het opnieuw.",
+    "description": "Popup error for browser pages and unsupported URLs."
+  },
+  "errorContentScriptUnavailable": {
+    "message": "Het script voor de pagina-inhoud is niet beschikbaar. Laad de pagina opnieuw en probeer het nog eens.",
+    "description": "Popup error when the content script cannot be reached."
+  },
+  "statusReloadPrompt": {
+    "message": "Klaar. Laad de pagina opnieuw als Chrome de vertaalprompt al heeft geopend.",
+    "description": "Success message after changing page language state."
+  },
+  "statusSettingsSaved": {
+    "message": "Instellingen opgeslagen.",
+    "description": "Success message after saving settings."
+  },
+  "errorSettingsSave": {
+    "message": "Instellingen konden niet worden opgeslagen.",
+    "description": "Error message when settings cannot be saved."
+  },
+  "errorInvalidLanguageTag": {
+    "message": "Kies een taal of voer een geldige BCP 47-taalcode in.",
+    "description": "Validation error for the manual language override."
+  },
+  "buttonDetectAgain": {
+    "message": "Opnieuw detecteren",
+    "description": "Button that runs language detection again."
+  },
+  "labelDeclared": {
+    "message": "Gedefinieerd",
+    "description": "Label for the language declared by the page."
+  },
+  "labelCurrentLanguage": {
+    "message": "Huidige taal",
+    "description": "Label for the current HTML lang attribute."
+  },
+  "labelDetected": {
+    "message": "Gedetecteerd",
+    "description": "Label for the detected page language."
+  },
+  "labelCorrection": {
+    "message": "Correctie",
+    "description": "Label for the active correction decision."
+  },
+  "detectionSummary": {
+    "message": "$1 · $2% · $3",
+    "description": "Detected language summary. $1 is the language label, $2 is the confidence percentage, and $3 is the reliability label."
+  },
+  "detectionReliable": {
+    "message": "betrouwbaar",
+    "description": "Reliability label for a confident detection."
+  },
+  "detectionLowConfidence": {
+    "message": "laag vertrouwen",
+    "description": "Reliability label for a weak detection."
+  },
+  "detectionNoVisibleText": {
+    "message": "Er is geen zichtbare tekst gevonden",
+    "description": "Detection state when the page has no usable visible text."
+  },
+  "detectionUndetermined": {
+    "message": "Chrome kon dit niet vaststellen",
+    "description": "Detection state when Chrome cannot determine the language."
+  },
+  "detectionNotRun": {
+    "message": "De detectie is nog niet uitgevoerd",
+    "description": "Detection state before detection starts."
+  },
+  "detectionUnavailable": {
+    "message": "Detectie niet beschikbaar",
+    "description": "Detection state when detection is unavailable."
+  },
+  "correctionManualOverride": {
+    "message": "Handmatige taalovername: $1",
+    "description": "Correction state for a manual override. $1 is the language label."
+  },
+  "correctionRemembered": {
+    "message": "Opgeslagen correctie: $1",
+    "description": "Correction state for a remembered correction. $1 is the language label."
+  },
+  "correctionDetected": {
+    "message": "Gedetecteerde correctie: $1",
+    "description": "Correction state for an automatic correction. $1 is the language label."
+  },
+  "correctionAlreadyCorrect": {
+    "message": "De opgegeven taal komt al overeen met de pagina",
+    "description": "Correction state when no change is needed."
+  },
+  "correctionExtensionDisabled": {
+    "message": "De extensie is uitgeschakeld",
+    "description": "Correction state when the extension is disabled."
+  },
+  "correctionAutomaticDisabled": {
+    "message": "Automatische detectie is uitgeschakeld",
+    "description": "Correction state when automatic detection is disabled."
+  },
+  "correctionLowConfidence": {
+    "message": "De betrouwbaarheid van de detectie ligt onder de drempelwaarde",
+    "description": "Correction state when detection confidence is too low."
+  },
+  "correctionNone": {
+    "message": "Er is geen correctie actief",
+    "description": "Correction state when no correction is active."
+  },
+  "labelEnableCorrection": {
+    "message": "Taalcorrectie inschakelen",
+    "description": "Checkbox label for enabling the extension."
+  },
+  "labelAutomaticDetection": {
+    "message": "De taal van de pagina automatisch detecteren",
+    "description": "Checkbox label for automatic detection."
+  },
+  "labelManualOverrideSite": {
+    "message": "Handmatige overschrijving voor deze site",
+    "description": "Label for the manual site override language selector."
+  },
+  "optionChooseLanguage": {
+    "message": "Kies een taal",
+    "description": "Placeholder option in the language selector."
+  },
+  "labelCustomLanguageTag": {
+    "message": "Aangepaste taaltag",
+    "description": "Label for the custom BCP 47 language tag field."
+  },
+  "placeholderCustomLanguageTag": {
+    "message": "Voorbeeld: fr, uk, zh-CN",
+    "description": "Placeholder examples for the custom language tag field."
+  },
+  "helpCustomLanguageTag": {
+    "message": "Een aangepaste tag vervangt de waarde van het select-veld wanneer deze wordt ingevuld.",
+    "description": "Help text for the custom language tag field."
+  },
+  "buttonSaveOverride": {
+    "message": "Taaloverschrijving opslaan",
+    "description": "Button that saves a manual language override."
+  },
+  "buttonUseDetected": {
+    "message": "Gebruik de gedetecteerde taal",
+    "description": "Button that uses the detected language as the manual override."
+  },
+  "buttonClear": {
+    "message": "Overschrijving wissen",
+    "description": "Button that clears the manual override."
+  },
+  "footerLocalDetection": {
+    "message": "De detectie vindt lokaal plaats in Chrome.",
+    "description": "Privacy note in the popup footer."
+  },
+  "buttonOptions": {
+    "message": "Opties",
+    "description": "Button that opens the options page."
+  },
+  "ariaCurrentPageStatus": {
+    "message": "Taalstatus van de huidige pagina",
+    "description": "Accessible label for the popup status section."
+  },
+  "ariaAutomaticSettings": {
+    "message": "Instellingen voor automatische correctie",
+    "description": "Accessible label for the popup settings section."
+  },
+  "ariaManualOverride": {
+    "message": "Handmatige taalovername",
+    "description": "Accessible label for the popup manual override section."
+  },
+  "optionsTitle": {
+    "message": "Opties voor taalcorrectie van pagina's",
+    "description": "Options page title and heading."
+  },
+  "optionsIntro": {
+    "message": "Beheer de automatische detectie en de taalcorrecties die voor elke site zijn opgeslagen.",
+    "description": "Introduction on the options page."
+  },
+  "optionsLoading": {
+    "message": "Instellingen worden geladen…",
+    "description": "Loading message on the options page."
+  },
+  "headingGeneral": {
+    "message": "Algemeen",
+    "description": "Heading for general settings."
+  },
+  "labelRememberDetected": {
+    "message": "Onthoud betrouwbare automatische correcties per website",
+    "description": "Checkbox label for remembering confident automatic corrections."
+  },
+  "labelMinimumConfidence": {
+    "message": "Minimale betrouwbaarheid bij detectie: $1%",
+    "description": "Label for the confidence threshold. $1 is the percentage number."
+  },
+  "helpMinimumConfidence": {
+    "message": "Hogere waarden verminderen het aantal onterechte correcties. De waarde is het percentage dat door de lokale detector van Chrome wordt gerapporteerd.",
+    "description": "Help text for the confidence threshold."
+  },
+  "headingManualOverrides": {
+    "message": "Handmatige overschrijvingen",
+    "description": "Heading for manual site overrides."
+  },
+  "emptyManualOverrides": {
+    "message": "Geen handmatige overschrijvingen. Gebruik de pop-up van de extensie op een website om er een toe te voegen.",
+    "description": "Empty state for manual overrides."
+  },
+  "tableSite": {
+    "message": "Website",
+    "description": "Table header for a site host name."
+  },
+  "tableLanguage": {
+    "message": "Taal",
+    "description": "Table header for a language."
+  },
+  "tableUpdated": {
+    "message": "Bijgewerkt",
+    "description": "Table header for an update time."
+  },
+  "buttonRemove": {
+    "message": "Verwijderen",
+    "description": "Button that removes one saved entry."
+  },
+  "headingRememberedCorrections": {
+    "message": "Opgeslagen automatische correcties",
+    "description": "Heading for remembered automatic corrections."
+  },
+  "buttonClearAll": {
+    "message": "Alles wissen",
+    "description": "Button that clears all remembered corrections."
+  },
+  "emptyRememberedCorrections": {
+    "message": "Er worden nog geen automatische correcties onthouden.",
+    "description": "Empty state for remembered corrections."
+  },
+  "tableCorrection": {
+    "message": "Correctie",
+    "description": "Table header for a corrected language."
+  },
+  "tableDeclared": {
+    "message": "Gedefinieerd",
+    "description": "Table header for the declared page language."
+  },
+  "confirmClearRemembered": {
+    "message": "Alle opgeslagen automatische taalcorrecties verwijderen?",
+    "description": "Confirmation before clearing all remembered corrections."
+  },
+  "statusRemovedOverride": {
+    "message": "De overschrijving voor $1 is verwijderd.",
+    "description": "Status after removing a manual override. $1 is the site host name."
+  },
+  "statusRemovedRemembered": {
+    "message": "De opgeslagen taal voor $1 is verwijderd.",
+    "description": "Status after removing a remembered correction. $1 is the site host name."
+  },
+  "statusClearedRemembered": {
+    "message": "Opgeslagen taalcorrecties zijn verwijderd.",
+    "description": "Status after clearing all remembered corrections."
+  },
+  "timestampUnknown": {
+    "message": "Onbekend",
+    "description": "Empty-state label for a missing timestamp."
+  },
+  "languageNotSet": {
+    "message": "Niet ingesteld",
+    "description": "Empty-state label for a missing language tag."
+  }
+}

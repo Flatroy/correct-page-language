@@ -1,0 +1,286 @@
+{
+  "extensionName": {
+    "message": "Oldalnyelv-javítás",
+    "description": "Extension name shown in Chrome and the Chrome Web Store."
+  },
+  "extensionDescription": {
+    "message": "Kijavítja a hibás oldalnyelvi metaadatokat, így a Chrome Translate a megfelelő forrásnyelvet használja.",
+    "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  },
+  "popupTagline": {
+    "message": "Javítsa ki a Chrome Translate által használt oldalnyelvet.",
+    "description": "Short explanation below the popup title."
+  },
+  "statusActive": {
+    "message": "Aktív",
+    "description": "Badge shown when a language correction is active."
+  },
+  "statusWatching": {
+    "message": "Nincs javítás",
+    "description": "Badge shown when no language correction is active."
+  },
+  "statusLoading": {
+    "message": "Az oldal nyelvének olvasása…",
+    "description": "Loading message in the popup."
+  },
+  "errorUnsupportedPage": {
+    "message": "Ez a kiterjesztés csak normál HTTP- és HTTPS-oldalakat tud ellenőrizni. Nyisson meg egy szokásos weboldalt, és próbálja meg újra.",
+    "description": "Popup error for browser pages and unsupported URLs."
+  },
+  "errorContentScriptUnavailable": {
+    "message": "Az oldal tartalmi szkriptje nem érhető el. Töltsd be újra az oldalt, majd próbáld meg újra.",
+    "description": "Popup error when the content script cannot be reached."
+  },
+  "statusReloadPrompt": {
+    "message": "Kész. Töltsd be újra az oldalt, ha a Chrome már megnyitotta a fordítási ablakot.",
+    "description": "Success message after changing page language state."
+  },
+  "statusSettingsSaved": {
+    "message": "A beállítások el lettek mentve.",
+    "description": "Success message after saving settings."
+  },
+  "errorSettingsSave": {
+    "message": "A beállítások mentése nem sikerült.",
+    "description": "Error message when settings cannot be saved."
+  },
+  "errorInvalidLanguageTag": {
+    "message": "Válasszon ki egy nyelvet, vagy írjon be egy érvényes BCP 47 nyelvi kódot.",
+    "description": "Validation error for the manual language override."
+  },
+  "buttonDetectAgain": {
+    "message": "Újra felismerés",
+    "description": "Button that runs language detection again."
+  },
+  "labelDeclared": {
+    "message": "Megadva",
+    "description": "Label for the language declared by the page."
+  },
+  "labelCurrentLanguage": {
+    "message": "Jelenlegi nyelv",
+    "description": "Label for the current HTML lang attribute."
+  },
+  "labelDetected": {
+    "message": "Észlelve",
+    "description": "Label for the detected page language."
+  },
+  "labelCorrection": {
+    "message": "Javítás",
+    "description": "Label for the active correction decision."
+  },
+  "detectionSummary": {
+    "message": "$1 · $2% · $3",
+    "description": "Detected language summary. $1 is the language label, $2 is the confidence percentage, and $3 is the reliability label."
+  },
+  "detectionReliable": {
+    "message": "megbízható",
+    "description": "Reliability label for a confident detection."
+  },
+  "detectionLowConfidence": {
+    "message": "alacsony bizalom",
+    "description": "Reliability label for a weak detection."
+  },
+  "detectionNoVisibleText": {
+    "message": "Nem talált látható szöveget",
+    "description": "Detection state when the page has no usable visible text."
+  },
+  "detectionUndetermined": {
+    "message": "A Chrome nem tudta meghatározni",
+    "description": "Detection state when Chrome cannot determine the language."
+  },
+  "detectionNotRun": {
+    "message": "Az észlelés még nem futott le",
+    "description": "Detection state before detection starts."
+  },
+  "detectionUnavailable": {
+    "message": "Az észlelés nem elérhető",
+    "description": "Detection state when detection is unavailable."
+  },
+  "correctionManualOverride": {
+    "message": "Kézi nyelvfelülírás: $1",
+    "description": "Correction state for a manual override. $1 is the language label."
+  },
+  "correctionRemembered": {
+    "message": "Emlékezetben tartott javítás: $1",
+    "description": "Correction state for a remembered correction. $1 is the language label."
+  },
+  "correctionDetected": {
+    "message": "Észlelt javítás: $1",
+    "description": "Correction state for an automatic correction. $1 is the language label."
+  },
+  "correctionAlreadyCorrect": {
+    "message": "A megadott nyelv már megegyezik az oldal nyelvével",
+    "description": "Correction state when no change is needed."
+  },
+  "correctionExtensionDisabled": {
+    "message": "A kiterjesztés le van tiltva",
+    "description": "Correction state when the extension is disabled."
+  },
+  "correctionAutomaticDisabled": {
+    "message": "Az automatikus felismerés le van tiltva",
+    "description": "Correction state when automatic detection is disabled."
+  },
+  "correctionLowConfidence": {
+    "message": "Az észlelés megbízhatósága a küszöbérték alatt van",
+    "description": "Correction state when detection confidence is too low."
+  },
+  "correctionNone": {
+    "message": "Nincs aktív javítás",
+    "description": "Correction state when no correction is active."
+  },
+  "labelEnableCorrection": {
+    "message": "Nyelvi javítás engedélyezése",
+    "description": "Checkbox label for enabling the extension."
+  },
+  "labelAutomaticDetection": {
+    "message": "Az oldal nyelvének automatikus felismerése",
+    "description": "Checkbox label for automatic detection."
+  },
+  "labelManualOverrideSite": {
+    "message": "Kézi felülírás ehhez a webhelyhez",
+    "description": "Label for the manual site override language selector."
+  },
+  "optionChooseLanguage": {
+    "message": "Válasszon nyelvet",
+    "description": "Placeholder option in the language selector."
+  },
+  "labelCustomLanguageTag": {
+    "message": "Egyéni nyelvi címke",
+    "description": "Label for the custom BCP 47 language tag field."
+  },
+  "placeholderCustomLanguageTag": {
+    "message": "Példa: fr, uk, zh-CN",
+    "description": "Placeholder examples for the custom language tag field."
+  },
+  "helpCustomLanguageTag": {
+    "message": "Egy egyéni címke helyettesíti a select elem értékét, amikor azt kitöltik.",
+    "description": "Help text for the custom language tag field."
+  },
+  "buttonSaveOverride": {
+    "message": "Nyelvi felülírás mentése",
+    "description": "Button that saves a manual language override."
+  },
+  "buttonUseDetected": {
+    "message": "Az észlelt nyelv használata",
+    "description": "Button that uses the detected language as the manual override."
+  },
+  "buttonClear": {
+    "message": "Felülírás törlése",
+    "description": "Button that clears the manual override."
+  },
+  "footerLocalDetection": {
+    "message": "Az észlelés helyileg, a Chrome-ban történik.",
+    "description": "Privacy note in the popup footer."
+  },
+  "buttonOptions": {
+    "message": "Beállítások",
+    "description": "Button that opens the options page."
+  },
+  "ariaCurrentPageStatus": {
+    "message": "Az aktuális oldal nyelvi állapota",
+    "description": "Accessible label for the popup status section."
+  },
+  "ariaAutomaticSettings": {
+    "message": "Automatikus javítási beállítások",
+    "description": "Accessible label for the popup settings section."
+  },
+  "ariaManualOverride": {
+    "message": "Kézi nyelvi felülírás",
+    "description": "Accessible label for the popup manual override section."
+  },
+  "optionsTitle": {
+    "message": "Az oldal nyelvi javításának beállításai",
+    "description": "Options page title and heading."
+  },
+  "optionsIntro": {
+    "message": "Irányítsa az automatikus felismerést és az egyes webhelyekhez tárolt nyelvi javításokat.",
+    "description": "Introduction on the options page."
+  },
+  "optionsLoading": {
+    "message": "Beállítások betöltése…",
+    "description": "Loading message on the options page."
+  },
+  "headingGeneral": {
+    "message": "Általános",
+    "description": "Heading for general settings."
+  },
+  "labelRememberDetected": {
+    "message": "Ne feledje: webhelyenkénti automatikus javítások",
+    "description": "Checkbox label for remembering confident automatic corrections."
+  },
+  "labelMinimumConfidence": {
+    "message": "Minimális felismerési bizonyosság: $1%",
+    "description": "Label for the confidence threshold. $1 is the percentage number."
+  },
+  "helpMinimumConfidence": {
+    "message": "A magasabb értékek csökkentik a téves javítások számát. Az érték a Chrome helyi detektor által jelzett százalékos arány.",
+    "description": "Help text for the confidence threshold."
+  },
+  "headingManualOverrides": {
+    "message": "Kézi felülírások",
+    "description": "Heading for manual site overrides."
+  },
+  "emptyManualOverrides": {
+    "message": "Kézi felülírás nem lehetséges. Ha felülírást szeretne hozzáadni, használja a bővítmény felugró ablakát az adott webhelyen.",
+    "description": "Empty state for manual overrides."
+  },
+  "tableSite": {
+    "message": "Webhely",
+    "description": "Table header for a site host name."
+  },
+  "tableLanguage": {
+    "message": "Nyelv",
+    "description": "Table header for a language."
+  },
+  "tableUpdated": {
+    "message": "Frissítve",
+    "description": "Table header for an update time."
+  },
+  "buttonRemove": {
+    "message": "Eltávolítás",
+    "description": "Button that removes one saved entry."
+  },
+  "headingRememberedCorrections": {
+    "message": "Emlékezetbe vett automatikus javítások",
+    "description": "Heading for remembered automatic corrections."
+  },
+  "buttonClearAll": {
+    "message": "Összes törlése",
+    "description": "Button that clears all remembered corrections."
+  },
+  "emptyRememberedCorrections": {
+    "message": "Az automatikus javítások egyelőre nem kerülnek mentésre.",
+    "description": "Empty state for remembered corrections."
+  },
+  "tableCorrection": {
+    "message": "Javítás",
+    "description": "Table header for a corrected language."
+  },
+  "tableDeclared": {
+    "message": "Megadva",
+    "description": "Table header for the declared page language."
+  },
+  "confirmClearRemembered": {
+    "message": "Törölje az összes mentett automatikus nyelvi javítást?",
+    "description": "Confirmation before clearing all remembered corrections."
+  },
+  "statusRemovedOverride": {
+    "message": "Eltávolítottuk az $1 felülírását.",
+    "description": "Status after removing a manual override. $1 is the site host name."
+  },
+  "statusRemovedRemembered": {
+    "message": "Eltávolítottuk a $1 esetében tárolt nyelvet.",
+    "description": "Status after removing a remembered correction. $1 is the site host name."
+  },
+  "statusClearedRemembered": {
+    "message": "A korábban elmentett nyelvi javítások eltávolításra kerültek.",
+    "description": "Status after clearing all remembered corrections."
+  },
+  "timestampUnknown": {
+    "message": "Ismeretlen",
+    "description": "Empty-state label for a missing timestamp."
+  },
+  "languageNotSet": {
+    "message": "Nincs beállítva",
+    "description": "Empty-state label for a missing language tag."
+  }
+}

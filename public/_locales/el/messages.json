@@ -1,0 +1,286 @@
+{
+  "extensionName": {
+    "message": "Διόρθωση γλώσσας σελίδας",
+    "description": "Extension name shown in Chrome and the Chrome Web Store."
+  },
+  "extensionDescription": {
+    "message": "Διορθώνει τα λανθασμένα μεταδεδομένα γλώσσας της σελίδας, ώστε το Chrome Translate να χρησιμοποιεί τη σωστή γλώσσα προέλευσης.",
+    "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  },
+  "popupTagline": {
+    "message": "Διορθώστε τη γλώσσα της σελίδας που χρησιμοποιεί το Chrome Translate.",
+    "description": "Short explanation below the popup title."
+  },
+  "statusActive": {
+    "message": "Ενεργό",
+    "description": "Badge shown when a language correction is active."
+  },
+  "statusWatching": {
+    "message": "Χωρίς διόρθωση",
+    "description": "Badge shown when no language correction is active."
+  },
+  "statusLoading": {
+    "message": "Ανάγνωση γλώσσας σελίδας…",
+    "description": "Loading message in the popup."
+  },
+  "errorUnsupportedPage": {
+    "message": "Αυτή η επέκταση μπορεί να ελέγξει μόνο κανονικές σελίδες HTTP και HTTPS. Ανοίξτε μια κανονική ιστοσελίδα και δοκιμάστε ξανά.",
+    "description": "Popup error for browser pages and unsupported URLs."
+  },
+  "errorContentScriptUnavailable": {
+    "message": "Το σενάριο περιεχομένου της σελίδας δεν είναι διαθέσιμο. Ανανεώστε τη σελίδα και δοκιμάστε ξανά.",
+    "description": "Popup error when the content script cannot be reached."
+  },
+  "statusReloadPrompt": {
+    "message": "Έγινε. Ανανεώστε τη σελίδα αν το Chrome έχει ήδη ανοίξει το παράθυρο με το ερώτημα για μετάφραση.",
+    "description": "Success message after changing page language state."
+  },
+  "statusSettingsSaved": {
+    "message": "Οι ρυθμίσεις αποθηκεύτηκαν.",
+    "description": "Success message after saving settings."
+  },
+  "errorSettingsSave": {
+    "message": "Δεν ήταν δυνατή η αποθήκευση των ρυθμίσεων.",
+    "description": "Error message when settings cannot be saved."
+  },
+  "errorInvalidLanguageTag": {
+    "message": "Επιλέξτε μια γλώσσα ή εισαγάγετε μια έγκυρη ετικέτα γλώσσας BCP 47.",
+    "description": "Validation error for the manual language override."
+  },
+  "buttonDetectAgain": {
+    "message": "Επανέλεγχος",
+    "description": "Button that runs language detection again."
+  },
+  "labelDeclared": {
+    "message": "Δηλωμένα",
+    "description": "Label for the language declared by the page."
+  },
+  "labelCurrentLanguage": {
+    "message": "Τρέχουσα γλώσσα",
+    "description": "Label for the current HTML lang attribute."
+  },
+  "labelDetected": {
+    "message": "Εντοπίστηκε",
+    "description": "Label for the detected page language."
+  },
+  "labelCorrection": {
+    "message": "Διόρθωση",
+    "description": "Label for the active correction decision."
+  },
+  "detectionSummary": {
+    "message": "$1 · $2% · $3",
+    "description": "Detected language summary. $1 is the language label, $2 is the confidence percentage, and $3 is the reliability label."
+  },
+  "detectionReliable": {
+    "message": "αξιόπιστο",
+    "description": "Reliability label for a confident detection."
+  },
+  "detectionLowConfidence": {
+    "message": "χαμηλή βεβαιότητα",
+    "description": "Reliability label for a weak detection."
+  },
+  "detectionNoVisibleText": {
+    "message": "Δεν βρέθηκε ορατό κείμενο",
+    "description": "Detection state when the page has no usable visible text."
+  },
+  "detectionUndetermined": {
+    "message": "Το Chrome δεν μπόρεσε να το προσδιορίσει",
+    "description": "Detection state when Chrome cannot determine the language."
+  },
+  "detectionNotRun": {
+    "message": "Η ανίχνευση δεν έχει εκτελεστεί ακόμα",
+    "description": "Detection state before detection starts."
+  },
+  "detectionUnavailable": {
+    "message": "Η ανίχνευση δεν είναι διαθέσιμη",
+    "description": "Detection state when detection is unavailable."
+  },
+  "correctionManualOverride": {
+    "message": "Χειροκίνητη παράκαμψη γλώσσας: $1",
+    "description": "Correction state for a manual override. $1 is the language label."
+  },
+  "correctionRemembered": {
+    "message": "Αποθηκευμένη διόρθωση: $1",
+    "description": "Correction state for a remembered correction. $1 is the language label."
+  },
+  "correctionDetected": {
+    "message": "Εντοπισμένη διόρθωση: $1",
+    "description": "Correction state for an automatic correction. $1 is the language label."
+  },
+  "correctionAlreadyCorrect": {
+    "message": "Η δηλωμένη γλώσσα ταιριάζει ήδη με τη σελίδα",
+    "description": "Correction state when no change is needed."
+  },
+  "correctionExtensionDisabled": {
+    "message": "Η επέκταση είναι απενεργοποιημένη",
+    "description": "Correction state when the extension is disabled."
+  },
+  "correctionAutomaticDisabled": {
+    "message": "Η αυτόματη ανίχνευση είναι απενεργοποιημένη",
+    "description": "Correction state when automatic detection is disabled."
+  },
+  "correctionLowConfidence": {
+    "message": "Ο βαθμός εμπιστοσύνης της ανίχνευσης είναι κάτω από το κατώφλι",
+    "description": "Correction state when detection confidence is too low."
+  },
+  "correctionNone": {
+    "message": "Δεν υπάρχει ενεργή διόρθωση",
+    "description": "Correction state when no correction is active."
+  },
+  "labelEnableCorrection": {
+    "message": "Ενεργοποίηση διόρθωσης γλώσσας",
+    "description": "Checkbox label for enabling the extension."
+  },
+  "labelAutomaticDetection": {
+    "message": "Αυτόματη ανίχνευση της γλώσσας της σελίδας",
+    "description": "Checkbox label for automatic detection."
+  },
+  "labelManualOverrideSite": {
+    "message": "Χειροκίνητη παράκαμψη για αυτόν τον ιστότοπο",
+    "description": "Label for the manual site override language selector."
+  },
+  "optionChooseLanguage": {
+    "message": "Επιλέξτε μια γλώσσα",
+    "description": "Placeholder option in the language selector."
+  },
+  "labelCustomLanguageTag": {
+    "message": "Προσαρμοσμένη ετικέτα γλώσσας",
+    "description": "Label for the custom BCP 47 language tag field."
+  },
+  "placeholderCustomLanguageTag": {
+    "message": "Παράδειγμα: fr, uk, zh-CN",
+    "description": "Placeholder examples for the custom language tag field."
+  },
+  "helpCustomLanguageTag": {
+    "message": "Μια προσαρμοσμένη ετικέτα αντικαθιστά την τιμή επιλογής όταν συμπληρωθεί.",
+    "description": "Help text for the custom language tag field."
+  },
+  "buttonSaveOverride": {
+    "message": "Αποθήκευση παράκαμψης γλώσσας",
+    "description": "Button that saves a manual language override."
+  },
+  "buttonUseDetected": {
+    "message": "Χρησιμοποιήστε την ανιχνευθείσα γλώσσα",
+    "description": "Button that uses the detected language as the manual override."
+  },
+  "buttonClear": {
+    "message": "Εκκαθάριση παράκαμψης",
+    "description": "Button that clears the manual override."
+  },
+  "footerLocalDetection": {
+    "message": "Η ανίχνευση πραγματοποιείται τοπικά στο Chrome.",
+    "description": "Privacy note in the popup footer."
+  },
+  "buttonOptions": {
+    "message": "Επιλογές",
+    "description": "Button that opens the options page."
+  },
+  "ariaCurrentPageStatus": {
+    "message": "Κατάσταση γλώσσας της τρέχουσας σελίδας",
+    "description": "Accessible label for the popup status section."
+  },
+  "ariaAutomaticSettings": {
+    "message": "Ρυθμίσεις αυτόματης διόρθωσης",
+    "description": "Accessible label for the popup settings section."
+  },
+  "ariaManualOverride": {
+    "message": "Χειροκίνητη παράκαμψη γλώσσας",
+    "description": "Accessible label for the popup manual override section."
+  },
+  "optionsTitle": {
+    "message": "Επιλογές διόρθωσης γλώσσας σελίδας",
+    "description": "Options page title and heading."
+  },
+  "optionsIntro": {
+    "message": "Ελέγξτε την αυτόματη ανίχνευση και τις διορθώσεις γλώσσας που αποθηκεύονται για κάθε ιστότοπο.",
+    "description": "Introduction on the options page."
+  },
+  "optionsLoading": {
+    "message": "Φόρτωση ρυθμίσεων…",
+    "description": "Loading message on the options page."
+  },
+  "headingGeneral": {
+    "message": "Γενικά",
+    "description": "Heading for general settings."
+  },
+  "labelRememberDetected": {
+    "message": "Να θυμάστε τις αξιόπιστες αυτόματες διορθώσεις ανά ιστότοπο",
+    "description": "Checkbox label for remembering confident automatic corrections."
+  },
+  "labelMinimumConfidence": {
+    "message": "Ελάχιστο επίπεδο εμπιστοσύνης ανίχνευσης: $1%",
+    "description": "Label for the confidence threshold. $1 is the percentage number."
+  },
+  "helpMinimumConfidence": {
+    "message": "Οι υψηλότερες τιμές μειώνουν τις λανθασμένες διορθώσεις. Η τιμή είναι το ποσοστό που αναφέρει ο ανιχνευτής τοπικής γλώσσας του Chrome.",
+    "description": "Help text for the confidence threshold."
+  },
+  "headingManualOverrides": {
+    "message": "Χειροκίνητες αντικαταστάσεις",
+    "description": "Heading for manual site overrides."
+  },
+  "emptyManualOverrides": {
+    "message": "Δεν επιτρέπονται χειροκίνητες αντικαταστάσεις. Χρησιμοποιήστε το αναδυόμενο παράθυρο της επέκτασης σε έναν ιστότοπο για να προσθέσετε μία.",
+    "description": "Empty state for manual overrides."
+  },
+  "tableSite": {
+    "message": "Ιστότοπος",
+    "description": "Table header for a site host name."
+  },
+  "tableLanguage": {
+    "message": "Γλώσσα",
+    "description": "Table header for a language."
+  },
+  "tableUpdated": {
+    "message": "Ενημερώθηκε",
+    "description": "Table header for an update time."
+  },
+  "buttonRemove": {
+    "message": "Κατάργηση",
+    "description": "Button that removes one saved entry."
+  },
+  "headingRememberedCorrections": {
+    "message": "Αποθηκευμένες αυτόματες διορθώσεις",
+    "description": "Heading for remembered automatic corrections."
+  },
+  "buttonClearAll": {
+    "message": "Εκκαθάριση όλων",
+    "description": "Button that clears all remembered corrections."
+  },
+  "emptyRememberedCorrections": {
+    "message": "Δεν έχουν αποθηκευτεί ακόμη αυτόματες διορθώσεις.",
+    "description": "Empty state for remembered corrections."
+  },
+  "tableCorrection": {
+    "message": "Διόρθωση",
+    "description": "Table header for a corrected language."
+  },
+  "tableDeclared": {
+    "message": "Δηλωμένα",
+    "description": "Table header for the declared page language."
+  },
+  "confirmClearRemembered": {
+    "message": "Να διαγραφούν όλες οι αποθηκευμένες αυτόματες διορθώσεις γλώσσας;",
+    "description": "Confirmation before clearing all remembered corrections."
+  },
+  "statusRemovedOverride": {
+    "message": "Αφαιρέθηκε η παράκαμψη για το $1.",
+    "description": "Status after removing a manual override. $1 is the site host name."
+  },
+  "statusRemovedRemembered": {
+    "message": "Αφαιρέθηκε η αποθηκευμένη γλώσσα για το $1.",
+    "description": "Status after removing a remembered correction. $1 is the site host name."
+  },
+  "statusClearedRemembered": {
+    "message": "Οι απομνημονευμένες διορθώσεις γλώσσας έχουν αφαιρεθεί.",
+    "description": "Status after clearing all remembered corrections."
+  },
+  "timestampUnknown": {
+    "message": "Άγνωστο",
+    "description": "Empty-state label for a missing timestamp."
+  },
+  "languageNotSet": {
+    "message": "Δεν έχει οριστεί",
+    "description": "Empty-state label for a missing language tag."
+  }
+}

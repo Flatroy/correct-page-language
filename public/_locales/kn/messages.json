@@ -1,0 +1,286 @@
+{
+  "extensionName": {
+    "message": "ಪುಟ ಭಾಷೆ ಸರಿಪಡಿಸುವಿಕೆ",
+    "description": "Extension name shown in Chrome and the Chrome Web Store."
+  },
+  "extensionDescription": {
+    "message": "ತಪ್ಪು ಪುಟ ಭಾಷೆ ಮೆಟಾಡೇಟಾವನ್ನು ಸರಿಪಡಿಸುತ್ತದೆ, ಆದ್ದರಿಂದ Chrome Translate ಸರಿಯಾದ ಮೂಲ ಭಾಷೆಯನ್ನು ಬಳಸುತ್ತದೆ.",
+    "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  },
+  "popupTagline": {
+    "message": "Chrome Translate ಬಳಸುವ ಪುಟ ಭಾಷೆಯನ್ನು ಸರಿಪಡಿಸಿ.",
+    "description": "Short explanation below the popup title."
+  },
+  "statusActive": {
+    "message": "ಸಕ್ರಿಯವಾಗಿದೆ",
+    "description": "Badge shown when a language correction is active."
+  },
+  "statusWatching": {
+    "message": "ಯಾವುದೇ ಸರಿಪಡಣೆ ಇಲ್ಲ",
+    "description": "Badge shown when no language correction is active."
+  },
+  "statusLoading": {
+    "message": "ಪುಟ ಭಾಷೆಯನ್ನು ಓದುತ್ತಿದೆ…",
+    "description": "Loading message in the popup."
+  },
+  "errorUnsupportedPage": {
+    "message": "ಈ ವಿಸ್ತರಣೆ ಸಾಮಾನ್ಯ HTTP ಮತ್ತು HTTPS ಪುಟಗಳನ್ನು ಮಾತ್ರ ಪರಿಶೀಲಿಸಬಹುದು. ದಯವಿಟ್ಟು ಸಾಮಾನ್ಯ ವೆಬ್ ಪುಟವನ್ನು ತೆರೆಯಿರಿ ಮತ್ತು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",
+    "description": "Popup error for browser pages and unsupported URLs."
+  },
+  "errorContentScriptUnavailable": {
+    "message": "ಪುಟದ ವಿಷಯ ಸ್ಕ್ರಿಪ್ಟ್ ಲಭ್ಯವಿಲ್ಲ. ಪುಟವನ್ನು ಮರುಲೋಡ್ ಮಾಡಿ, ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",
+    "description": "Popup error when the content script cannot be reached."
+  },
+  "statusReloadPrompt": {
+    "message": "ಮುಗಿದಿದೆ. Chrome ಈಗಾಗಲೇ ಅನುವಾದ ಪ್ರಾಂಪ್ಟ್ ತೆರೆಯಿದ್ದರೆ ಪುಟವನ್ನು ಮರುಲೋಡ್ ಮಾಡಿ.",
+    "description": "Success message after changing page language state."
+  },
+  "statusSettingsSaved": {
+    "message": "ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಉಳಿಸಲಾಗಿದೆ.",
+    "description": "Success message after saving settings."
+  },
+  "errorSettingsSave": {
+    "message": "ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಉಳಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.",
+    "description": "Error message when settings cannot be saved."
+  },
+  "errorInvalidLanguageTag": {
+    "message": "ಭಾಷೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ ಅಥವಾ ಮಾನ್ಯ BCP 47 ಭಾಷಾ ಟ್ಯಾಗ್ ನಮೂದಿಸಿ.",
+    "description": "Validation error for the manual language override."
+  },
+  "buttonDetectAgain": {
+    "message": "ಮತ್ತೆ ಪತ್ತೆಮಾಡಿ",
+    "description": "Button that runs language detection again."
+  },
+  "labelDeclared": {
+    "message": "ಘೋಷಿಸಲಾಗಿದೆ",
+    "description": "Label for the language declared by the page."
+  },
+  "labelCurrentLanguage": {
+    "message": "ಪ್ರಸ್ತುತ ಭಾಷೆ",
+    "description": "Label for the current HTML lang attribute."
+  },
+  "labelDetected": {
+    "message": "ಪತ್ತೆಯಾದ",
+    "description": "Label for the detected page language."
+  },
+  "labelCorrection": {
+    "message": "ಸರಿಪಡಣೆ",
+    "description": "Label for the active correction decision."
+  },
+  "detectionSummary": {
+    "message": "$1 · $2% · $3",
+    "description": "Detected language summary. $1 is the language label, $2 is the confidence percentage, and $3 is the reliability label."
+  },
+  "detectionReliable": {
+    "message": "ನಂಬಬಹುದಾದ",
+    "description": "Reliability label for a confident detection."
+  },
+  "detectionLowConfidence": {
+    "message": "ಕಡಿಮೆ ವಿಶ್ವಾಸ",
+    "description": "Reliability label for a weak detection."
+  },
+  "detectionNoVisibleText": {
+    "message": "ಯಾವುದೇ ಗೋಚರಿಸುವ ಪಠ್ಯ ಕಂಡುಬಂದಿಲ್ಲ",
+    "description": "Detection state when the page has no usable visible text."
+  },
+  "detectionUndetermined": {
+    "message": "Chrome ನಿರ್ಧರಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ",
+    "description": "Detection state when Chrome cannot determine the language."
+  },
+  "detectionNotRun": {
+    "message": "ಪತ್ತೆಮಾಡುವಿಕೆ ಇನ್ನೂ ನಡೆಯಿಲ್ಲ",
+    "description": "Detection state before detection starts."
+  },
+  "detectionUnavailable": {
+    "message": "ಪತ್ತೆಮಾಡುವಿಕೆ ಲಭ್ಯವಿಲ್ಲ",
+    "description": "Detection state when detection is unavailable."
+  },
+  "correctionManualOverride": {
+    "message": "ಮ್ಯಾನುಯಲ್ ಭಾಷಾ ಮೀರಿಸುವಿಕೆ: $1",
+    "description": "Correction state for a manual override. $1 is the language label."
+  },
+  "correctionRemembered": {
+    "message": "ಸ್ಮರಿಸಿದ ಸರಿಪಡಣೆ: $1",
+    "description": "Correction state for a remembered correction. $1 is the language label."
+  },
+  "correctionDetected": {
+    "message": "ಪತ್ತೆಯಾದ ಸರಿಪಡಣೆ: $1",
+    "description": "Correction state for an automatic correction. $1 is the language label."
+  },
+  "correctionAlreadyCorrect": {
+    "message": "ಘೋಷಿತ ಭಾಷೆ ಈಗಾಗಲೇ ಪುಟಕ್ಕೆ ಹೊಂದಿಕೆಯಾಗುತ್ತದೆ",
+    "description": "Correction state when no change is needed."
+  },
+  "correctionExtensionDisabled": {
+    "message": "ವಿಸ್ತರಣೆ ನಿಷ್ಕ್ರಿಯವಾಗಿದೆ",
+    "description": "Correction state when the extension is disabled."
+  },
+  "correctionAutomaticDisabled": {
+    "message": "ಸ್ವಯಂಚಾಲಿತ ಪತ್ತೆಮಾಡುವಿಕೆ ನಿಷ್ಕ್ರಿಯವಾಗಿದೆ",
+    "description": "Correction state when automatic detection is disabled."
+  },
+  "correctionLowConfidence": {
+    "message": "ಪತ್ತೆಮಾಡುವಿಕೆಯ ವಿಶ್ವಾಸ ಮಟ್ಟ ಗಡಿಬಿಡಿಯ ಕೆಳಗೆ ಇದೆ",
+    "description": "Correction state when detection confidence is too low."
+  },
+  "correctionNone": {
+    "message": "ಯಾವುದೇ ಸರಿಪಡಣೆ ಸಕ್ರಿಯವಿಲ್ಲ",
+    "description": "Correction state when no correction is active."
+  },
+  "labelEnableCorrection": {
+    "message": "ಭಾಷೆ ಸರಿಪಡಣೆಯನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ",
+    "description": "Checkbox label for enabling the extension."
+  },
+  "labelAutomaticDetection": {
+    "message": "ಪುಟ ಭಾಷೆಯನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಪತ್ತೆಮಾಡಿ",
+    "description": "Checkbox label for automatic detection."
+  },
+  "labelManualOverrideSite": {
+    "message": "ಈ ತಾಣಕ್ಕೆ ಮ್ಯಾನುಯಲ್ ಮೀರಿಸುವಿಕೆ",
+    "description": "Label for the manual site override language selector."
+  },
+  "optionChooseLanguage": {
+    "message": "ಭಾಷೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+    "description": "Placeholder option in the language selector."
+  },
+  "labelCustomLanguageTag": {
+    "message": "ಕಸ್ಟಮ್ ಭಾಷಾ ಟ್ಯಾಗ್",
+    "description": "Label for the custom BCP 47 language tag field."
+  },
+  "placeholderCustomLanguageTag": {
+    "message": "ಉದಾಹರಣೆ: fr, uk, zh-CN",
+    "description": "Placeholder examples for the custom language tag field."
+  },
+  "helpCustomLanguageTag": {
+    "message": "ನಿರ್ದಿಷ್ಟ ಮಾಡಿದ ಟ್ಯಾಗ್ ತುಂಬಿದಾಗ ಆಯ್ಕೆ ಮೌಲ್ಯವನ್ನು ಬದಲಿಸುತ್ತದೆ.",
+    "description": "Help text for the custom language tag field."
+  },
+  "buttonSaveOverride": {
+    "message": "ಭಾಷಾ ಮೀರಿಸುವಿಕೆಯನ್ನು ಉಳಿಸಿ",
+    "description": "Button that saves a manual language override."
+  },
+  "buttonUseDetected": {
+    "message": "ಪತ್ತೆಯಾದ ಭಾಷೆಯನ್ನು ಬಳಸಿ",
+    "description": "Button that uses the detected language as the manual override."
+  },
+  "buttonClear": {
+    "message": "ಮೀರಿಸುವಿಕೆಯನ್ನು ತೆರವುಗೊಳಿಸಿ",
+    "description": "Button that clears the manual override."
+  },
+  "footerLocalDetection": {
+    "message": "ಪತ್ತೆಮಾಡುವಿಕೆ Chrome ನಲ್ಲಿ ಸ್ಥಳೀಯವಾಗಿ ನಡೆಯುತ್ತದೆ.",
+    "description": "Privacy note in the popup footer."
+  },
+  "buttonOptions": {
+    "message": "ಆಯ್ಕೆಗಳು",
+    "description": "Button that opens the options page."
+  },
+  "ariaCurrentPageStatus": {
+    "message": "ಪ್ರಸ್ತುತ ಪುಟ ಭಾಷೆ ಸ್ಥಿತಿ",
+    "description": "Accessible label for the popup status section."
+  },
+  "ariaAutomaticSettings": {
+    "message": "ಸ್ವಯಂಚಾಲಿತ ಸರಿಪಡಣೆ ಸೆಟ್ಟಿಂಗ್‌ಗಳು",
+    "description": "Accessible label for the popup settings section."
+  },
+  "ariaManualOverride": {
+    "message": "ಮ್ಯಾನುಯಲ್ ಭಾಷಾ ಮೀರಿಸುವಿಕೆ",
+    "description": "Accessible label for the popup manual override section."
+  },
+  "optionsTitle": {
+    "message": "ಪುಟ ಭಾಷೆ ಸರಿಪಡಿಸುವಿಕೆ ಆಯ್ಕೆಗಳು",
+    "description": "Options page title and heading."
+  },
+  "optionsIntro": {
+    "message": "ಸ್ವಯಂಚಾಲಿತ ಪತ್ತೆಮಾಡುವಿಕೆ ಮತ್ತು ಪ್ರತಿ ತಾಣಕ್ಕೆ ಸಂಗ್ರಹಿಸಲಾದ ಭಾಷಾ ಸರಿಪಡಣೆಗಳನ್ನು ನಿಯಂತ್ರಿಸಿ.",
+    "description": "Introduction on the options page."
+  },
+  "optionsLoading": {
+    "message": "ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಲೋಡ್ ಮಾಡುತ್ತಿದೆ…",
+    "description": "Loading message on the options page."
+  },
+  "headingGeneral": {
+    "message": "ಸಾಮಾನ್ಯ",
+    "description": "Heading for general settings."
+  },
+  "labelRememberDetected": {
+    "message": "ಪ್ರತಿ ತಾಣಕ್ಕೆ ವಿಶ್ವಾಸಾರ್ಹ ಸ್ವಯಂಚಾಲಿತ ಸರಿಪಡಣೆಗಳನ್ನು ಸ್ಮರಿಸಿ",
+    "description": "Checkbox label for remembering confident automatic corrections."
+  },
+  "labelMinimumConfidence": {
+    "message": "ಕನಿಷ್ಠ ಪತ್ತೆಮಾಡುವಿಕೆ ವಿಶ್ವಾಸ: $1%",
+    "description": "Label for the confidence threshold. $1 is the percentage number."
+  },
+  "helpMinimumConfidence": {
+    "message": "ಹೆಚ್ಚಿನ ಮೌಲ್ಯಗಳು ತಪ್ಪು ಸರಿಪಡಣೆಗಳನ್ನು ಕಡಿಮೆ ಮಾಡುತ್ತವೆ. ಮೌಲ್ಯವು Chrome ನ ಸ್ಥಳೀಯ ಪತ್ತೆಮಾಡುವಿಕೆಯ ಶೇಕಡಾವಾರು.",
+    "description": "Help text for the confidence threshold."
+  },
+  "headingManualOverrides": {
+    "message": "ಮ್ಯಾನುಯಲ್ ಮೀರಿಸುವಿಕೆಗಳು",
+    "description": "Heading for manual site overrides."
+  },
+  "emptyManualOverrides": {
+    "message": "ಯಾವುದೇ ಮ್ಯಾನುಯಲ್ ಮೀರಿಸುವಿಕೆಗಳಿಲ್ಲ. ಒಂದು ತಾಣದಲ್ಲಿ ವಿಸ್ತರಣೆ ಪಾಪ್‌ಅಪ್ ಬಳಸಿ ಸೇರಿಸಿ.",
+    "description": "Empty state for manual overrides."
+  },
+  "tableSite": {
+    "message": "ತಾಣ",
+    "description": "Table header for a site host name."
+  },
+  "tableLanguage": {
+    "message": "ಭಾಷೆ",
+    "description": "Table header for a language."
+  },
+  "tableUpdated": {
+    "message": "ನವೀಕರಿಸಲಾಗಿದೆ",
+    "description": "Table header for an update time."
+  },
+  "buttonRemove": {
+    "message": "ತೆಗೆದುಹಾಕಿ",
+    "description": "Button that removes one saved entry."
+  },
+  "headingRememberedCorrections": {
+    "message": "ಸ್ಮರಿಸಿದ ಸ್ವಯಂಚಾಲಿತ ಸರಿಪಡಣೆಗಳು",
+    "description": "Heading for remembered automatic corrections."
+  },
+  "buttonClearAll": {
+    "message": "ಎಲ್ಲವನ್ನು ತೆರವುಗೊಳಿಸಿ",
+    "description": "Button that clears all remembered corrections."
+  },
+  "emptyRememberedCorrections": {
+    "message": "ಇನ್ನೂ ಯಾವುದೇ ಸ್ವಯಂಚಾಲಿತ ಸರಿಪಡಣೆಗಳನ್ನು ಸ್ಮರಿಸಲಾಗಿಲ್ಲ.",
+    "description": "Empty state for remembered corrections."
+  },
+  "tableCorrection": {
+    "message": "ಸರಿಪಡಣೆ",
+    "description": "Table header for a corrected language."
+  },
+  "tableDeclared": {
+    "message": "ಘೋಷಿತ",
+    "description": "Table header for the declared page language."
+  },
+  "confirmClearRemembered": {
+    "message": "ಎಲ್ಲಾ ಸ್ಮರಿಸಿದ ಸ್ವಯಂಚಾಲಿತ ಭಾಷಾ ಸರಿಪಡಣೆಗಳನ್ನು ತೆಗೆದುಹಾಕಲಾ?",
+    "description": "Confirmation before clearing all remembered corrections."
+  },
+  "statusRemovedOverride": {
+    "message": "$1 ಗೆ ಮೀರಿಸುವಿಕೆಯನ್ನು ತೆಗೆದುಹಾಕಲಾಗಿದೆ.",
+    "description": "Status after removing a manual override. $1 is the site host name."
+  },
+  "statusRemovedRemembered": {
+    "message": "$1 ಗೆ ಸ್ಮರಿಸಿದ ಭಾಷೆಯನ್ನು ತೆಗೆದುಹಾಕಲಾಗಿದೆ.",
+    "description": "Status after removing a remembered correction. $1 is the site host name."
+  },
+  "statusClearedRemembered": {
+    "message": "ಸ್ಮರಿಸಿದ ಭಾಷಾ ಸರಿಪಡಣೆಗಳನ್ನು ತೆಗೆದುಹಾಕಲಾಗಿದೆ.",
+    "description": "Status after clearing all remembered corrections."
+  },
+  "timestampUnknown": {
+    "message": "ಅಜ್ಞಾತ",
+    "description": "Empty-state label for a missing timestamp."
+  },
+  "languageNotSet": {
+    "message": "ಸೆಟ್ ಮಾಡಿಲ್ಲ",
+    "description": "Empty-state label for a missing language tag."
+  }
+}

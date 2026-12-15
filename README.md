@@ -29,7 +29,7 @@ npm run build
 The build creates:
 
 - `dist/chrome` - unpacked extension directory
-- `dist/chrome-0.1.0.zip` - upload package
+- `dist/chrome-0.2.1.zip` - upload package
 
 Useful commands:
 

@@ -1,0 +1,286 @@
+{
+  "extensionName": {
+    "message": "تصحيح لغة الصفحة",
+    "description": "Extension name shown in Chrome and the Chrome Web Store."
+  },
+  "extensionDescription": {
+    "message": "يصحح البيانات الوصفية الخاطئة للغة الصفحة حتى يستخدم Chrome Translate اللغة المصدر الصحيحة.",
+    "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  },
+  "popupTagline": {
+    "message": "قم بتصحيح لغة الصفحة المستخدمة من قِبل ميزة الترجمة في Chrome.",
+    "description": "Short explanation below the popup title."
+  },
+  "statusActive": {
+    "message": "نشط",
+    "description": "Badge shown when a language correction is active."
+  },
+  "statusWatching": {
+    "message": "لا تصحيح",
+    "description": "Badge shown when no language correction is active."
+  },
+  "statusLoading": {
+    "message": "قراءة لغة الصفحة…",
+    "description": "Loading message in the popup."
+  },
+  "errorUnsupportedPage": {
+    "message": "لا يمكن لهذا الملحق فحص سوى صفحات HTTP وHTTPS العادية. افتح صفحة ويب عادية وحاول مرة أخرى.",
+    "description": "Popup error for browser pages and unsupported URLs."
+  },
+  "errorContentScriptUnavailable": {
+    "message": "نص برمجة محتوى الصفحة غير متاح. أعد تحميل الصفحة، ثم حاول مرة أخرى.",
+    "description": "Popup error when the content script cannot be reached."
+  },
+  "statusReloadPrompt": {
+    "message": "تم. أعد تحميل الصفحة إذا كان Chrome قد فتح نافذة الترجمة بالفعل.",
+    "description": "Success message after changing page language state."
+  },
+  "statusSettingsSaved": {
+    "message": "تم حفظ الإعدادات.",
+    "description": "Success message after saving settings."
+  },
+  "errorSettingsSave": {
+    "message": "تعذر حفظ الإعدادات.",
+    "description": "Error message when settings cannot be saved."
+  },
+  "errorInvalidLanguageTag": {
+    "message": "اختر لغة أو أدخل علامة لغة صالحة وفقًا لمعيار BCP 47.",
+    "description": "Validation error for the manual language override."
+  },
+  "buttonDetectAgain": {
+    "message": "أعد الكشف",
+    "description": "Button that runs language detection again."
+  },
+  "labelDeclared": {
+    "message": "المعلنة",
+    "description": "Label for the language declared by the page."
+  },
+  "labelCurrentLanguage": {
+    "message": "اللغة الحالية",
+    "description": "Label for the current HTML lang attribute."
+  },
+  "labelDetected": {
+    "message": "تم الكشف عن",
+    "description": "Label for the detected page language."
+  },
+  "labelCorrection": {
+    "message": "التصحيح",
+    "description": "Label for the active correction decision."
+  },
+  "detectionSummary": {
+    "message": "$1 · $2% · $3",
+    "description": "Detected language summary. $1 is the language label, $2 is the confidence percentage, and $3 is the reliability label."
+  },
+  "detectionReliable": {
+    "message": "موثوق",
+    "description": "Reliability label for a confident detection."
+  },
+  "detectionLowConfidence": {
+    "message": "ثقة منخفضة",
+    "description": "Reliability label for a weak detection."
+  },
+  "detectionNoVisibleText": {
+    "message": "لم يتم العثور على نص مرئي",
+    "description": "Detection state when the page has no usable visible text."
+  },
+  "detectionUndetermined": {
+    "message": "لم يتمكن Chrome من تحديدها",
+    "description": "Detection state when Chrome cannot determine the language."
+  },
+  "detectionNotRun": {
+    "message": "لم يتم تشغيل ميزة الكشف بعد",
+    "description": "Detection state before detection starts."
+  },
+  "detectionUnavailable": {
+    "message": "الكشف غير متاح",
+    "description": "Detection state when detection is unavailable."
+  },
+  "correctionManualOverride": {
+    "message": "تجاوز اللغة يدويًّا: $1",
+    "description": "Correction state for a manual override. $1 is the language label."
+  },
+  "correctionRemembered": {
+    "message": "التصحيح المحفوظ: $1",
+    "description": "Correction state for a remembered correction. $1 is the language label."
+  },
+  "correctionDetected": {
+    "message": "التصحيح المكتشف: $1",
+    "description": "Correction state for an automatic correction. $1 is the language label."
+  },
+  "correctionAlreadyCorrect": {
+    "message": "اللغة المعلنة تتطابق بالفعل مع لغة الصفحة",
+    "description": "Correction state when no change is needed."
+  },
+  "correctionExtensionDisabled": {
+    "message": "الملحق معطل",
+    "description": "Correction state when the extension is disabled."
+  },
+  "correctionAutomaticDisabled": {
+    "message": "الكتشاف التلقائي معطل",
+    "description": "Correction state when automatic detection is disabled."
+  },
+  "correctionLowConfidence": {
+    "message": "مستوى الثقة في الكشف أقل من الحد الأدنى",
+    "description": "Correction state when detection confidence is too low."
+  },
+  "correctionNone": {
+    "message": "لا توجد تصحيحات نشطة",
+    "description": "Correction state when no correction is active."
+  },
+  "labelEnableCorrection": {
+    "message": "تمكين تصحيح اللغة",
+    "description": "Checkbox label for enabling the extension."
+  },
+  "labelAutomaticDetection": {
+    "message": "الكشف التلقائي عن لغة الصفحة",
+    "description": "Checkbox label for automatic detection."
+  },
+  "labelManualOverrideSite": {
+    "message": "التجاوز اليدوي لهذا الموقع",
+    "description": "Label for the manual site override language selector."
+  },
+  "optionChooseLanguage": {
+    "message": "اختر لغة",
+    "description": "Placeholder option in the language selector."
+  },
+  "labelCustomLanguageTag": {
+    "message": "علامة لغة مخصصة",
+    "description": "Label for the custom BCP 47 language tag field."
+  },
+  "placeholderCustomLanguageTag": {
+    "message": "مثال: fr، uk، zh-CN",
+    "description": "Placeholder examples for the custom language tag field."
+  },
+  "helpCustomLanguageTag": {
+    "message": "تحل علامة مخصصة محل قيمة الاختيار عند ملئها.",
+    "description": "Help text for the custom language tag field."
+  },
+  "buttonSaveOverride": {
+    "message": "حفظ تجاوز اللغة",
+    "description": "Button that saves a manual language override."
+  },
+  "buttonUseDetected": {
+    "message": "استخدم اللغة المكتشفة",
+    "description": "Button that uses the detected language as the manual override."
+  },
+  "buttonClear": {
+    "message": "مسح التجاوز",
+    "description": "Button that clears the manual override."
+  },
+  "footerLocalDetection": {
+    "message": "يتم إجراء عملية الكشف محليًّا في Chrome.",
+    "description": "Privacy note in the popup footer."
+  },
+  "buttonOptions": {
+    "message": "خيارات",
+    "description": "Button that opens the options page."
+  },
+  "ariaCurrentPageStatus": {
+    "message": "حالة لغة الصفحة الحالية",
+    "description": "Accessible label for the popup status section."
+  },
+  "ariaAutomaticSettings": {
+    "message": "إعدادات التصحيح التلقائي",
+    "description": "Accessible label for the popup settings section."
+  },
+  "ariaManualOverride": {
+    "message": "تجاوز اللغة يدويًّا",
+    "description": "Accessible label for the popup manual override section."
+  },
+  "optionsTitle": {
+    "message": "خيارات تصحيح لغة الصفحة",
+    "description": "Options page title and heading."
+  },
+  "optionsIntro": {
+    "message": "تحكم في الكشف التلقائي وتصحيحات اللغة المخزنة لكل موقع.",
+    "description": "Introduction on the options page."
+  },
+  "optionsLoading": {
+    "message": "جاري تحميل الإعدادات…",
+    "description": "Loading message on the options page."
+  },
+  "headingGeneral": {
+    "message": "عام",
+    "description": "Heading for general settings."
+  },
+  "labelRememberDetected": {
+    "message": "تذكر إجراء تصحيحات تلقائية موثوقة لكل موقع على حدة",
+    "description": "Checkbox label for remembering confident automatic corrections."
+  },
+  "labelMinimumConfidence": {
+    "message": "الحد الأدنى لثقة الكشف: $1%",
+    "description": "Label for the confidence threshold. $1 is the percentage number."
+  },
+  "helpMinimumConfidence": {
+    "message": "تقلل القيم الأعلى من التصحيحات الخاطئة. القيمة هي النسبة المئوية التي يبلغ عنها كاشف الإعدادات المحلية في Chrome.",
+    "description": "Help text for the confidence threshold."
+  },
+  "headingManualOverrides": {
+    "message": "التجاوزات اليدوية",
+    "description": "Heading for manual site overrides."
+  },
+  "emptyManualOverrides": {
+    "message": "لا توجد عمليات تجاوز يدوية. استخدم النافذة المنبثقة للملحق على أحد المواقع لإضافة واحدة.",
+    "description": "Empty state for manual overrides."
+  },
+  "tableSite": {
+    "message": "الموقع",
+    "description": "Table header for a site host name."
+  },
+  "tableLanguage": {
+    "message": "اللغة",
+    "description": "Table header for a language."
+  },
+  "tableUpdated": {
+    "message": "تم التحديث",
+    "description": "Table header for an update time."
+  },
+  "buttonRemove": {
+    "message": "إزالة",
+    "description": "Button that removes one saved entry."
+  },
+  "headingRememberedCorrections": {
+    "message": "التصحيحات التلقائية المحفوظة",
+    "description": "Heading for remembered automatic corrections."
+  },
+  "buttonClearAll": {
+    "message": "مسح الكل",
+    "description": "Button that clears all remembered corrections."
+  },
+  "emptyRememberedCorrections": {
+    "message": "لم يتم حفظ أي تصحيحات تلقائية حتى الآن.",
+    "description": "Empty state for remembered corrections."
+  },
+  "tableCorrection": {
+    "message": "التصحيح",
+    "description": "Table header for a corrected language."
+  },
+  "tableDeclared": {
+    "message": "المعلنة",
+    "description": "Table header for the declared page language."
+  },
+  "confirmClearRemembered": {
+    "message": "هل تريد إزالة جميع التصحيحات اللغوية التلقائية المحفوظة؟",
+    "description": "Confirmation before clearing all remembered corrections."
+  },
+  "statusRemovedOverride": {
+    "message": "تمت إزالة التجاوز الخاص بـ $1.",
+    "description": "Status after removing a manual override. $1 is the site host name."
+  },
+  "statusRemovedRemembered": {
+    "message": "تمت إزالة اللغة المخزنة لـ $1.",
+    "description": "Status after removing a remembered correction. $1 is the site host name."
+  },
+  "statusClearedRemembered": {
+    "message": "تمت إزالة تصحيحات اللغة المخزنة.",
+    "description": "Status after clearing all remembered corrections."
+  },
+  "timestampUnknown": {
+    "message": "غير معروف",
+    "description": "Empty-state label for a missing timestamp."
+  },
+  "languageNotSet": {
+    "message": "غير محدد",
+    "description": "Empty-state label for a missing language tag."
+  }
+}

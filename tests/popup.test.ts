@@ -152,7 +152,7 @@ describe("action popup", () => {
     select!.dispatchEvent(new Event("change"))
     await flushUi()
 
-    const saveButton = buttonByText(container, "Save override")
+    const saveButton = buttonByText(container, "Save language override")
     expect(saveButton.disabled).toBe(false)
     saveButton.click()
     await flushUi()
@@ -161,7 +161,7 @@ describe("action popup", () => {
       type: MESSAGE_TYPES.setManualLanguage,
       language: "de",
     })
-    expect(container.textContent).toContain("Manual override: German (de)")
+    expect(container.textContent).toContain("Manual language override: German (de)")
 
     app.unmount()
   })
@@ -181,7 +181,7 @@ describe("action popup", () => {
     customInput!.dispatchEvent(new Event("input"))
     await flushUi()
 
-    buttonByText(container, "Save override").click()
+    buttonByText(container, "Save language override").click()
     await flushUi()
 
     expect(chromeMock.sentMessages).toContainEqual({

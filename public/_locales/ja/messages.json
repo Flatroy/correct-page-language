@@ -1,0 +1,286 @@
+{
+  "extensionName": {
+    "message": "ページの言語修正",
+    "description": "Extension name shown in Chrome and the Chrome Web Store."
+  },
+  "extensionDescription": {
+    "message": "誤ったページの言語メタデータを修正し、Chrome Translateが正しいソース言語を使用できるようにします。",
+    "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  },
+  "popupTagline": {
+    "message": "Chrome Translate で使用されるページの言語を修正します。",
+    "description": "Short explanation below the popup title."
+  },
+  "statusActive": {
+    "message": "有効",
+    "description": "Badge shown when a language correction is active."
+  },
+  "statusWatching": {
+    "message": "修正なし",
+    "description": "Badge shown when no language correction is active."
+  },
+  "statusLoading": {
+    "message": "ページの言語を読み込んでいます…",
+    "description": "Loading message in the popup."
+  },
+  "errorUnsupportedPage": {
+    "message": "この拡張機能は、通常のHTTPおよびHTTPSページのみを検査できます。通常のウェブページを開いて、もう一度お試しください。",
+    "description": "Popup error for browser pages and unsupported URLs."
+  },
+  "errorContentScriptUnavailable": {
+    "message": "ページコンテンツスクリプトが利用できません。ページを再読み込みしてから、もう一度お試しください。",
+    "description": "Popup error when the content script cannot be reached."
+  },
+  "statusReloadPrompt": {
+    "message": "完了しました。Chromeですでに翻訳プロンプトが表示されている場合は、ページを再読み込みしてください。",
+    "description": "Success message after changing page language state."
+  },
+  "statusSettingsSaved": {
+    "message": "設定が保存されました。",
+    "description": "Success message after saving settings."
+  },
+  "errorSettingsSave": {
+    "message": "設定を保存できませんでした。",
+    "description": "Error message when settings cannot be saved."
+  },
+  "errorInvalidLanguageTag": {
+    "message": "言語を選択するか、有効な BCP 47 言語タグを入力してください。",
+    "description": "Validation error for the manual language override."
+  },
+  "buttonDetectAgain": {
+    "message": "再検出",
+    "description": "Button that runs language detection again."
+  },
+  "labelDeclared": {
+    "message": "宣言済み",
+    "description": "Label for the language declared by the page."
+  },
+  "labelCurrentLanguage": {
+    "message": "現在の言語",
+    "description": "Label for the current HTML lang attribute."
+  },
+  "labelDetected": {
+    "message": "検出されました",
+    "description": "Label for the detected page language."
+  },
+  "labelCorrection": {
+    "message": "修正",
+    "description": "Label for the active correction decision."
+  },
+  "detectionSummary": {
+    "message": "$1 · $2% · $3",
+    "description": "Detected language summary. $1 is the language label, $2 is the confidence percentage, and $3 is the reliability label."
+  },
+  "detectionReliable": {
+    "message": "信頼性が高い",
+    "description": "Reliability label for a confident detection."
+  },
+  "detectionLowConfidence": {
+    "message": "信頼度が低い",
+    "description": "Reliability label for a weak detection."
+  },
+  "detectionNoVisibleText": {
+    "message": "表示されるテキストが見つかりませんでした",
+    "description": "Detection state when the page has no usable visible text."
+  },
+  "detectionUndetermined": {
+    "message": "Chromeでは判別できませんでした",
+    "description": "Detection state when Chrome cannot determine the language."
+  },
+  "detectionNotRun": {
+    "message": "検出はまだ実行されていません",
+    "description": "Detection state before detection starts."
+  },
+  "detectionUnavailable": {
+    "message": "検出不可",
+    "description": "Detection state when detection is unavailable."
+  },
+  "correctionManualOverride": {
+    "message": "手動による言語の上書き: $1",
+    "description": "Correction state for a manual override. $1 is the language label."
+  },
+  "correctionRemembered": {
+    "message": "記憶された修正：$1",
+    "description": "Correction state for a remembered correction. $1 is the language label."
+  },
+  "correctionDetected": {
+    "message": "検出された修正：$1",
+    "description": "Correction state for an automatic correction. $1 is the language label."
+  },
+  "correctionAlreadyCorrect": {
+    "message": "指定された言語はすでにページと一致しています",
+    "description": "Correction state when no change is needed."
+  },
+  "correctionExtensionDisabled": {
+    "message": "この拡張機能は無効になっています",
+    "description": "Correction state when the extension is disabled."
+  },
+  "correctionAutomaticDisabled": {
+    "message": "自動検出は無効になっています",
+    "description": "Correction state when automatic detection is disabled."
+  },
+  "correctionLowConfidence": {
+    "message": "検出の信頼度が閾値を下回っています",
+    "description": "Correction state when detection confidence is too low."
+  },
+  "correctionNone": {
+    "message": "現在、有効な修正はありません",
+    "description": "Correction state when no correction is active."
+  },
+  "labelEnableCorrection": {
+    "message": "言語の修正を有効にする",
+    "description": "Checkbox label for enabling the extension."
+  },
+  "labelAutomaticDetection": {
+    "message": "ページの言語を自動的に検出",
+    "description": "Checkbox label for automatic detection."
+  },
+  "labelManualOverrideSite": {
+    "message": "このサイトの手動上書き",
+    "description": "Label for the manual site override language selector."
+  },
+  "optionChooseLanguage": {
+    "message": "言語を選択してください",
+    "description": "Placeholder option in the language selector."
+  },
+  "labelCustomLanguageTag": {
+    "message": "カスタム言語タグ",
+    "description": "Label for the custom BCP 47 language tag field."
+  },
+  "placeholderCustomLanguageTag": {
+    "message": "例: fr, uk, zh-CN",
+    "description": "Placeholder examples for the custom language tag field."
+  },
+  "helpCustomLanguageTag": {
+    "message": "入力されると、カスタムタグが「select」の値に置き換わります。",
+    "description": "Help text for the custom language tag field."
+  },
+  "buttonSaveOverride": {
+    "message": "言語のオーバーライドを保存",
+    "description": "Button that saves a manual language override."
+  },
+  "buttonUseDetected": {
+    "message": "検出された言語を使用する",
+    "description": "Button that uses the detected language as the manual override."
+  },
+  "buttonClear": {
+    "message": "上書きを解除",
+    "description": "Button that clears the manual override."
+  },
+  "footerLocalDetection": {
+    "message": "検出処理はChrome内でローカルに実行されます。",
+    "description": "Privacy note in the popup footer."
+  },
+  "buttonOptions": {
+    "message": "オプション",
+    "description": "Button that opens the options page."
+  },
+  "ariaCurrentPageStatus": {
+    "message": "現在のページの言語ステータス",
+    "description": "Accessible label for the popup status section."
+  },
+  "ariaAutomaticSettings": {
+    "message": "自動修正の設定",
+    "description": "Accessible label for the popup settings section."
+  },
+  "ariaManualOverride": {
+    "message": "手動による言語のオーバーライド",
+    "description": "Accessible label for the popup manual override section."
+  },
+  "optionsTitle": {
+    "message": "ページの言語修正オプション",
+    "description": "Options page title and heading."
+  },
+  "optionsIntro": {
+    "message": "自動検出機能や、各サイトごとに保存されている言語の修正設定を管理します。",
+    "description": "Introduction on the options page."
+  },
+  "optionsLoading": {
+    "message": "設定を読み込んでいます…",
+    "description": "Loading message on the options page."
+  },
+  "headingGeneral": {
+    "message": "全般",
+    "description": "Heading for general settings."
+  },
+  "labelRememberDetected": {
+    "message": "サイトごとに確実な自動修正を行うことを忘れないでください",
+    "description": "Checkbox label for remembering confident automatic corrections."
+  },
+  "labelMinimumConfidence": {
+    "message": "検出の信頼度下限：$1%",
+    "description": "Label for the confidence threshold. $1 is the percentage number."
+  },
+  "helpMinimumConfidence": {
+    "message": "値を大きくすると、誤った修正が減少します。この値は、Chromeの地域検出機能が報告するパーセンテージです。",
+    "description": "Help text for the confidence threshold."
+  },
+  "headingManualOverrides": {
+    "message": "手動による上書き",
+    "description": "Heading for manual site overrides."
+  },
+  "emptyManualOverrides": {
+    "message": "手動での上書きはできません。追加するには、サイト上で拡張機能のポップアップを使用してください。",
+    "description": "Empty state for manual overrides."
+  },
+  "tableSite": {
+    "message": "サイト",
+    "description": "Table header for a site host name."
+  },
+  "tableLanguage": {
+    "message": "言語",
+    "description": "Table header for a language."
+  },
+  "tableUpdated": {
+    "message": "更新済み",
+    "description": "Table header for an update time."
+  },
+  "buttonRemove": {
+    "message": "削除",
+    "description": "Button that removes one saved entry."
+  },
+  "headingRememberedCorrections": {
+    "message": "記憶された自動修正",
+    "description": "Heading for remembered automatic corrections."
+  },
+  "buttonClearAll": {
+    "message": "すべてクリア",
+    "description": "Button that clears all remembered corrections."
+  },
+  "emptyRememberedCorrections": {
+    "message": "現時点では、自動修正の内容は保存されません。",
+    "description": "Empty state for remembered corrections."
+  },
+  "tableCorrection": {
+    "message": "修正",
+    "description": "Table header for a corrected language."
+  },
+  "tableDeclared": {
+    "message": "宣言済み",
+    "description": "Table header for the declared page language."
+  },
+  "confirmClearRemembered": {
+    "message": "保存されている自動言語修正をすべて削除しますか？",
+    "description": "Confirmation before clearing all remembered corrections."
+  },
+  "statusRemovedOverride": {
+    "message": "$1 のオーバーライドを削除しました。",
+    "description": "Status after removing a manual override. $1 is the site host name."
+  },
+  "statusRemovedRemembered": {
+    "message": "$1 の保存済み言語を削除しました。",
+    "description": "Status after removing a remembered correction. $1 is the site host name."
+  },
+  "statusClearedRemembered": {
+    "message": "記憶されていた言語の修正は削除されました。",
+    "description": "Status after clearing all remembered corrections."
+  },
+  "timestampUnknown": {
+    "message": "不明",
+    "description": "Empty-state label for a missing timestamp."
+  },
+  "languageNotSet": {
+    "message": "未設定",
+    "description": "Empty-state label for a missing language tag."
+  }
+}

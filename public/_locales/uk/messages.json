@@ -1,0 +1,286 @@
+{
+  "extensionName": {
+    "message": "Виправлення мови сторінки",
+    "description": "Extension name shown in Chrome and the Chrome Web Store."
+  },
+  "extensionDescription": {
+    "message": "Виправляє неправильні метадані про мову сторінки, щоб Chrome Translate використовував правильну мову оригіналу.",
+    "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  },
+  "popupTagline": {
+    "message": "Виправте мову сторінки, яку використовує Chrome Translate.",
+    "description": "Short explanation below the popup title."
+  },
+  "statusActive": {
+    "message": "Активний",
+    "description": "Badge shown when a language correction is active."
+  },
+  "statusWatching": {
+    "message": "Без виправлень",
+    "description": "Badge shown when no language correction is active."
+  },
+  "statusLoading": {
+    "message": "Визначення мови сторінки…",
+    "description": "Loading message in the popup."
+  },
+  "errorUnsupportedPage": {
+    "message": "Це розширення може перевіряти лише звичайні сторінки HTTP та HTTPS. Відкрийте звичайну веб-сторінку та спробуйте ще раз.",
+    "description": "Popup error for browser pages and unsupported URLs."
+  },
+  "errorContentScriptUnavailable": {
+    "message": "Скрипт вмісту сторінки недоступний. Оновіть сторінку та спробуйте ще раз.",
+    "description": "Popup error when the content script cannot be reached."
+  },
+  "statusReloadPrompt": {
+    "message": "Готово. Перезавантажте сторінку, якщо Chrome вже відкрив вікно запиту на переклад.",
+    "description": "Success message after changing page language state."
+  },
+  "statusSettingsSaved": {
+    "message": "Налаштування збережено.",
+    "description": "Success message after saving settings."
+  },
+  "errorSettingsSave": {
+    "message": "Не вдалося зберегти налаштування.",
+    "description": "Error message when settings cannot be saved."
+  },
+  "errorInvalidLanguageTag": {
+    "message": "Виберіть мову або введіть дійсний тег мови за стандартом BCP 47.",
+    "description": "Validation error for the manual language override."
+  },
+  "buttonDetectAgain": {
+    "message": "Виконати повторне виявлення",
+    "description": "Button that runs language detection again."
+  },
+  "labelDeclared": {
+    "message": "Задекларовані",
+    "description": "Label for the language declared by the page."
+  },
+  "labelCurrentLanguage": {
+    "message": "Поточна мова",
+    "description": "Label for the current HTML lang attribute."
+  },
+  "labelDetected": {
+    "message": "Виявлено",
+    "description": "Label for the detected page language."
+  },
+  "labelCorrection": {
+    "message": "Виправлення",
+    "description": "Label for the active correction decision."
+  },
+  "detectionSummary": {
+    "message": "$1 · $2% · $3",
+    "description": "Detected language summary. $1 is the language label, $2 is the confidence percentage, and $3 is the reliability label."
+  },
+  "detectionReliable": {
+    "message": "надійний",
+    "description": "Reliability label for a confident detection."
+  },
+  "detectionLowConfidence": {
+    "message": "низький рівень впевненості",
+    "description": "Reliability label for a weak detection."
+  },
+  "detectionNoVisibleText": {
+    "message": "Не знайдено видимого тексту",
+    "description": "Detection state when the page has no usable visible text."
+  },
+  "detectionUndetermined": {
+    "message": "Chrome не зміг це визначити",
+    "description": "Detection state when Chrome cannot determine the language."
+  },
+  "detectionNotRun": {
+    "message": "Виявлення ще не виконано",
+    "description": "Detection state before detection starts."
+  },
+  "detectionUnavailable": {
+    "message": "Виявлення недоступне",
+    "description": "Detection state when detection is unavailable."
+  },
+  "correctionManualOverride": {
+    "message": "Ручне перевизначення мови: $1",
+    "description": "Correction state for a manual override. $1 is the language label."
+  },
+  "correctionRemembered": {
+    "message": "Запам’ятане виправлення: $1",
+    "description": "Correction state for a remembered correction. $1 is the language label."
+  },
+  "correctionDetected": {
+    "message": "Виявлене виправлення: $1",
+    "description": "Correction state for an automatic correction. $1 is the language label."
+  },
+  "correctionAlreadyCorrect": {
+    "message": "Зазначена мова вже відповідає мові сторінки",
+    "description": "Correction state when no change is needed."
+  },
+  "correctionExtensionDisabled": {
+    "message": "Розширення вимкнено",
+    "description": "Correction state when the extension is disabled."
+  },
+  "correctionAutomaticDisabled": {
+    "message": "Автоматичне виявлення вимкнено",
+    "description": "Correction state when automatic detection is disabled."
+  },
+  "correctionLowConfidence": {
+    "message": "Рівень впевненості у виявленні нижчий за поріг",
+    "description": "Correction state when detection confidence is too low."
+  },
+  "correctionNone": {
+    "message": "Виправлення не активне",
+    "description": "Correction state when no correction is active."
+  },
+  "labelEnableCorrection": {
+    "message": "Увімкнути виправлення мови",
+    "description": "Checkbox label for enabling the extension."
+  },
+  "labelAutomaticDetection": {
+    "message": "Автоматично визначати мову сторінки",
+    "description": "Checkbox label for automatic detection."
+  },
+  "labelManualOverrideSite": {
+    "message": "Ручне перевизначення для цього сайту",
+    "description": "Label for the manual site override language selector."
+  },
+  "optionChooseLanguage": {
+    "message": "Виберіть мову",
+    "description": "Placeholder option in the language selector."
+  },
+  "labelCustomLanguageTag": {
+    "message": "Власний тег мови",
+    "description": "Label for the custom BCP 47 language tag field."
+  },
+  "placeholderCustomLanguageTag": {
+    "message": "Приклад: fr, uk, zh-CN",
+    "description": "Placeholder examples for the custom language tag field."
+  },
+  "helpCustomLanguageTag": {
+    "message": "При заповненні поле «Вибрати» замінюється користувацьким тегом.",
+    "description": "Help text for the custom language tag field."
+  },
+  "buttonSaveOverride": {
+    "message": "Зберегти заміну мови",
+    "description": "Button that saves a manual language override."
+  },
+  "buttonUseDetected": {
+    "message": "Використовувати виявлену мову",
+    "description": "Button that uses the detected language as the manual override."
+  },
+  "buttonClear": {
+    "message": "Очистити перевизначення",
+    "description": "Button that clears the manual override."
+  },
+  "footerLocalDetection": {
+    "message": "Виявлення відбувається локально в Chrome.",
+    "description": "Privacy note in the popup footer."
+  },
+  "buttonOptions": {
+    "message": "Параметри",
+    "description": "Button that opens the options page."
+  },
+  "ariaCurrentPageStatus": {
+    "message": "Статус мови поточної сторінки",
+    "description": "Accessible label for the popup status section."
+  },
+  "ariaAutomaticSettings": {
+    "message": "Налаштування автоматичного виправлення",
+    "description": "Accessible label for the popup settings section."
+  },
+  "ariaManualOverride": {
+    "message": "Ручне перевизначення мови",
+    "description": "Accessible label for the popup manual override section."
+  },
+  "optionsTitle": {
+    "message": "Параметри виправлення мови сторінки",
+    "description": "Options page title and heading."
+  },
+  "optionsIntro": {
+    "message": "Керуйте автоматичним виявленням та мовними виправленнями, збереженими для кожного сайту.",
+    "description": "Introduction on the options page."
+  },
+  "optionsLoading": {
+    "message": "Завантаження налаштувань…",
+    "description": "Loading message on the options page."
+  },
+  "headingGeneral": {
+    "message": "Загальні відомості",
+    "description": "Heading for general settings."
+  },
+  "labelRememberDetected": {
+    "message": "Запам'ятайте надійні автоматичні виправлення для кожного сайту",
+    "description": "Checkbox label for remembering confident automatic corrections."
+  },
+  "labelMinimumConfidence": {
+    "message": "Мінімальний рівень впевненості у виявленні: $1%",
+    "description": "Label for the confidence threshold. $1 is the percentage number."
+  },
+  "helpMinimumConfidence": {
+    "message": "Чим вище значення, тим менше помилкових виправлень. Значення — це відсоток, визначений детектором локалізації Chrome.",
+    "description": "Help text for the confidence threshold."
+  },
+  "headingManualOverrides": {
+    "message": "Ручне заміщення",
+    "description": "Heading for manual site overrides."
+  },
+  "emptyManualOverrides": {
+    "message": "Ручне заміщення не допускається. Щоб додати такий рядок, скористайтеся спливаючим вікном розширення на сайті.",
+    "description": "Empty state for manual overrides."
+  },
+  "tableSite": {
+    "message": "Сайт",
+    "description": "Table header for a site host name."
+  },
+  "tableLanguage": {
+    "message": "Мова",
+    "description": "Table header for a language."
+  },
+  "tableUpdated": {
+    "message": "Оновлено",
+    "description": "Table header for an update time."
+  },
+  "buttonRemove": {
+    "message": "Видалити",
+    "description": "Button that removes one saved entry."
+  },
+  "headingRememberedCorrections": {
+    "message": "Запам'ятані автоматичні виправлення",
+    "description": "Heading for remembered automatic corrections."
+  },
+  "buttonClearAll": {
+    "message": "Очистити все",
+    "description": "Button that clears all remembered corrections."
+  },
+  "emptyRememberedCorrections": {
+    "message": "Поки що автоматичні виправлення не запам'ятовуються.",
+    "description": "Empty state for remembered corrections."
+  },
+  "tableCorrection": {
+    "message": "Виправлення",
+    "description": "Table header for a corrected language."
+  },
+  "tableDeclared": {
+    "message": "Задекларовані",
+    "description": "Table header for the declared page language."
+  },
+  "confirmClearRemembered": {
+    "message": "Видалити всі збережені автоматичні виправлення мови?",
+    "description": "Confirmation before clearing all remembered corrections."
+  },
+  "statusRemovedOverride": {
+    "message": "Видалено перевизначення для $1.",
+    "description": "Status after removing a manual override. $1 is the site host name."
+  },
+  "statusRemovedRemembered": {
+    "message": "Видалено запам'ятовану мову для $1.",
+    "description": "Status after removing a remembered correction. $1 is the site host name."
+  },
+  "statusClearedRemembered": {
+    "message": "Виправлення мови, що запам’яталися, видалено.",
+    "description": "Status after clearing all remembered corrections."
+  },
+  "timestampUnknown": {
+    "message": "Невідомо",
+    "description": "Empty-state label for a missing timestamp."
+  },
+  "languageNotSet": {
+    "message": "Не встановлено",
+    "description": "Empty-state label for a missing language tag."
+  }
+}

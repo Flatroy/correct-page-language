@@ -1,0 +1,286 @@
+{
+  "extensionName": {
+    "message": "పేజీ భాష సవరణ",
+    "description": "Extension name shown in Chrome and the Chrome Web Store."
+  },
+  "extensionDescription": {
+    "message": "క్రోమ్ ట్రాన్స్‌లేట్ సరైన మూల భాషను ఉపయోగించేలా, తప్పు పేజీ భాష మెటాడేటాను సరిదిద్దుతుంది.",
+    "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  },
+  "popupTagline": {
+    "message": "Chrome Translate ఉపయోగించే పేజీ భాషను సరిచేయండి.",
+    "description": "Short explanation below the popup title."
+  },
+  "statusActive": {
+    "message": "చురుకుగా ఉంది",
+    "description": "Badge shown when a language correction is active."
+  },
+  "statusWatching": {
+    "message": "సవరణ లేదు",
+    "description": "Badge shown when no language correction is active."
+  },
+  "statusLoading": {
+    "message": "పేజీ భాషను చదువుతోంది…",
+    "description": "Loading message in the popup."
+  },
+  "errorUnsupportedPage": {
+    "message": "ఈ ఎక్స్‌టెన్షన్ సాధారణ HTTP మరియు HTTPS పేజీలను మాత్రమే తనిఖీ చేయగలదు. ఒక సాధారణ వెబ్ పేజీని తెరిచి, మళ్లీ ప్రయత్నించండి.",
+    "description": "Popup error for browser pages and unsupported URLs."
+  },
+  "errorContentScriptUnavailable": {
+    "message": "పేజీ కంటెంట్ స్క్రిప్ట్ అందుబాటులో లేదు. పేజీని రీలోడ్ చేసి, మళ్ళీ ప్రయత్నించండి.",
+    "description": "Popup error when the content script cannot be reached."
+  },
+  "statusReloadPrompt": {
+    "message": "పూర్తయింది. Chrome ఇప్పటికే దాని అనువాద ప్రాంప్ట్‌ను తెరిచి ఉంటే, పేజీని రీలోడ్ చేయండి.",
+    "description": "Success message after changing page language state."
+  },
+  "statusSettingsSaved": {
+    "message": "సెట్టింగ్‌లు సేవ్ చేయబడ్డాయి.",
+    "description": "Success message after saving settings."
+  },
+  "errorSettingsSave": {
+    "message": "సెట్టింగ్‌లను సేవ్ చేయలేకపోయాము.",
+    "description": "Error message when settings cannot be saved."
+  },
+  "errorInvalidLanguageTag": {
+    "message": "ఒక భాషను ఎంచుకోండి లేదా చెల్లుబాటు అయ్యే BCP 47 భాషా ట్యాగ్‌ను నమోదు చేయండి.",
+    "description": "Validation error for the manual language override."
+  },
+  "buttonDetectAgain": {
+    "message": "మళ్లీ గుర్తించు",
+    "description": "Button that runs language detection again."
+  },
+  "labelDeclared": {
+    "message": "ప్రకటించబడింది",
+    "description": "Label for the language declared by the page."
+  },
+  "labelCurrentLanguage": {
+    "message": "ప్రస్తుత భాష",
+    "description": "Label for the current HTML lang attribute."
+  },
+  "labelDetected": {
+    "message": "పసిగట్టింది",
+    "description": "Label for the detected page language."
+  },
+  "labelCorrection": {
+    "message": "సవరణ",
+    "description": "Label for the active correction decision."
+  },
+  "detectionSummary": {
+    "message": "$1 · $2% · $3",
+    "description": "Detected language summary. $1 is the language label, $2 is the confidence percentage, and $3 is the reliability label."
+  },
+  "detectionReliable": {
+    "message": "విశ్వసనీయమైన",
+    "description": "Reliability label for a confident detection."
+  },
+  "detectionLowConfidence": {
+    "message": "తక్కువ విశ్వసనీయత",
+    "description": "Reliability label for a weak detection."
+  },
+  "detectionNoVisibleText": {
+    "message": "కనిపించే టెక్స్ట్ కనుగొనబడలేదు",
+    "description": "Detection state when the page has no usable visible text."
+  },
+  "detectionUndetermined": {
+    "message": "క్రోమ్ దానిని నిర్ధారించలేకపోయింది",
+    "description": "Detection state when Chrome cannot determine the language."
+  },
+  "detectionNotRun": {
+    "message": "డిటెక్షన్ ఇంకా నడవలేదు",
+    "description": "Detection state before detection starts."
+  },
+  "detectionUnavailable": {
+    "message": "పరిశీలన అందుబాటులో లేదు",
+    "description": "Detection state when detection is unavailable."
+  },
+  "correctionManualOverride": {
+    "message": "మ్యాన్యువల్ భాషా అధిలిపితి: $1",
+    "description": "Correction state for a manual override. $1 is the language label."
+  },
+  "correctionRemembered": {
+    "message": "గుర్తుంచుకున్న సవరణ: $1",
+    "description": "Correction state for a remembered correction. $1 is the language label."
+  },
+  "correctionDetected": {
+    "message": "పసిగట్టిన సవరణ: $1",
+    "description": "Correction state for an automatic correction. $1 is the language label."
+  },
+  "correctionAlreadyCorrect": {
+    "message": "ప్రకటించిన భాష ఇప్పటికే పేజీకి సరిపోలుతోంది",
+    "description": "Correction state when no change is needed."
+  },
+  "correctionExtensionDisabled": {
+    "message": "ఈ పొడిగింపు నిలిపివేయబడింది",
+    "description": "Correction state when the extension is disabled."
+  },
+  "correctionAutomaticDisabled": {
+    "message": "స్వయంచాలక గుర్తింపు నిలిపివేయబడింది",
+    "description": "Correction state when automatic detection is disabled."
+  },
+  "correctionLowConfidence": {
+    "message": "పరిశీలన విశ్వాసం పరిమితి కంటే తక్కువగా ఉంది",
+    "description": "Correction state when detection confidence is too low."
+  },
+  "correctionNone": {
+    "message": "సరిదిద్దడం ఏదీ చురుకుగా లేదు",
+    "description": "Correction state when no correction is active."
+  },
+  "labelEnableCorrection": {
+    "message": "భాష సవరణను ప్రారంభించండి",
+    "description": "Checkbox label for enabling the extension."
+  },
+  "labelAutomaticDetection": {
+    "message": "పేజీ భాషను స్వయంచాలకంగా గుర్తించండి",
+    "description": "Checkbox label for automatic detection."
+  },
+  "labelManualOverrideSite": {
+    "message": "ఈ సైట్ కోసం మాన్యువల్ ఓవర్‌రైడ్",
+    "description": "Label for the manual site override language selector."
+  },
+  "optionChooseLanguage": {
+    "message": "ఒక భాషను ఎంచుకోండి",
+    "description": "Placeholder option in the language selector."
+  },
+  "labelCustomLanguageTag": {
+    "message": "కస్టమ్ భాషా ట్యాగ్",
+    "description": "Label for the custom BCP 47 language tag field."
+  },
+  "placeholderCustomLanguageTag": {
+    "message": "ఉదాహరణ: fr, uk, zh-CN",
+    "description": "Placeholder examples for the custom language tag field."
+  },
+  "helpCustomLanguageTag": {
+    "message": "కస్టమ్ ట్యాగ్ పూరించినప్పుడు సెలెక్ట్ విలువను భర్తీ చేస్తుంది.",
+    "description": "Help text for the custom language tag field."
+  },
+  "buttonSaveOverride": {
+    "message": "భాష ఓవర్‌రైడ్‌ను సేవ్ చేయండి",
+    "description": "Button that saves a manual language override."
+  },
+  "buttonUseDetected": {
+    "message": "పసిగట్టిన భాషను ఉపయోగించండి",
+    "description": "Button that uses the detected language as the manual override."
+  },
+  "buttonClear": {
+    "message": "స్పష్టమైన ఓవర్‌రైడ్",
+    "description": "Button that clears the manual override."
+  },
+  "footerLocalDetection": {
+    "message": "పరిశీలన Chromeలో స్థానికంగా నడుస్తుంది.",
+    "description": "Privacy note in the popup footer."
+  },
+  "buttonOptions": {
+    "message": "ఎంపికలు",
+    "description": "Button that opens the options page."
+  },
+  "ariaCurrentPageStatus": {
+    "message": "ప్రస్తుత పేజీ భాష స్థితి",
+    "description": "Accessible label for the popup status section."
+  },
+  "ariaAutomaticSettings": {
+    "message": "స్వయంచాలక సవరణ సెట్టింగ్‌లు",
+    "description": "Accessible label for the popup settings section."
+  },
+  "ariaManualOverride": {
+    "message": "మ్యాన్యువల్ భాషా అధిలిపితి",
+    "description": "Accessible label for the popup manual override section."
+  },
+  "optionsTitle": {
+    "message": "పేజీ భాష సవరణ ఎంపికలు",
+    "description": "Options page title and heading."
+  },
+  "optionsIntro": {
+    "message": "ప్రతి సైట్‌కు ఆటోమేటిక్ డిటెక్షన్ మరియు నిల్వ చేయబడిన భాషా సవరణలను నియంత్రించండి.",
+    "description": "Introduction on the options page."
+  },
+  "optionsLoading": {
+    "message": "సెట్టింగ్‌లు లోడ్ అవుతున్నాయి…",
+    "description": "Loading message on the options page."
+  },
+  "headingGeneral": {
+    "message": "సాధారణం",
+    "description": "Heading for general settings."
+  },
+  "labelRememberDetected": {
+    "message": "ప్రతి సైట్‌కు నమ్మకమైన ఆటోమేటిక్ సవరణలు గుర్తుంచుకోండి",
+    "description": "Checkbox label for remembering confident automatic corrections."
+  },
+  "labelMinimumConfidence": {
+    "message": "కనీస గుర్తింపు విశ్వాసం: $1%",
+    "description": "Label for the confidence threshold. $1 is the percentage number."
+  },
+  "helpMinimumConfidence": {
+    "message": "అధిక విలువలు తప్పుడు సవరణలను తగ్గిస్తాయి. ఈ విలువ Chrome యొక్క స్థానిక డిటెక్టర్ నివేదించిన శాతం.",
+    "description": "Help text for the confidence threshold."
+  },
+  "headingManualOverrides": {
+    "message": "మాన్యువల్ ఓవర్‌రైడ్‌లు",
+    "description": "Heading for manual site overrides."
+  },
+  "emptyManualOverrides": {
+    "message": "మాన్యువల్ ఓవర్‌రైడ్‌లు లేవు. ఒకదాన్ని జోడించడానికి సైట్‌లో ఎక్స్‌టెన్షన్ పాపప్‌ను ఉపయోగించండి.",
+    "description": "Empty state for manual overrides."
+  },
+  "tableSite": {
+    "message": "సైట్",
+    "description": "Table header for a site host name."
+  },
+  "tableLanguage": {
+    "message": "భాష",
+    "description": "Table header for a language."
+  },
+  "tableUpdated": {
+    "message": "నవీకరించబడింది",
+    "description": "Table header for an update time."
+  },
+  "buttonRemove": {
+    "message": "తొలగించు",
+    "description": "Button that removes one saved entry."
+  },
+  "headingRememberedCorrections": {
+    "message": "గుర్తుంచుకున్న స్వయంచాలక సవరణలు",
+    "description": "Heading for remembered automatic corrections."
+  },
+  "buttonClearAll": {
+    "message": "అన్నింటినీ తొలగించండి",
+    "description": "Button that clears all remembered corrections."
+  },
+  "emptyRememberedCorrections": {
+    "message": "ఇంకా ఎలాంటి స్వయంచాలక సవరణలు గుర్తుంచుకోబడలేదు.",
+    "description": "Empty state for remembered corrections."
+  },
+  "tableCorrection": {
+    "message": "సవరణ",
+    "description": "Table header for a corrected language."
+  },
+  "tableDeclared": {
+    "message": "ప్రకటించబడింది",
+    "description": "Table header for the declared page language."
+  },
+  "confirmClearRemembered": {
+    "message": "గుర్తుంచుకున్న అన్ని స్వయంచాలక భాషా సవరణలను తొలగించాలా?",
+    "description": "Confirmation before clearing all remembered corrections."
+  },
+  "statusRemovedOverride": {
+    "message": "$1 కోసం ఓవర్‌రైడ్‌ను తొలగించబడింది.",
+    "description": "Status after removing a manual override. $1 is the site host name."
+  },
+  "statusRemovedRemembered": {
+    "message": "$1 కోసం గుర్తుంచుకున్న భాషను తొలగించబడింది.",
+    "description": "Status after removing a remembered correction. $1 is the site host name."
+  },
+  "statusClearedRemembered": {
+    "message": "గుర్తుంచుకున్న భాష సవరణలు తొలగించబడ్డాయి.",
+    "description": "Status after clearing all remembered corrections."
+  },
+  "timestampUnknown": {
+    "message": "అజ్ఞాతం",
+    "description": "Empty-state label for a missing timestamp."
+  },
+  "languageNotSet": {
+    "message": "సెట్ చేయబడలేదు",
+    "description": "Empty-state label for a missing language tag."
+  }
+}

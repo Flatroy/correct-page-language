@@ -1,0 +1,286 @@
+{
+  "extensionName": {
+    "message": "Sửa lỗi ngôn ngữ trang",
+    "description": "Extension name shown in Chrome and the Chrome Web Store."
+  },
+  "extensionDescription": {
+    "message": "Sửa các thông tin siêu dữ liệu ngôn ngữ trang web bị sai để Chrome Translate sử dụng ngôn ngữ nguồn chính xác.",
+    "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  },
+  "popupTagline": {
+    "message": "Sửa ngôn ngữ trang được Chrome Translate sử dụng.",
+    "description": "Short explanation below the popup title."
+  },
+  "statusActive": {
+    "message": "Đang hoạt động",
+    "description": "Badge shown when a language correction is active."
+  },
+  "statusWatching": {
+    "message": "Không sửa chữa",
+    "description": "Badge shown when no language correction is active."
+  },
+  "statusLoading": {
+    "message": "Đang đọc ngôn ngữ của trang…",
+    "description": "Loading message in the popup."
+  },
+  "errorUnsupportedPage": {
+    "message": "Tiện ích mở rộng này chỉ có thể kiểm tra các trang web HTTP và HTTPS thông thường. Hãy mở một trang web thông thường và thử lại.",
+    "description": "Popup error for browser pages and unsupported URLs."
+  },
+  "errorContentScriptUnavailable": {
+    "message": "Tập lệnh nội dung trang hiện không khả dụng. Vui lòng tải lại trang, sau đó thử lại.",
+    "description": "Popup error when the content script cannot be reached."
+  },
+  "statusReloadPrompt": {
+    "message": "Xong. Tải lại trang nếu Chrome đã hiển thị hộp thoại dịch.",
+    "description": "Success message after changing page language state."
+  },
+  "statusSettingsSaved": {
+    "message": "Cài đặt đã được lưu.",
+    "description": "Success message after saving settings."
+  },
+  "errorSettingsSave": {
+    "message": "Không thể lưu cài đặt.",
+    "description": "Error message when settings cannot be saved."
+  },
+  "errorInvalidLanguageTag": {
+    "message": "Chọn một ngôn ngữ hoặc nhập thẻ ngôn ngữ BCP 47 hợp lệ.",
+    "description": "Validation error for the manual language override."
+  },
+  "buttonDetectAgain": {
+    "message": "Phát hiện lại",
+    "description": "Button that runs language detection again."
+  },
+  "labelDeclared": {
+    "message": "Đã khai báo",
+    "description": "Label for the language declared by the page."
+  },
+  "labelCurrentLanguage": {
+    "message": "Ngôn ngữ hiện tại",
+    "description": "Label for the current HTML lang attribute."
+  },
+  "labelDetected": {
+    "message": "Đã phát hiện",
+    "description": "Label for the detected page language."
+  },
+  "labelCorrection": {
+    "message": "Sửa lỗi",
+    "description": "Label for the active correction decision."
+  },
+  "detectionSummary": {
+    "message": "$1 · $2% · $3",
+    "description": "Detected language summary. $1 is the language label, $2 is the confidence percentage, and $3 is the reliability label."
+  },
+  "detectionReliable": {
+    "message": "đáng tin cậy",
+    "description": "Reliability label for a confident detection."
+  },
+  "detectionLowConfidence": {
+    "message": "độ tin cậy thấp",
+    "description": "Reliability label for a weak detection."
+  },
+  "detectionNoVisibleText": {
+    "message": "Không tìm thấy văn bản hiển thị",
+    "description": "Detection state when the page has no usable visible text."
+  },
+  "detectionUndetermined": {
+    "message": "Chrome không thể xác định được",
+    "description": "Detection state when Chrome cannot determine the language."
+  },
+  "detectionNotRun": {
+    "message": "Chức năng phát hiện chưa được chạy",
+    "description": "Detection state before detection starts."
+  },
+  "detectionUnavailable": {
+    "message": "Không thể phát hiện",
+    "description": "Detection state when detection is unavailable."
+  },
+  "correctionManualOverride": {
+    "message": "Ghi đè ngôn ngữ thủ công: $1",
+    "description": "Correction state for a manual override. $1 is the language label."
+  },
+  "correctionRemembered": {
+    "message": "Sửa lỗi đã lưu: $1",
+    "description": "Correction state for a remembered correction. $1 is the language label."
+  },
+  "correctionDetected": {
+    "message": "Đã phát hiện cần sửa: $1",
+    "description": "Correction state for an automatic correction. $1 is the language label."
+  },
+  "correctionAlreadyCorrect": {
+    "message": "Ngôn ngữ đã khai báo đã khớp với trang",
+    "description": "Correction state when no change is needed."
+  },
+  "correctionExtensionDisabled": {
+    "message": "Tiện ích mở rộng hiện đang bị vô hiệu hóa",
+    "description": "Correction state when the extension is disabled."
+  },
+  "correctionAutomaticDisabled": {
+    "message": "Tính năng phát hiện tự động đã bị tắt",
+    "description": "Correction state when automatic detection is disabled."
+  },
+  "correctionLowConfidence": {
+    "message": "Mức độ tin cậy của việc phát hiện nằm dưới ngưỡng",
+    "description": "Correction state when detection confidence is too low."
+  },
+  "correctionNone": {
+    "message": "Không có chỉnh sửa nào đang hoạt động",
+    "description": "Correction state when no correction is active."
+  },
+  "labelEnableCorrection": {
+    "message": "Bật tính năng sửa lỗi ngôn ngữ",
+    "description": "Checkbox label for enabling the extension."
+  },
+  "labelAutomaticDetection": {
+    "message": "Tự động phát hiện ngôn ngữ của trang",
+    "description": "Checkbox label for automatic detection."
+  },
+  "labelManualOverrideSite": {
+    "message": "Ghi đè thủ công cho trang web này",
+    "description": "Label for the manual site override language selector."
+  },
+  "optionChooseLanguage": {
+    "message": "Chọn ngôn ngữ",
+    "description": "Placeholder option in the language selector."
+  },
+  "labelCustomLanguageTag": {
+    "message": "Thẻ ngôn ngữ tùy chỉnh",
+    "description": "Label for the custom BCP 47 language tag field."
+  },
+  "placeholderCustomLanguageTag": {
+    "message": "Ví dụ: fr, uk, zh-CN",
+    "description": "Placeholder examples for the custom language tag field."
+  },
+  "helpCustomLanguageTag": {
+    "message": "Một thẻ tùy chỉnh sẽ thay thế giá trị của trường chọn khi được điền vào.",
+    "description": "Help text for the custom language tag field."
+  },
+  "buttonSaveOverride": {
+    "message": "Lưu cài đặt thay thế ngôn ngữ",
+    "description": "Button that saves a manual language override."
+  },
+  "buttonUseDetected": {
+    "message": "Sử dụng ngôn ngữ được phát hiện",
+    "description": "Button that uses the detected language as the manual override."
+  },
+  "buttonClear": {
+    "message": "Xóa ghi đè",
+    "description": "Button that clears the manual override."
+  },
+  "footerLocalDetection": {
+    "message": "Quá trình phát hiện được thực hiện cục bộ trong Chrome.",
+    "description": "Privacy note in the popup footer."
+  },
+  "buttonOptions": {
+    "message": "Tùy chọn",
+    "description": "Button that opens the options page."
+  },
+  "ariaCurrentPageStatus": {
+    "message": "Trạng thái ngôn ngữ của trang hiện tại",
+    "description": "Accessible label for the popup status section."
+  },
+  "ariaAutomaticSettings": {
+    "message": "Cài đặt sửa lỗi tự động",
+    "description": "Accessible label for the popup settings section."
+  },
+  "ariaManualOverride": {
+    "message": "Ghi đè ngôn ngữ thủ công",
+    "description": "Accessible label for the popup manual override section."
+  },
+  "optionsTitle": {
+    "message": "Tùy chọn Sửa lỗi Ngôn ngữ Trang",
+    "description": "Options page title and heading."
+  },
+  "optionsIntro": {
+    "message": "Quản lý tính năng phát hiện tự động và các chỉnh sửa ngôn ngữ được lưu trữ cho từng trang web.",
+    "description": "Introduction on the options page."
+  },
+  "optionsLoading": {
+    "message": "Đang tải cài đặt…",
+    "description": "Loading message on the options page."
+  },
+  "headingGeneral": {
+    "message": "Chung",
+    "description": "Heading for general settings."
+  },
+  "labelRememberDetected": {
+    "message": "Hãy ghi nhớ các chỉnh sửa tự động đáng tin cậy cho từng trang web",
+    "description": "Checkbox label for remembering confident automatic corrections."
+  },
+  "labelMinimumConfidence": {
+    "message": "Mức độ tin cậy tối thiểu khi phát hiện: $1%",
+    "description": "Label for the confidence threshold. $1 is the percentage number."
+  },
+  "helpMinimumConfidence": {
+    "message": "Giá trị cao hơn sẽ giảm thiểu các trường hợp sửa sai không chính xác. Giá trị này là tỷ lệ phần trăm được báo cáo bởi công cụ phát hiện ngôn ngữ địa phương của Chrome.",
+    "description": "Help text for the confidence threshold."
+  },
+  "headingManualOverrides": {
+    "message": "Ghi đè thủ công",
+    "description": "Heading for manual site overrides."
+  },
+  "emptyManualOverrides": {
+    "message": "Không cho phép thay đổi thủ công. Sử dụng cửa sổ bật lên của tiện ích mở rộng trên trang web để thêm một mục.",
+    "description": "Empty state for manual overrides."
+  },
+  "tableSite": {
+    "message": "Trang web",
+    "description": "Table header for a site host name."
+  },
+  "tableLanguage": {
+    "message": "Ngôn ngữ",
+    "description": "Table header for a language."
+  },
+  "tableUpdated": {
+    "message": "Đã cập nhật",
+    "description": "Table header for an update time."
+  },
+  "buttonRemove": {
+    "message": "Xóa",
+    "description": "Button that removes one saved entry."
+  },
+  "headingRememberedCorrections": {
+    "message": "Các chỉnh sửa tự động đã được lưu lại",
+    "description": "Heading for remembered automatic corrections."
+  },
+  "buttonClearAll": {
+    "message": "Xóa tất cả",
+    "description": "Button that clears all remembered corrections."
+  },
+  "emptyRememberedCorrections": {
+    "message": "Hiện tại, các chỉnh sửa tự động vẫn chưa được lưu lại.",
+    "description": "Empty state for remembered corrections."
+  },
+  "tableCorrection": {
+    "message": "Sửa lỗi",
+    "description": "Table header for a corrected language."
+  },
+  "tableDeclared": {
+    "message": "Đã khai báo",
+    "description": "Table header for the declared page language."
+  },
+  "confirmClearRemembered": {
+    "message": "Xóa tất cả các chỉnh sửa ngôn ngữ tự động đã lưu?",
+    "description": "Confirmation before clearing all remembered corrections."
+  },
+  "statusRemovedOverride": {
+    "message": "Đã loại bỏ tùy chọn ghi đè cho $1.",
+    "description": "Status after removing a manual override. $1 is the site host name."
+  },
+  "statusRemovedRemembered": {
+    "message": "Đã xóa ngôn ngữ đã lưu cho $1.",
+    "description": "Status after removing a remembered correction. $1 is the site host name."
+  },
+  "statusClearedRemembered": {
+    "message": "Các chỉnh sửa ngôn ngữ đã được lưu trước đây đã bị xóa.",
+    "description": "Status after clearing all remembered corrections."
+  },
+  "timestampUnknown": {
+    "message": "Không xác định",
+    "description": "Empty-state label for a missing timestamp."
+  },
+  "languageNotSet": {
+    "message": "Chưa được thiết lập",
+    "description": "Empty-state label for a missing language tag."
+  }
+}

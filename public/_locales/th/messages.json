@@ -1,0 +1,286 @@
+{
+  "extensionName": {
+    "message": "การแก้ไขภาษาของหน้า",
+    "description": "Extension name shown in Chrome and the Chrome Web Store."
+  },
+  "extensionDescription": {
+    "message": "แก้ไขข้อมูลเมตาดาต้าภาษาของหน้าเว็บที่ผิด เพื่อให้ Chrome Translate ใช้ภาษาต้นฉบับอย่างถูกต้อง",
+    "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  },
+  "popupTagline": {
+    "message": "แก้ไขภาษาของหน้าเว็บที่ Chrome Translate ใช้",
+    "description": "Short explanation below the popup title."
+  },
+  "statusActive": {
+    "message": "กำลังทำงาน",
+    "description": "Badge shown when a language correction is active."
+  },
+  "statusWatching": {
+    "message": "ไม่มีการแก้ไข",
+    "description": "Badge shown when no language correction is active."
+  },
+  "statusLoading": {
+    "message": "กำลังอ่านภาษาของหน้า…",
+    "description": "Loading message in the popup."
+  },
+  "errorUnsupportedPage": {
+    "message": "ส่วนขยายนี้สามารถตรวจสอบได้เฉพาะหน้าเว็บ HTTP และ HTTPS ปกติเท่านั้น โปรดเปิดหน้าเว็บปกติและลองอีกครั้ง",
+    "description": "Popup error for browser pages and unsupported URLs."
+  },
+  "errorContentScriptUnavailable": {
+    "message": "สคริปต์เนื้อหาหน้าเว็บไม่สามารถใช้งานได้ โปรดรีเฟรชหน้าเว็บ แล้วลองอีกครั้ง",
+    "description": "Popup error when the content script cannot be reached."
+  },
+  "statusReloadPrompt": {
+    "message": "เสร็จแล้ว โปรดโหลดหน้าใหม่หาก Chrome ได้เปิดหน้าต่างขอแปลแล้ว",
+    "description": "Success message after changing page language state."
+  },
+  "statusSettingsSaved": {
+    "message": "การตั้งค่าได้บันทึกแล้ว",
+    "description": "Success message after saving settings."
+  },
+  "errorSettingsSave": {
+    "message": "ไม่สามารถบันทึกการตั้งค่าได้",
+    "description": "Error message when settings cannot be saved."
+  },
+  "errorInvalidLanguageTag": {
+    "message": "เลือกภาษาหรือป้อนแท็กภาษา BCP 47 ที่ถูกต้อง",
+    "description": "Validation error for the manual language override."
+  },
+  "buttonDetectAgain": {
+    "message": "ตรวจหาอีกครั้ง",
+    "description": "Button that runs language detection again."
+  },
+  "labelDeclared": {
+    "message": "ประกาศ",
+    "description": "Label for the language declared by the page."
+  },
+  "labelCurrentLanguage": {
+    "message": "ภาษาปัจจุบัน",
+    "description": "Label for the current HTML lang attribute."
+  },
+  "labelDetected": {
+    "message": "ตรวจพบ",
+    "description": "Label for the detected page language."
+  },
+  "labelCorrection": {
+    "message": "การแก้ไข",
+    "description": "Label for the active correction decision."
+  },
+  "detectionSummary": {
+    "message": "$1 · $2% · $3",
+    "description": "Detected language summary. $1 is the language label, $2 is the confidence percentage, and $3 is the reliability label."
+  },
+  "detectionReliable": {
+    "message": "เชื่อถือได้",
+    "description": "Reliability label for a confident detection."
+  },
+  "detectionLowConfidence": {
+    "message": "ความมั่นใจต่ำ",
+    "description": "Reliability label for a weak detection."
+  },
+  "detectionNoVisibleText": {
+    "message": "ไม่พบข้อความที่แสดง",
+    "description": "Detection state when the page has no usable visible text."
+  },
+  "detectionUndetermined": {
+    "message": "Chrome ไม่สามารถกำหนดได้",
+    "description": "Detection state when Chrome cannot determine the language."
+  },
+  "detectionNotRun": {
+    "message": "การตรวจจับยังไม่ถูกดำเนินการ",
+    "description": "Detection state before detection starts."
+  },
+  "detectionUnavailable": {
+    "message": "ไม่สามารถตรวจหาได้",
+    "description": "Detection state when detection is unavailable."
+  },
+  "correctionManualOverride": {
+    "message": "การเปลี่ยนภาษาแบบมือ: $1",
+    "description": "Correction state for a manual override. $1 is the language label."
+  },
+  "correctionRemembered": {
+    "message": "การแก้ไขที่บันทึกไว้: $1",
+    "description": "Correction state for a remembered correction. $1 is the language label."
+  },
+  "correctionDetected": {
+    "message": "การแก้ไขที่ตรวจพบ: $1",
+    "description": "Correction state for an automatic correction. $1 is the language label."
+  },
+  "correctionAlreadyCorrect": {
+    "message": "ภาษาที่ระบุไว้แล้วตรงกับภาษาของหน้า",
+    "description": "Correction state when no change is needed."
+  },
+  "correctionExtensionDisabled": {
+    "message": "ส่วนขยายนี้ถูกปิดใช้งาน",
+    "description": "Correction state when the extension is disabled."
+  },
+  "correctionAutomaticDisabled": {
+    "message": "การตรวจจับอัตโนมัติถูกปิด",
+    "description": "Correction state when automatic detection is disabled."
+  },
+  "correctionLowConfidence": {
+    "message": "ระดับความมั่นใจในการตรวจพบอยู่ต่ำกว่าค่าเกณฑ์",
+    "description": "Correction state when detection confidence is too low."
+  },
+  "correctionNone": {
+    "message": "ไม่มีการแก้ไขใดที่กำลังทำงาน",
+    "description": "Correction state when no correction is active."
+  },
+  "labelEnableCorrection": {
+    "message": "เปิดใช้งานการแก้ไขภาษา",
+    "description": "Checkbox label for enabling the extension."
+  },
+  "labelAutomaticDetection": {
+    "message": "ตรวจหาภาษาของหน้าเว็บโดยอัตโนมัติ",
+    "description": "Checkbox label for automatic detection."
+  },
+  "labelManualOverrideSite": {
+    "message": "การแทนที่ด้วยมือสำหรับเว็บไซต์นี้",
+    "description": "Label for the manual site override language selector."
+  },
+  "optionChooseLanguage": {
+    "message": "เลือกภาษา",
+    "description": "Placeholder option in the language selector."
+  },
+  "labelCustomLanguageTag": {
+    "message": "แท็กภาษาที่กำหนดเอง",
+    "description": "Label for the custom BCP 47 language tag field."
+  },
+  "placeholderCustomLanguageTag": {
+    "message": "ตัวอย่าง: fr, uk, zh-CN",
+    "description": "Placeholder examples for the custom language tag field."
+  },
+  "helpCustomLanguageTag": {
+    "message": "เมื่อกรอกข้อมูลแล้ว แท็กที่กำหนดเองจะแทนที่ค่าของตัวเลือก",
+    "description": "Help text for the custom language tag field."
+  },
+  "buttonSaveOverride": {
+    "message": "บันทึกการแทนที่ภาษา",
+    "description": "Button that saves a manual language override."
+  },
+  "buttonUseDetected": {
+    "message": "ใช้ภาษาที่ตรวจพบ",
+    "description": "Button that uses the detected language as the manual override."
+  },
+  "buttonClear": {
+    "message": "ล้างการแทนที่",
+    "description": "Button that clears the manual override."
+  },
+  "footerLocalDetection": {
+    "message": "การตรวจหาข้อมูลดำเนินการแบบท้องถิ่นใน Chrome",
+    "description": "Privacy note in the popup footer."
+  },
+  "buttonOptions": {
+    "message": "ตัวเลือก",
+    "description": "Button that opens the options page."
+  },
+  "ariaCurrentPageStatus": {
+    "message": "สถานะภาษาของหน้าปัจจุบัน",
+    "description": "Accessible label for the popup status section."
+  },
+  "ariaAutomaticSettings": {
+    "message": "การตั้งค่าการแก้ไขอัตโนมัติ",
+    "description": "Accessible label for the popup settings section."
+  },
+  "ariaManualOverride": {
+    "message": "การเปลี่ยนภาษาแบบแมนนวล",
+    "description": "Accessible label for the popup manual override section."
+  },
+  "optionsTitle": {
+    "message": "ตัวเลือกการแก้ไขภาษาของหน้า",
+    "description": "Options page title and heading."
+  },
+  "optionsIntro": {
+    "message": "ควบคุมการตรวจจับอัตโนมัติและการแก้ไขภาษาที่เก็บไว้สำหรับแต่ละเว็บไซต์",
+    "description": "Introduction on the options page."
+  },
+  "optionsLoading": {
+    "message": "กำลังโหลดการตั้งค่า…",
+    "description": "Loading message on the options page."
+  },
+  "headingGeneral": {
+    "message": "ทั่วไป",
+    "description": "Heading for general settings."
+  },
+  "labelRememberDetected": {
+    "message": "โปรดจำไว้ว่า การแก้ไขอัตโนมัติจะดำเนินการอย่างมั่นใจตามแต่ละเว็บไซต์",
+    "description": "Checkbox label for remembering confident automatic corrections."
+  },
+  "labelMinimumConfidence": {
+    "message": "ระดับความมั่นใจในการตรวจจับขั้นต่ำ: $1%",
+    "description": "Label for the confidence threshold. $1 is the percentage number."
+  },
+  "helpMinimumConfidence": {
+    "message": "ค่าที่สูงขึ้นจะลดการแก้ไขผิดพลาด ค่านี้คือเปอร์เซ็นต์ที่รายงานโดยตัวตรวจจับภาษาท้องถิ่นของ Chrome",
+    "description": "Help text for the confidence threshold."
+  },
+  "headingManualOverrides": {
+    "message": "การแทนที่ด้วยมือ",
+    "description": "Heading for manual site overrides."
+  },
+  "emptyManualOverrides": {
+    "message": "ไม่มีการแทนที่ด้วยมือ ให้ใช้หน้าต่างป๊อปอัพของส่วนขยายบนเว็บไซต์เพื่อเพิ่มข้อความ",
+    "description": "Empty state for manual overrides."
+  },
+  "tableSite": {
+    "message": "เว็บไซต์",
+    "description": "Table header for a site host name."
+  },
+  "tableLanguage": {
+    "message": "ภาษา",
+    "description": "Table header for a language."
+  },
+  "tableUpdated": {
+    "message": "อัปเดต",
+    "description": "Table header for an update time."
+  },
+  "buttonRemove": {
+    "message": "ลบ",
+    "description": "Button that removes one saved entry."
+  },
+  "headingRememberedCorrections": {
+    "message": "การแก้ไขอัตโนมัติที่บันทึกไว้",
+    "description": "Heading for remembered automatic corrections."
+  },
+  "buttonClearAll": {
+    "message": "ลบทั้งหมด",
+    "description": "Button that clears all remembered corrections."
+  },
+  "emptyRememberedCorrections": {
+    "message": "ยังไม่มีการบันทึกการแก้ไขอัตโนมัติไว้",
+    "description": "Empty state for remembered corrections."
+  },
+  "tableCorrection": {
+    "message": "การแก้ไข",
+    "description": "Table header for a corrected language."
+  },
+  "tableDeclared": {
+    "message": "ประกาศ",
+    "description": "Table header for the declared page language."
+  },
+  "confirmClearRemembered": {
+    "message": "ลบการแก้ไขภาษาอัตโนมัติที่บันทึกไว้ทั้งหมดหรือไม่?",
+    "description": "Confirmation before clearing all remembered corrections."
+  },
+  "statusRemovedOverride": {
+    "message": "ได้ลบการแทนที่สำหรับ $1 แล้ว",
+    "description": "Status after removing a manual override. $1 is the site host name."
+  },
+  "statusRemovedRemembered": {
+    "message": "ได้ลบภาษาที่บันทึกไว้สำหรับ $1 แล้ว",
+    "description": "Status after removing a remembered correction. $1 is the site host name."
+  },
+  "statusClearedRemembered": {
+    "message": "การแก้ไขภาษาที่บันทึกไว้ได้ถูกลบออกแล้ว",
+    "description": "Status after clearing all remembered corrections."
+  },
+  "timestampUnknown": {
+    "message": "ไม่ทราบ",
+    "description": "Empty-state label for a missing timestamp."
+  },
+  "languageNotSet": {
+    "message": "ไม่กำหนด",
+    "description": "Empty-state label for a missing language tag."
+  }
+}

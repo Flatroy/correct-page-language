@@ -1,0 +1,286 @@
+{
+  "extensionName": {
+    "message": "Koreksi Bahasa Halaman",
+    "description": "Extension name shown in Chrome and the Chrome Web Store."
+  },
+  "extensionDescription": {
+    "message": "Memperbaiki metadata bahasa halaman yang salah sehingga Chrome Translate menggunakan bahasa sumber yang tepat.",
+    "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  },
+  "popupTagline": {
+    "message": "Perbaiki bahasa halaman yang digunakan oleh Chrome Translate.",
+    "description": "Short explanation below the popup title."
+  },
+  "statusActive": {
+    "message": "Aktif",
+    "description": "Badge shown when a language correction is active."
+  },
+  "statusWatching": {
+    "message": "Tidak ada koreksi",
+    "description": "Badge shown when no language correction is active."
+  },
+  "statusLoading": {
+    "message": "Membaca bahasa halaman…",
+    "description": "Loading message in the popup."
+  },
+  "errorUnsupportedPage": {
+    "message": "Ekstensi ini hanya dapat memeriksa halaman HTTP dan HTTPS biasa. Buka halaman web biasa dan coba lagi.",
+    "description": "Popup error for browser pages and unsupported URLs."
+  },
+  "errorContentScriptUnavailable": {
+    "message": "Skrip konten halaman tidak tersedia. Muat ulang halaman, lalu coba lagi.",
+    "description": "Popup error when the content script cannot be reached."
+  },
+  "statusReloadPrompt": {
+    "message": "Selesai. Muat ulang halaman jika Chrome telah menampilkan kotak dialog terjemahan.",
+    "description": "Success message after changing page language state."
+  },
+  "statusSettingsSaved": {
+    "message": "Pengaturan telah disimpan.",
+    "description": "Success message after saving settings."
+  },
+  "errorSettingsSave": {
+    "message": "Tidak dapat menyimpan pengaturan.",
+    "description": "Error message when settings cannot be saved."
+  },
+  "errorInvalidLanguageTag": {
+    "message": "Pilih bahasa atau masukkan tag bahasa BCP 47 yang valid.",
+    "description": "Validation error for the manual language override."
+  },
+  "buttonDetectAgain": {
+    "message": "Deteksi ulang",
+    "description": "Button that runs language detection again."
+  },
+  "labelDeclared": {
+    "message": "Dinyatakan",
+    "description": "Label for the language declared by the page."
+  },
+  "labelCurrentLanguage": {
+    "message": "Bahasa saat ini",
+    "description": "Label for the current HTML lang attribute."
+  },
+  "labelDetected": {
+    "message": "Terdeteksi",
+    "description": "Label for the detected page language."
+  },
+  "labelCorrection": {
+    "message": "Koreksi",
+    "description": "Label for the active correction decision."
+  },
+  "detectionSummary": {
+    "message": "$1 · $2% · $3",
+    "description": "Detected language summary. $1 is the language label, $2 is the confidence percentage, and $3 is the reliability label."
+  },
+  "detectionReliable": {
+    "message": "andal",
+    "description": "Reliability label for a confident detection."
+  },
+  "detectionLowConfidence": {
+    "message": "tingkat kepercayaan rendah",
+    "description": "Reliability label for a weak detection."
+  },
+  "detectionNoVisibleText": {
+    "message": "Tidak ditemukan teks yang terlihat",
+    "description": "Detection state when the page has no usable visible text."
+  },
+  "detectionUndetermined": {
+    "message": "Chrome tidak dapat menentukannya",
+    "description": "Detection state when Chrome cannot determine the language."
+  },
+  "detectionNotRun": {
+    "message": "Deteksi belum dijalankan",
+    "description": "Detection state before detection starts."
+  },
+  "detectionUnavailable": {
+    "message": "Deteksi tidak tersedia",
+    "description": "Detection state when detection is unavailable."
+  },
+  "correctionManualOverride": {
+    "message": "Penggantian bahasa secara manual: $1",
+    "description": "Correction state for a manual override. $1 is the language label."
+  },
+  "correctionRemembered": {
+    "message": "Koreksi yang disimpan: $1",
+    "description": "Correction state for a remembered correction. $1 is the language label."
+  },
+  "correctionDetected": {
+    "message": "Koreksi yang terdeteksi: $1",
+    "description": "Correction state for an automatic correction. $1 is the language label."
+  },
+  "correctionAlreadyCorrect": {
+    "message": "Bahasa yang dinyatakan sudah sesuai dengan halaman",
+    "description": "Correction state when no change is needed."
+  },
+  "correctionExtensionDisabled": {
+    "message": "Ekstensi ini dinonaktifkan",
+    "description": "Correction state when the extension is disabled."
+  },
+  "correctionAutomaticDisabled": {
+    "message": "Deteksi otomatis dinonaktifkan",
+    "description": "Correction state when automatic detection is disabled."
+  },
+  "correctionLowConfidence": {
+    "message": "Tingkat keyakinan deteksi berada di bawah ambang batas",
+    "description": "Correction state when detection confidence is too low."
+  },
+  "correctionNone": {
+    "message": "Tidak ada koreksi yang aktif",
+    "description": "Correction state when no correction is active."
+  },
+  "labelEnableCorrection": {
+    "message": "Aktifkan koreksi bahasa",
+    "description": "Checkbox label for enabling the extension."
+  },
+  "labelAutomaticDetection": {
+    "message": "Deteksi bahasa halaman secara otomatis",
+    "description": "Checkbox label for automatic detection."
+  },
+  "labelManualOverrideSite": {
+    "message": "Pengaturan manual untuk situs ini",
+    "description": "Label for the manual site override language selector."
+  },
+  "optionChooseLanguage": {
+    "message": "Pilih bahasa",
+    "description": "Placeholder option in the language selector."
+  },
+  "labelCustomLanguageTag": {
+    "message": "Tag bahasa khusus",
+    "description": "Label for the custom BCP 47 language tag field."
+  },
+  "placeholderCustomLanguageTag": {
+    "message": "Contoh: fr, uk, zh-CN",
+    "description": "Placeholder examples for the custom language tag field."
+  },
+  "helpCustomLanguageTag": {
+    "message": "Tag khusus akan menggantikan nilai select saat diisi.",
+    "description": "Help text for the custom language tag field."
+  },
+  "buttonSaveOverride": {
+    "message": "Simpan penggantian bahasa",
+    "description": "Button that saves a manual language override."
+  },
+  "buttonUseDetected": {
+    "message": "Gunakan bahasa yang terdeteksi",
+    "description": "Button that uses the detected language as the manual override."
+  },
+  "buttonClear": {
+    "message": "Hapus penggantian",
+    "description": "Button that clears the manual override."
+  },
+  "footerLocalDetection": {
+    "message": "Deteksi dilakukan secara lokal di Chrome.",
+    "description": "Privacy note in the popup footer."
+  },
+  "buttonOptions": {
+    "message": "Opsi",
+    "description": "Button that opens the options page."
+  },
+  "ariaCurrentPageStatus": {
+    "message": "Status bahasa halaman saat ini",
+    "description": "Accessible label for the popup status section."
+  },
+  "ariaAutomaticSettings": {
+    "message": "Pengaturan koreksi otomatis",
+    "description": "Accessible label for the popup settings section."
+  },
+  "ariaManualOverride": {
+    "message": "Penggantian bahasa secara manual",
+    "description": "Accessible label for the popup manual override section."
+  },
+  "optionsTitle": {
+    "message": "Opsi Koreksi Bahasa Halaman",
+    "description": "Options page title and heading."
+  },
+  "optionsIntro": {
+    "message": "Mengontrol deteksi otomatis dan koreksi bahasa yang disimpan untuk setiap situs.",
+    "description": "Introduction on the options page."
+  },
+  "optionsLoading": {
+    "message": "Memuat pengaturan…",
+    "description": "Loading message on the options page."
+  },
+  "headingGeneral": {
+    "message": "Umum",
+    "description": "Heading for general settings."
+  },
+  "labelRememberDetected": {
+    "message": "Ingatlah koreksi otomatis yang akurat per situs",
+    "description": "Checkbox label for remembering confident automatic corrections."
+  },
+  "labelMinimumConfidence": {
+    "message": "Tingkat keyakinan deteksi minimum: $1%",
+    "description": "Label for the confidence threshold. $1 is the percentage number."
+  },
+  "helpMinimumConfidence": {
+    "message": "Nilai yang lebih tinggi akan mengurangi koreksi yang salah. Nilai tersebut adalah persentase yang dilaporkan oleh detektor lokal Chrome.",
+    "description": "Help text for the confidence threshold."
+  },
+  "headingManualOverrides": {
+    "message": "Penggantian manual",
+    "description": "Heading for manual site overrides."
+  },
+  "emptyManualOverrides": {
+    "message": "Tidak ada penggantian manual. Gunakan jendela popup ekstensi di situs untuk menambahkan satu.",
+    "description": "Empty state for manual overrides."
+  },
+  "tableSite": {
+    "message": "Situs",
+    "description": "Table header for a site host name."
+  },
+  "tableLanguage": {
+    "message": "Bahasa",
+    "description": "Table header for a language."
+  },
+  "tableUpdated": {
+    "message": "Diperbarui",
+    "description": "Table header for an update time."
+  },
+  "buttonRemove": {
+    "message": "Hapus",
+    "description": "Button that removes one saved entry."
+  },
+  "headingRememberedCorrections": {
+    "message": "Koreksi otomatis yang disimpan",
+    "description": "Heading for remembered automatic corrections."
+  },
+  "buttonClearAll": {
+    "message": "Hapus semua",
+    "description": "Button that clears all remembered corrections."
+  },
+  "emptyRememberedCorrections": {
+    "message": "Belum ada koreksi otomatis yang disimpan.",
+    "description": "Empty state for remembered corrections."
+  },
+  "tableCorrection": {
+    "message": "Koreksi",
+    "description": "Table header for a corrected language."
+  },
+  "tableDeclared": {
+    "message": "Dinyatakan",
+    "description": "Table header for the declared page language."
+  },
+  "confirmClearRemembered": {
+    "message": "Hapus semua koreksi bahasa otomatis yang tersimpan?",
+    "description": "Confirmation before clearing all remembered corrections."
+  },
+  "statusRemovedOverride": {
+    "message": "Pengaturan penggantian untuk $1 telah dihapus.",
+    "description": "Status after removing a manual override. $1 is the site host name."
+  },
+  "statusRemovedRemembered": {
+    "message": "Bahasa yang disimpan untuk $1 telah dihapus.",
+    "description": "Status after removing a remembered correction. $1 is the site host name."
+  },
+  "statusClearedRemembered": {
+    "message": "Koreksi bahasa yang disimpan telah dihapus.",
+    "description": "Status after clearing all remembered corrections."
+  },
+  "timestampUnknown": {
+    "message": "Tidak diketahui",
+    "description": "Empty-state label for a missing timestamp."
+  },
+  "languageNotSet": {
+    "message": "Belum ditetapkan",
+    "description": "Empty-state label for a missing language tag."
+  }
+}

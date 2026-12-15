@@ -4,6 +4,7 @@ import {
   MINIMUM_PERCENTAGE_CEILING,
   MINIMUM_PERCENTAGE_FLOOR,
 } from "@/shared/constants"
+import { t } from "@/shared/i18n"
 import {
   languageTagLabel as languageLabel,
   timestampLabel as formatTimestamp,
@@ -47,9 +48,9 @@ async function persistSettings(): Promise<void> {
 
   try {
     await saveSettings(storageData.value.settings)
-    statusMessage.value = "Settings saved."
+    statusMessage.value = t("statusSettingsSaved")
   } catch {
-    errorMessage.value = "Could not save settings."
+    errorMessage.value = t("errorSettingsSave")
   } finally {
     isSaving.value = false
   }
@@ -58,19 +59,17 @@ async function persistSettings(): Promise<void> {
 async function removeManualOverride(hostname: string): Promise<void> {
   await clearManualOverride(hostname)
   await reloadStorage()
-  statusMessage.value = `Removed the override for ${hostname}.`
+  statusMessage.value = t("statusRemovedOverride", [hostname])
 }
 
 async function removeMemory(hostname: string): Promise<void> {
   await removeRememberedLanguage(hostname)
   await reloadStorage()
-  statusMessage.value = `Removed the remembered language for ${hostname}.`
+  statusMessage.value = t("statusRemovedRemembered", [hostname])
 }
 
 async function clearMemory(): Promise<void> {
-  const confirmed = window.confirm(
-    "Remove all remembered automatic language corrections?",
-  )
+  const confirmed = window.confirm(t("confirmClearRemembered"))
 
   if (!confirmed) {
     return
@@ -78,7 +77,7 @@ async function clearMemory(): Promise<void> {
 
   await clearRememberedLanguages()
   await reloadStorage()
-  statusMessage.value = "Remembered language corrections removed."
+  statusMessage.value = t("statusClearedRemembered")
 }
 
 onMounted(async () => {
@@ -90,10 +89,9 @@ onMounted(async () => {
 <template>
   <main class="options-shell stack">
     <header>
-      <h1>Correct Page Language Options</h1>
+      <h1>{{ t("optionsTitle") }}</h1>
       <p class="muted">
-        Control automatic detection and the language corrections stored for each
-        site.
+        {{ t("optionsIntro") }}
       </p>
     </header>
 
@@ -101,15 +99,15 @@ onMounted(async () => {
       v-if="isLoading"
       class="card"
     >
-      Loading settings…
+      {{ t("optionsLoading") }}
     </p>
 
     <template v-else>
       <section
         class="card stack"
-        aria-label="General settings"
+        :aria-label="t('headingGeneral')"
       >
-        <h2>General</h2>
+        <h2>{{ t("headingGeneral") }}</h2>
 
         <label class="row">
           <input
@@ -117,7 +115,7 @@ onMounted(async () => {
             type="checkbox"
             @change="persistSettings"
           />
-          Enable language correction
+          {{ t("labelEnableCorrection") }}
         </label>
 
         <label class="row">
@@ -127,7 +125,7 @@ onMounted(async () => {
             :disabled="!storageData.settings.enabled || isSaving"
             @change="persistSettings"
           />
-          Detect page language automatically
+          {{ t("labelAutomaticDetection") }}
         </label>
 
         <label class="row">
@@ -137,13 +135,12 @@ onMounted(async () => {
             :disabled="!storageData.settings.enabled || isSaving"
             @change="persistSettings"
           />
-          Remember confident automatic corrections per site
+          {{ t("labelRememberDetected") }}
         </label>
 
         <div>
           <label for="minimum-percentage">
-            Minimum detection confidence:
-            {{ storageData.settings.minimumPercentage }}%
+            {{ t("labelMinimumConfidence", [storageData.settings.minimumPercentage]) }}
           </label>
           <input
             id="minimum-percentage"
@@ -156,18 +153,17 @@ onMounted(async () => {
             @change="persistSettings"
           />
           <p class="help-text">
-            Higher values reduce false corrections. The value is the percentage
-            reported by Chrome's local detector.
+            {{ t("helpMinimumConfidence") }}
           </p>
         </div>
       </section>
 
       <section
         class="card stack"
-        aria-label="Manual site overrides"
+        :aria-label="t('headingManualOverrides')"
       >
         <div class="row space-between">
-          <h2>Manual overrides</h2>
+          <h2>{{ t("headingManualOverrides") }}</h2>
           <span class="badge success">{{ manualOverrideEntries.length }}</span>
         </div>
 
@@ -175,15 +171,15 @@ onMounted(async () => {
           v-if="manualOverrideEntries.length === 0"
           class="muted"
         >
-          No manual overrides. Use the extension popup on a site to add one.
+          {{ t("emptyManualOverrides") }}
         </p>
 
         <table v-else>
           <thead>
             <tr>
-              <th>Site</th>
-              <th>Language</th>
-              <th>Updated</th>
+              <th>{{ t("tableSite") }}</th>
+              <th>{{ t("tableLanguage") }}</th>
+              <th>{{ t("tableUpdated") }}</th>
               <th></th>
             </tr>
           </thead>
@@ -200,7 +196,7 @@ onMounted(async () => {
                   type="button"
                   @click="removeManualOverride(hostname)"
                 >
-                  Remove
+                  {{ t("buttonRemove") }}
                 </button>
               </td>
             </tr>
@@ -210,16 +206,16 @@ onMounted(async () => {
 
       <section
         class="card stack"
-        aria-label="Remembered automatic corrections"
+        :aria-label="t('headingRememberedCorrections')"
       >
         <div class="row space-between">
-          <h2>Remembered automatic corrections</h2>
+          <h2>{{ t("headingRememberedCorrections") }}</h2>
           <button
             v-if="rememberedEntries.length > 0"
             type="button"
             @click="clearMemory"
           >
-            Clear all
+            {{ t("buttonClearAll") }}
           </button>
         </div>
 
@@ -227,16 +223,16 @@ onMounted(async () => {
           v-if="rememberedEntries.length === 0"
           class="muted"
         >
-          No automatic corrections are remembered yet.
+          {{ t("emptyRememberedCorrections") }}
         </p>
 
         <table v-else>
           <thead>
             <tr>
-              <th>Site</th>
-              <th>Correction</th>
-              <th>Declared</th>
-              <th>Updated</th>
+              <th>{{ t("tableSite") }}</th>
+              <th>{{ t("tableCorrection") }}</th>
+              <th>{{ t("tableDeclared") }}</th>
+              <th>{{ t("tableUpdated") }}</th>
               <th></th>
             </tr>
           </thead>
@@ -254,7 +250,7 @@ onMounted(async () => {
                   type="button"
                   @click="removeMemory(hostname)"
                 >
-                  Remove
+                  {{ t("buttonRemove") }}
                 </button>
               </td>
             </tr>
@@ -310,7 +306,7 @@ th,
 td {
   border-bottom: 1px solid var(--border);
   padding: 8px 6px;
-  text-align: left;
+  text-align: start;
   vertical-align: top;
 }
 

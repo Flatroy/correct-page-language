@@ -1,0 +1,286 @@
+{
+  "extensionName": {
+    "message": "Corrección del idioma de la página",
+    "description": "Extension name shown in Chrome and the Chrome Web Store."
+  },
+  "extensionDescription": {
+    "message": "Corrige los metadatos de idioma de la página que sean erróneos para que Chrome Translate utilice el idioma de origen correcto.",
+    "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  },
+  "popupTagline": {
+    "message": "Corrige el idioma de la página utilizado por Chrome Translate.",
+    "description": "Short explanation below the popup title."
+  },
+  "statusActive": {
+    "message": "Activo",
+    "description": "Badge shown when a language correction is active."
+  },
+  "statusWatching": {
+    "message": "Sin corrección",
+    "description": "Badge shown when no language correction is active."
+  },
+  "statusLoading": {
+    "message": "Leyendo el idioma de la página…",
+    "description": "Loading message in the popup."
+  },
+  "errorUnsupportedPage": {
+    "message": "Esta extensión solo puede analizar páginas HTTP y HTTPS normales. Abre una página web normal e inténtalo de nuevo.",
+    "description": "Popup error for browser pages and unsupported URLs."
+  },
+  "errorContentScriptUnavailable": {
+    "message": "El script de contenido de la página no está disponible. Actualiza la página y vuelve a intentarlo.",
+    "description": "Popup error when the content script cannot be reached."
+  },
+  "statusReloadPrompt": {
+    "message": "Hecho. Actualiza la página si Chrome ya ha abierto su ventana de traducción.",
+    "description": "Success message after changing page language state."
+  },
+  "statusSettingsSaved": {
+    "message": "Configuración guardada.",
+    "description": "Success message after saving settings."
+  },
+  "errorSettingsSave": {
+    "message": "No se han podido guardar los ajustes.",
+    "description": "Error message when settings cannot be saved."
+  },
+  "errorInvalidLanguageTag": {
+    "message": "Elige un idioma o introduce una etiqueta de idioma válida según el estándar BCP 47.",
+    "description": "Validation error for the manual language override."
+  },
+  "buttonDetectAgain": {
+    "message": "Detectar de nuevo",
+    "description": "Button that runs language detection again."
+  },
+  "labelDeclared": {
+    "message": "Declarado",
+    "description": "Label for the language declared by the page."
+  },
+  "labelCurrentLanguage": {
+    "message": "Idioma actual",
+    "description": "Label for the current HTML lang attribute."
+  },
+  "labelDetected": {
+    "message": "Detectado",
+    "description": "Label for the detected page language."
+  },
+  "labelCorrection": {
+    "message": "Corrección",
+    "description": "Label for the active correction decision."
+  },
+  "detectionSummary": {
+    "message": "$1 · $2% · $3",
+    "description": "Detected language summary. $1 is the language label, $2 is the confidence percentage, and $3 is the reliability label."
+  },
+  "detectionReliable": {
+    "message": "fiable",
+    "description": "Reliability label for a confident detection."
+  },
+  "detectionLowConfidence": {
+    "message": "baja confianza",
+    "description": "Reliability label for a weak detection."
+  },
+  "detectionNoVisibleText": {
+    "message": "No se ha encontrado ningún texto visible",
+    "description": "Detection state when the page has no usable visible text."
+  },
+  "detectionUndetermined": {
+    "message": "Chrome no ha podido determinarlo",
+    "description": "Detection state when Chrome cannot determine the language."
+  },
+  "detectionNotRun": {
+    "message": "La detección aún no se ha ejecutado.",
+    "description": "Detection state before detection starts."
+  },
+  "detectionUnavailable": {
+    "message": "Detección no disponible",
+    "description": "Detection state when detection is unavailable."
+  },
+  "correctionManualOverride": {
+    "message": "Modificación manual del idioma: $1",
+    "description": "Correction state for a manual override. $1 is the language label."
+  },
+  "correctionRemembered": {
+    "message": "Corrección guardada: $1",
+    "description": "Correction state for a remembered correction. $1 is the language label."
+  },
+  "correctionDetected": {
+    "message": "Corrección detectada: $1",
+    "description": "Correction state for an automatic correction. $1 is the language label."
+  },
+  "correctionAlreadyCorrect": {
+    "message": "El idioma declarado ya coincide con el de la página",
+    "description": "Correction state when no change is needed."
+  },
+  "correctionExtensionDisabled": {
+    "message": "La extensión está desactivada",
+    "description": "Correction state when the extension is disabled."
+  },
+  "correctionAutomaticDisabled": {
+    "message": "La detección automática está desactivada",
+    "description": "Correction state when automatic detection is disabled."
+  },
+  "correctionLowConfidence": {
+    "message": "El nivel de confianza en la detección está por debajo del umbral",
+    "description": "Correction state when detection confidence is too low."
+  },
+  "correctionNone": {
+    "message": "No hay ninguna corrección activa",
+    "description": "Correction state when no correction is active."
+  },
+  "labelEnableCorrection": {
+    "message": "Habilitar la corrección de idioma",
+    "description": "Checkbox label for enabling the extension."
+  },
+  "labelAutomaticDetection": {
+    "message": "Detectar automáticamente el idioma de la página",
+    "description": "Checkbox label for automatic detection."
+  },
+  "labelManualOverrideSite": {
+    "message": "Modificación manual para este sitio",
+    "description": "Label for the manual site override language selector."
+  },
+  "optionChooseLanguage": {
+    "message": "Elige un idioma",
+    "description": "Placeholder option in the language selector."
+  },
+  "labelCustomLanguageTag": {
+    "message": "Etiqueta de idioma personalizada",
+    "description": "Label for the custom BCP 47 language tag field."
+  },
+  "placeholderCustomLanguageTag": {
+    "message": "Ejemplo: fr, uk, zh-CN",
+    "description": "Placeholder examples for the custom language tag field."
+  },
+  "helpCustomLanguageTag": {
+    "message": "Una etiqueta personalizada sustituye el valor de la lista desplegable cuando se rellena.",
+    "description": "Help text for the custom language tag field."
+  },
+  "buttonSaveOverride": {
+    "message": "Guardar la sustitución de idioma",
+    "description": "Button that saves a manual language override."
+  },
+  "buttonUseDetected": {
+    "message": "Utilizar el idioma detectado",
+    "description": "Button that uses the detected language as the manual override."
+  },
+  "buttonClear": {
+    "message": "Borrar la sustitución",
+    "description": "Button that clears the manual override."
+  },
+  "footerLocalDetection": {
+    "message": "La detección se realiza localmente en Chrome.",
+    "description": "Privacy note in the popup footer."
+  },
+  "buttonOptions": {
+    "message": "Opciones",
+    "description": "Button that opens the options page."
+  },
+  "ariaCurrentPageStatus": {
+    "message": "Estado actual del idioma de la página",
+    "description": "Accessible label for the popup status section."
+  },
+  "ariaAutomaticSettings": {
+    "message": "Configuración de corrección automática",
+    "description": "Accessible label for the popup settings section."
+  },
+  "ariaManualOverride": {
+    "message": "Modificación manual del idioma",
+    "description": "Accessible label for the popup manual override section."
+  },
+  "optionsTitle": {
+    "message": "Opciones de corrección del idioma de la página",
+    "description": "Options page title and heading."
+  },
+  "optionsIntro": {
+    "message": "Controla la detección automática y las correcciones de idioma almacenadas para cada sitio web.",
+    "description": "Introduction on the options page."
+  },
+  "optionsLoading": {
+    "message": "Cargando la configuración…",
+    "description": "Loading message on the options page."
+  },
+  "headingGeneral": {
+    "message": "General",
+    "description": "Heading for general settings."
+  },
+  "labelRememberDetected": {
+    "message": "Recuerda las correcciones automáticas fiables por sitio web.",
+    "description": "Checkbox label for remembering confident automatic corrections."
+  },
+  "labelMinimumConfidence": {
+    "message": "Confianza mínima de detección: $1%",
+    "description": "Label for the confidence threshold. $1 is the percentage number."
+  },
+  "helpMinimumConfidence": {
+    "message": "Los valores más altos reducen las correcciones erróneas. El valor es el porcentaje indicado por el detector de idioma de Chrome.",
+    "description": "Help text for the confidence threshold."
+  },
+  "headingManualOverrides": {
+    "message": "Modificaciones manuales",
+    "description": "Heading for manual site overrides."
+  },
+  "emptyManualOverrides": {
+    "message": "No se admiten modificaciones manuales. Utiliza la ventana emergente de la extensión en un sitio web para añadir una.",
+    "description": "Empty state for manual overrides."
+  },
+  "tableSite": {
+    "message": "Sitio web",
+    "description": "Table header for a site host name."
+  },
+  "tableLanguage": {
+    "message": "Idioma",
+    "description": "Table header for a language."
+  },
+  "tableUpdated": {
+    "message": "Actualizado",
+    "description": "Table header for an update time."
+  },
+  "buttonRemove": {
+    "message": "Eliminar",
+    "description": "Button that removes one saved entry."
+  },
+  "headingRememberedCorrections": {
+    "message": "Correcciones automáticas guardadas",
+    "description": "Heading for remembered automatic corrections."
+  },
+  "buttonClearAll": {
+    "message": "Borrar todo",
+    "description": "Button that clears all remembered corrections."
+  },
+  "emptyRememberedCorrections": {
+    "message": "Aún no se guardan las correcciones automáticas.",
+    "description": "Empty state for remembered corrections."
+  },
+  "tableCorrection": {
+    "message": "Corrección",
+    "description": "Table header for a corrected language."
+  },
+  "tableDeclared": {
+    "message": "Declarado",
+    "description": "Table header for the declared page language."
+  },
+  "confirmClearRemembered": {
+    "message": "¿Eliminar todas las correcciones automáticas de idioma guardadas?",
+    "description": "Confirmation before clearing all remembered corrections."
+  },
+  "statusRemovedOverride": {
+    "message": "Se ha eliminado la sustitución de $1.",
+    "description": "Status after removing a manual override. $1 is the site host name."
+  },
+  "statusRemovedRemembered": {
+    "message": "Se ha eliminado el idioma guardado para $1.",
+    "description": "Status after removing a remembered correction. $1 is the site host name."
+  },
+  "statusClearedRemembered": {
+    "message": "Se han eliminado las correcciones de idioma guardadas.",
+    "description": "Status after clearing all remembered corrections."
+  },
+  "timestampUnknown": {
+    "message": "Desconocido",
+    "description": "Empty-state label for a missing timestamp."
+  },
+  "languageNotSet": {
+    "message": "Sin definir",
+    "description": "Empty-state label for a missing language tag."
+  }
+}

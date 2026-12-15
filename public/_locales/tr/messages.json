@@ -1,0 +1,286 @@
+{
+  "extensionName": {
+    "message": "Sayfa Dili Düzeltme",
+    "description": "Extension name shown in Chrome and the Chrome Web Store."
+  },
+  "extensionDescription": {
+    "message": "Yanlış sayfa dil meta verilerini düzeltir, böylece Chrome Translate doğru kaynak dili kullanır.",
+    "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  },
+  "popupTagline": {
+    "message": "Chrome Çeviri tarafından kullanılan sayfa dilini düzeltin.",
+    "description": "Short explanation below the popup title."
+  },
+  "statusActive": {
+    "message": "Etkin",
+    "description": "Badge shown when a language correction is active."
+  },
+  "statusWatching": {
+    "message": "Düzeltme yok",
+    "description": "Badge shown when no language correction is active."
+  },
+  "statusLoading": {
+    "message": "Sayfa dilini okunuyor…",
+    "description": "Loading message in the popup."
+  },
+  "errorUnsupportedPage": {
+    "message": "Bu uzantı yalnızca normal HTTP ve HTTPS sayfalarını inceleyebilir. Normal bir web sayfası açın ve tekrar deneyin.",
+    "description": "Popup error for browser pages and unsupported URLs."
+  },
+  "errorContentScriptUnavailable": {
+    "message": "Sayfa içeriği komut dosyası kullanılamıyor. Sayfayı yeniden yükleyin, ardından tekrar deneyin.",
+    "description": "Popup error when the content script cannot be reached."
+  },
+  "statusReloadPrompt": {
+    "message": "Tamam. Chrome çeviri istemini zaten açmışsa sayfayı yeniden yükleyin.",
+    "description": "Success message after changing page language state."
+  },
+  "statusSettingsSaved": {
+    "message": "Ayarlar kaydedildi.",
+    "description": "Success message after saving settings."
+  },
+  "errorSettingsSave": {
+    "message": "Ayarlar kaydedilemedi.",
+    "description": "Error message when settings cannot be saved."
+  },
+  "errorInvalidLanguageTag": {
+    "message": "Bir dil seçin veya geçerli bir BCP 47 dil etiketi girin.",
+    "description": "Validation error for the manual language override."
+  },
+  "buttonDetectAgain": {
+    "message": "Tekrar algıla",
+    "description": "Button that runs language detection again."
+  },
+  "labelDeclared": {
+    "message": "Bildirilen",
+    "description": "Label for the language declared by the page."
+  },
+  "labelCurrentLanguage": {
+    "message": "Mevcut dil",
+    "description": "Label for the current HTML lang attribute."
+  },
+  "labelDetected": {
+    "message": "Algılandı",
+    "description": "Label for the detected page language."
+  },
+  "labelCorrection": {
+    "message": "Düzeltme",
+    "description": "Label for the active correction decision."
+  },
+  "detectionSummary": {
+    "message": "$1 · $2% · $3",
+    "description": "Detected language summary. $1 is the language label, $2 is the confidence percentage, and $3 is the reliability label."
+  },
+  "detectionReliable": {
+    "message": "güvenilir",
+    "description": "Reliability label for a confident detection."
+  },
+  "detectionLowConfidence": {
+    "message": "düşük güvenilirlik",
+    "description": "Reliability label for a weak detection."
+  },
+  "detectionNoVisibleText": {
+    "message": "Görünür metin bulunamadı",
+    "description": "Detection state when the page has no usable visible text."
+  },
+  "detectionUndetermined": {
+    "message": "Chrome bunu belirleyemedi",
+    "description": "Detection state when Chrome cannot determine the language."
+  },
+  "detectionNotRun": {
+    "message": "Algılama işlemi henüz çalıştırılmadı",
+    "description": "Detection state before detection starts."
+  },
+  "detectionUnavailable": {
+    "message": "Algılama kullanılamıyor",
+    "description": "Detection state when detection is unavailable."
+  },
+  "correctionManualOverride": {
+    "message": "Manuel dil geçersiz kılma: $1",
+    "description": "Correction state for a manual override. $1 is the language label."
+  },
+  "correctionRemembered": {
+    "message": "Hatırlanan düzeltme: $1",
+    "description": "Correction state for a remembered correction. $1 is the language label."
+  },
+  "correctionDetected": {
+    "message": "Algılanan düzeltme: $1",
+    "description": "Correction state for an automatic correction. $1 is the language label."
+  },
+  "correctionAlreadyCorrect": {
+    "message": "Belirtilen dil, sayfanın diliyle zaten eşleşiyor",
+    "description": "Correction state when no change is needed."
+  },
+  "correctionExtensionDisabled": {
+    "message": "Uzantı devre dışı bırakılmıştır",
+    "description": "Correction state when the extension is disabled."
+  },
+  "correctionAutomaticDisabled": {
+    "message": "Otomatik algılama devre dışıdır",
+    "description": "Correction state when automatic detection is disabled."
+  },
+  "correctionLowConfidence": {
+    "message": "Algılama güvenilirliği eşik değerinin altında",
+    "description": "Correction state when detection confidence is too low."
+  },
+  "correctionNone": {
+    "message": "Etkin bir düzeltme yok",
+    "description": "Correction state when no correction is active."
+  },
+  "labelEnableCorrection": {
+    "message": "Dil düzeltmeyi etkinleştir",
+    "description": "Checkbox label for enabling the extension."
+  },
+  "labelAutomaticDetection": {
+    "message": "Sayfa dilini otomatik olarak algıla",
+    "description": "Checkbox label for automatic detection."
+  },
+  "labelManualOverrideSite": {
+    "message": "Bu site için manuel geçersiz kılma",
+    "description": "Label for the manual site override language selector."
+  },
+  "optionChooseLanguage": {
+    "message": "Bir dil seçin",
+    "description": "Placeholder option in the language selector."
+  },
+  "labelCustomLanguageTag": {
+    "message": "Özel dil etiketi",
+    "description": "Label for the custom BCP 47 language tag field."
+  },
+  "placeholderCustomLanguageTag": {
+    "message": "Örnek: fr, uk, zh-CN",
+    "description": "Placeholder examples for the custom language tag field."
+  },
+  "helpCustomLanguageTag": {
+    "message": "Doldurulduğunda, seçilen değerin yerine özel bir etiket geçer.",
+    "description": "Help text for the custom language tag field."
+  },
+  "buttonSaveOverride": {
+    "message": "Dil geçersiz kılmasını kaydet",
+    "description": "Button that saves a manual language override."
+  },
+  "buttonUseDetected": {
+    "message": "Algılanan dili kullan",
+    "description": "Button that uses the detected language as the manual override."
+  },
+  "buttonClear": {
+    "message": "Geçersiz kılmayı temizle",
+    "description": "Button that clears the manual override."
+  },
+  "footerLocalDetection": {
+    "message": "Algılama işlemi Chrome'da yerel olarak gerçekleştirilir.",
+    "description": "Privacy note in the popup footer."
+  },
+  "buttonOptions": {
+    "message": "Seçenekler",
+    "description": "Button that opens the options page."
+  },
+  "ariaCurrentPageStatus": {
+    "message": "Mevcut sayfanın dil durumu",
+    "description": "Accessible label for the popup status section."
+  },
+  "ariaAutomaticSettings": {
+    "message": "Otomatik düzeltme ayarları",
+    "description": "Accessible label for the popup settings section."
+  },
+  "ariaManualOverride": {
+    "message": "Manuel dil geçersiz kılma",
+    "description": "Accessible label for the popup manual override section."
+  },
+  "optionsTitle": {
+    "message": "Sayfa Dili Düzeltme Seçenekleri",
+    "description": "Options page title and heading."
+  },
+  "optionsIntro": {
+    "message": "Otomatik algılamayı ve her site için kaydedilen dil düzeltmelerini kontrol edin.",
+    "description": "Introduction on the options page."
+  },
+  "optionsLoading": {
+    "message": "Ayarlar yükleniyor…",
+    "description": "Loading message on the options page."
+  },
+  "headingGeneral": {
+    "message": "Genel",
+    "description": "Heading for general settings."
+  },
+  "labelRememberDetected": {
+    "message": "Siteye göre güvenilir otomatik düzeltmeleri hatırlayın",
+    "description": "Checkbox label for remembering confident automatic corrections."
+  },
+  "labelMinimumConfidence": {
+    "message": "Minimum algılama güvenilirliği: $1%",
+    "description": "Label for the confidence threshold. $1 is the percentage number."
+  },
+  "helpMinimumConfidence": {
+    "message": "Daha yüksek değerler, hatalı düzeltmeleri azaltır. Değer, Chrome'un yerel algılayıcısı tarafından bildirilen yüzde değeridir.",
+    "description": "Help text for the confidence threshold."
+  },
+  "headingManualOverrides": {
+    "message": "Manuel geçersiz kılmalar",
+    "description": "Heading for manual site overrides."
+  },
+  "emptyManualOverrides": {
+    "message": "Manuel olarak değiştirme yapılmaz. Bir siteye eklemek için uzantının açılır penceresini kullanın.",
+    "description": "Empty state for manual overrides."
+  },
+  "tableSite": {
+    "message": "Site",
+    "description": "Table header for a site host name."
+  },
+  "tableLanguage": {
+    "message": "Dil",
+    "description": "Table header for a language."
+  },
+  "tableUpdated": {
+    "message": "Güncellendi",
+    "description": "Table header for an update time."
+  },
+  "buttonRemove": {
+    "message": "Kaldır",
+    "description": "Button that removes one saved entry."
+  },
+  "headingRememberedCorrections": {
+    "message": "Hatırlanan otomatik düzeltmeler",
+    "description": "Heading for remembered automatic corrections."
+  },
+  "buttonClearAll": {
+    "message": "Tümünü temizle",
+    "description": "Button that clears all remembered corrections."
+  },
+  "emptyRememberedCorrections": {
+    "message": "Henüz hiçbir otomatik düzeltme kaydedilmemiştir.",
+    "description": "Empty state for remembered corrections."
+  },
+  "tableCorrection": {
+    "message": "Düzeltme",
+    "description": "Table header for a corrected language."
+  },
+  "tableDeclared": {
+    "message": "Bildirilen",
+    "description": "Table header for the declared page language."
+  },
+  "confirmClearRemembered": {
+    "message": "Hatırlanan tüm otomatik dil düzeltmelerini silmek ister misiniz?",
+    "description": "Confirmation before clearing all remembered corrections."
+  },
+  "statusRemovedOverride": {
+    "message": "$1 için geçersiz kılma kaldırıldı.",
+    "description": "Status after removing a manual override. $1 is the site host name."
+  },
+  "statusRemovedRemembered": {
+    "message": "$1 için hatırlanan dil kaldırıldı.",
+    "description": "Status after removing a remembered correction. $1 is the site host name."
+  },
+  "statusClearedRemembered": {
+    "message": "Hatırlanan dil düzeltmeleri kaldırıldı.",
+    "description": "Status after clearing all remembered corrections."
+  },
+  "timestampUnknown": {
+    "message": "Bilinmiyor",
+    "description": "Empty-state label for a missing timestamp."
+  },
+  "languageNotSet": {
+    "message": "Ayarlanmamış",
+    "description": "Empty-state label for a missing language tag."
+  }
+}

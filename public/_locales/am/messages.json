@@ -1,0 +1,286 @@
+{
+  "extensionName": {
+    "message": "የገፅ ቋንቋ አስተካክል",
+    "description": "Extension name shown in Chrome and the Chrome Web Store."
+  },
+  "extensionDescription": {
+    "message": "የትክክለኛ ምንጭ ቋንቋ ለChrome Translate እንዲጠቀም የገፅ ቋንቋ መረጃ እንዲረቀቅ ያስተካክላል።",
+    "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  },
+  "popupTagline": {
+    "message": "በChrome Translate የሚጠቀምበትን የገፅ ቋንቋ አስተካክል።",
+    "description": "Short explanation below the popup title."
+  },
+  "statusActive": {
+    "message": "እየሰራ",
+    "description": "Badge shown when a language correction is active."
+  },
+  "statusWatching": {
+    "message": "ምንም አስተካክል የለም",
+    "description": "Badge shown when no language correction is active."
+  },
+  "statusLoading": {
+    "message": "የገፅ ቋንቋን እየተነበበ…",
+    "description": "Loading message in the popup."
+  },
+  "errorUnsupportedPage": {
+    "message": "ይህ እንቅስቃሴ በመደበኛ HTTP እና HTTPS ገፆች ብቻ ሊመለከት ይችላል። መደበኛ ድህረ ገፅ ክፈት እና እንደገና ይሞክሩ።",
+    "description": "Popup error for browser pages and unsupported URLs."
+  },
+  "errorContentScriptUnavailable": {
+    "message": "የገፅ ይዘት ስክሪፕት አልተገኘም። ገፁን እንደገና አስመልክተው እንደገና ይሞክሩ።",
+    "description": "Popup error when the content script cannot be reached."
+  },
+  "statusReloadPrompt": {
+    "message": "ተጠናቋል። Chrome ከተከፈተ በኋላ የትርጉም ጥያቄውን ለማሳየት ገፁን እንደገና ይጫኑ።",
+    "description": "Success message after changing page language state."
+  },
+  "statusSettingsSaved": {
+    "message": "ቅንብሮች ተቀምጠዋል።",
+    "description": "Success message after saving settings."
+  },
+  "errorSettingsSave": {
+    "message": "ቅንብሮችን ማስቀመጥ አልተቻለም።",
+    "description": "Error message when settings cannot be saved."
+  },
+  "errorInvalidLanguageTag": {
+    "message": "ቋንቋ ይምረጡ ወይም ትክክለኛ የBCP 47 የቋንቋ መለያ ያስገቡ።",
+    "description": "Validation error for the manual language override."
+  },
+  "buttonDetectAgain": {
+    "message": "እንደገና ይለዩ",
+    "description": "Button that runs language detection again."
+  },
+  "labelDeclared": {
+    "message": "ተናግሮ አለ",
+    "description": "Label for the language declared by the page."
+  },
+  "labelCurrentLanguage": {
+    "message": "የአሁኑ ቋንቋ",
+    "description": "Label for the current HTML lang attribute."
+  },
+  "labelDetected": {
+    "message": "ተገኘ",
+    "description": "Label for the detected page language."
+  },
+  "labelCorrection": {
+    "message": "ማስተካከያ",
+    "description": "Label for the active correction decision."
+  },
+  "detectionSummary": {
+    "message": "$1 · $2% · $3",
+    "description": "Detected language summary. $1 is the language label, $2 is the confidence percentage, and $3 is the reliability label."
+  },
+  "detectionReliable": {
+    "message": "ታማኝ",
+    "description": "Reliability label for a confident detection."
+  },
+  "detectionLowConfidence": {
+    "message": "ዝቅተኛ እምነት",
+    "description": "Reliability label for a weak detection."
+  },
+  "detectionNoVisibleText": {
+    "message": "ማየት የሚችለው ጽሑፍ አልተገኘም",
+    "description": "Detection state when the page has no usable visible text."
+  },
+  "detectionUndetermined": {
+    "message": "Chrome አልተወሰነም",
+    "description": "Detection state when Chrome cannot determine the language."
+  },
+  "detectionNotRun": {
+    "message": "ምርመራ አልተካሄደም",
+    "description": "Detection state before detection starts."
+  },
+  "detectionUnavailable": {
+    "message": "ምርመራ አይገኝም",
+    "description": "Detection state when detection is unavailable."
+  },
+  "correctionManualOverride": {
+    "message": "የእጅ ቋንቋ ተቀይሮ: $1",
+    "description": "Correction state for a manual override. $1 is the language label."
+  },
+  "correctionRemembered": {
+    "message": "የተመዘገበ ማስተካከያ: $1",
+    "description": "Correction state for a remembered correction. $1 is the language label."
+  },
+  "correctionDetected": {
+    "message": "የተገኘ ማስተካከያ: $1",
+    "description": "Correction state for an automatic correction. $1 is the language label."
+  },
+  "correctionAlreadyCorrect": {
+    "message": "የተገለጸው ቋንቋ ከገፅ ጋር አስተካክሏል",
+    "description": "Correction state when no change is needed."
+  },
+  "correctionExtensionDisabled": {
+    "message": "ተሰናክሏል እንደ ተሰናክለ",
+    "description": "Correction state when the extension is disabled."
+  },
+  "correctionAutomaticDisabled": {
+    "message": "ራስሰር ማስተካከያ ተሰናክሏል",
+    "description": "Correction state when automatic detection is disabled."
+  },
+  "correctionLowConfidence": {
+    "message": "የማስተካከያ እምነት ከመደበኛው በታች ነው",
+    "description": "Correction state when detection confidence is too low."
+  },
+  "correctionNone": {
+    "message": "ምንም ማስተካከያ አይኖርም",
+    "description": "Correction state when no correction is active."
+  },
+  "labelEnableCorrection": {
+    "message": "የቋንቋ ማስተካከያ አስችል",
+    "description": "Checkbox label for enabling the extension."
+  },
+  "labelAutomaticDetection": {
+    "message": "ገፅ ቋንቋን ራስሰር አስመዝግብ",
+    "description": "Checkbox label for automatic detection."
+  },
+  "labelManualOverrideSite": {
+    "message": "ለዚህ ጣቢያ እጅግ በእጅ አስተካክል",
+    "description": "Label for the manual site override language selector."
+  },
+  "optionChooseLanguage": {
+    "message": "ቋንቋ ይምረጡ",
+    "description": "Placeholder option in the language selector."
+  },
+  "labelCustomLanguageTag": {
+    "message": "ብለይ የቋንቋ መለያ ምልክት",
+    "description": "Label for the custom BCP 47 language tag field."
+  },
+  "placeholderCustomLanguageTag": {
+    "message": "ለምሳሌ: fr, uk, zh-CN",
+    "description": "Placeholder examples for the custom language tag field."
+  },
+  "helpCustomLanguageTag": {
+    "message": "ብለይ ምልክት ተሞልቶ ከሆነ የተመረጠውን እርምጃ ይተካል።",
+    "description": "Help text for the custom language tag field."
+  },
+  "buttonSaveOverride": {
+    "message": "የቋንቋ ተቀየር አስቀምጥ",
+    "description": "Button that saves a manual language override."
+  },
+  "buttonUseDetected": {
+    "message": "የተገኘውን ቋንቋ አጠቀም",
+    "description": "Button that uses the detected language as the manual override."
+  },
+  "buttonClear": {
+    "message": "ተቀየሩን አጥፋ",
+    "description": "Button that clears the manual override."
+  },
+  "footerLocalDetection": {
+    "message": "መለያየት በChrome ውስጥ ነው የሚካሄድ።",
+    "description": "Privacy note in the popup footer."
+  },
+  "buttonOptions": {
+    "message": "አማራጮች",
+    "description": "Button that opens the options page."
+  },
+  "ariaCurrentPageStatus": {
+    "message": "የአሁኑ ገፅ ቋንቋ ሁኔታ",
+    "description": "Accessible label for the popup status section."
+  },
+  "ariaAutomaticSettings": {
+    "message": "ራስሰር አስተካክል ቅንብሮች",
+    "description": "Accessible label for the popup settings section."
+  },
+  "ariaManualOverride": {
+    "message": "የእጅ ቋንቋ ተቆጣጣሪ",
+    "description": "Accessible label for the popup manual override section."
+  },
+  "optionsTitle": {
+    "message": "የገፅ ቋንቋ አስተካክል አማራጮች",
+    "description": "Options page title and heading."
+  },
+  "optionsIntro": {
+    "message": "ለእያንዳንዱ ጣቢያ ራስሰር መለያየትና የተቀመጡ ቋንቋ አስተካክሎችን ቁጥጥር ያድርጉ።",
+    "description": "Introduction on the options page."
+  },
+  "optionsLoading": {
+    "message": "ቅንብሮችን እየጫነ ነው…",
+    "description": "Loading message on the options page."
+  },
+  "headingGeneral": {
+    "message": "አጠቃላይ",
+    "description": "Heading for general settings."
+  },
+  "labelRememberDetected": {
+    "message": "በስፕሪት ላይ የተረጋገጠ ራስ-ሰርዓዊ ማስተካከያዎችን ያስታውሱ",
+    "description": "Checkbox label for remembering confident automatic corrections."
+  },
+  "labelMinimumConfidence": {
+    "message": "ከፍተኛ የማስተካከያ እምነት: $1%",
+    "description": "Label for the confidence threshold. $1 is the percentage number."
+  },
+  "helpMinimumConfidence": {
+    "message": "ከፍተኛ እሴቶች የሐሰተኛ ማስተካከያዎችን ያቀናል። እሴቱ በChrome የአካባቢ መለያየት መሣሪያ የተገለጸው በመቶኛ ነው።",
+    "description": "Help text for the confidence threshold."
+  },
+  "headingManualOverrides": {
+    "message": "እጅግ የተቀየሩ ማስተካከያዎች",
+    "description": "Heading for manual site overrides."
+  },
+  "emptyManualOverrides": {
+    "message": "እጅግ የተቀየሩ ማስተካከያዎች የሉም። አንድ ለማክሰን በስፕሪት ላይ የኤክስተንሽን ፖፕአፕ ይጠቀሙ።",
+    "description": "Empty state for manual overrides."
+  },
+  "tableSite": {
+    "message": "ስፕሪት",
+    "description": "Table header for a site host name."
+  },
+  "tableLanguage": {
+    "message": "ቋንቋ",
+    "description": "Table header for a language."
+  },
+  "tableUpdated": {
+    "message": "አዘምኗል",
+    "description": "Table header for an update time."
+  },
+  "buttonRemove": {
+    "message": "አስወግድ",
+    "description": "Button that removes one saved entry."
+  },
+  "headingRememberedCorrections": {
+    "message": "የተስተካከሉ ማስተካከያዎች የተያዙ",
+    "description": "Heading for remembered automatic corrections."
+  },
+  "buttonClearAll": {
+    "message": "ሁሉንም አጽዳ",
+    "description": "Button that clears all remembered corrections."
+  },
+  "emptyRememberedCorrections": {
+    "message": "እስካሁን ምንም ተስተካካይ አልተያዙም።",
+    "description": "Empty state for remembered corrections."
+  },
+  "tableCorrection": {
+    "message": "ማስተካከያ",
+    "description": "Table header for a corrected language."
+  },
+  "tableDeclared": {
+    "message": "ተከለከለ",
+    "description": "Table header for the declared page language."
+  },
+  "confirmClearRemembered": {
+    "message": "ሁሉንም የተያዙ ተስተካካዮች ማስወገድ ይፈልጋሉ?",
+    "description": "Confirmation before clearing all remembered corrections."
+  },
+  "statusRemovedOverride": {
+    "message": "$1 ለማስተካከያ ተወግዷል።",
+    "description": "Status after removing a manual override. $1 is the site host name."
+  },
+  "statusRemovedRemembered": {
+    "message": "$1 የተዘወተረ ቋንቋ ተወግዷል።",
+    "description": "Status after removing a remembered correction. $1 is the site host name."
+  },
+  "statusClearedRemembered": {
+    "message": "የተዘወተረ ቋንቋ ማስተካከያዎች ተሰርዟል።",
+    "description": "Status after clearing all remembered corrections."
+  },
+  "timestampUnknown": {
+    "message": "ያልታወቀ",
+    "description": "Empty-state label for a missing timestamp."
+  },
+  "languageNotSet": {
+    "message": "አልተወሰነም",
+    "description": "Empty-state label for a missing language tag."
+  }
+}

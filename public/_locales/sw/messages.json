@@ -1,0 +1,286 @@
+{
+  "extensionName": {
+    "message": "Urekebishaji wa Lugha ya Ukurasa",
+    "description": "Extension name shown in Chrome and the Chrome Web Store."
+  },
+  "extensionDescription": {
+    "message": "Inarekebisha metadata isiyo sahihi ya lugha ya ukurasa ili Chrome Translate itumie lugha sahihi ya chanzo.",
+    "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  },
+  "popupTagline": {
+    "message": "Rekebisha lugha ya ukurasa inayotumika na Chrome Translate.",
+    "description": "Short explanation below the popup title."
+  },
+  "statusActive": {
+    "message": "Imeamilishwa",
+    "description": "Badge shown when a language correction is active."
+  },
+  "statusWatching": {
+    "message": "Hakuna marekebisho",
+    "description": "Badge shown when no language correction is active."
+  },
+  "statusLoading": {
+    "message": "Inasoma lugha ya ukurasa…",
+    "description": "Loading message in the popup."
+  },
+  "errorUnsupportedPage": {
+    "message": "Kiendelezi hiki kinaweza tu kuchunguza kurasa za kawaida za HTTP na HTTPS. Fungua ukurasa wa kawaida wa wavuti na jaribu tena.",
+    "description": "Popup error for browser pages and unsupported URLs."
+  },
+  "errorContentScriptUnavailable": {
+    "message": "Skripti ya yaliyomo kwenye ukurasa haipatikani. Pakia upya ukurasa, kisha jaribu tena.",
+    "description": "Popup error when the content script cannot be reached."
+  },
+  "statusReloadPrompt": {
+    "message": "Imekamilika. Pakia tena ukurasa ikiwa Chrome tayari imeonyesha ombi lake la kutafsiri.",
+    "description": "Success message after changing page language state."
+  },
+  "statusSettingsSaved": {
+    "message": "Mipangilio imehifadhiwa.",
+    "description": "Success message after saving settings."
+  },
+  "errorSettingsSave": {
+    "message": "Haikuweza kuhifadhi mipangilio.",
+    "description": "Error message when settings cannot be saved."
+  },
+  "errorInvalidLanguageTag": {
+    "message": "Chagua lugha au ingiza lebo halali ya lugha ya BCP 47.",
+    "description": "Validation error for the manual language override."
+  },
+  "buttonDetectAgain": {
+    "message": "Gundua tena",
+    "description": "Button that runs language detection again."
+  },
+  "labelDeclared": {
+    "message": "Imetangazwa",
+    "description": "Label for the language declared by the page."
+  },
+  "labelCurrentLanguage": {
+    "message": "Lugha ya sasa",
+    "description": "Label for the current HTML lang attribute."
+  },
+  "labelDetected": {
+    "message": "Imegunduliwa",
+    "description": "Label for the detected page language."
+  },
+  "labelCorrection": {
+    "message": "Marekebisho",
+    "description": "Label for the active correction decision."
+  },
+  "detectionSummary": {
+    "message": "$1 · $2% · $3",
+    "description": "Detected language summary. $1 is the language label, $2 is the confidence percentage, and $3 is the reliability label."
+  },
+  "detectionReliable": {
+    "message": "ya kuaminika",
+    "description": "Reliability label for a confident detection."
+  },
+  "detectionLowConfidence": {
+    "message": "hakika kidogo",
+    "description": "Reliability label for a weak detection."
+  },
+  "detectionNoVisibleText": {
+    "message": "Hakuna maandishi yanayoonekana yaliyopatikana",
+    "description": "Detection state when the page has no usable visible text."
+  },
+  "detectionUndetermined": {
+    "message": "Chrome haikuweza kubaini",
+    "description": "Detection state when Chrome cannot determine the language."
+  },
+  "detectionNotRun": {
+    "message": "Utambuzi bado haujaendeshwa",
+    "description": "Detection state before detection starts."
+  },
+  "detectionUnavailable": {
+    "message": "Ugunduzi haupatikani",
+    "description": "Detection state when detection is unavailable."
+  },
+  "correctionManualOverride": {
+    "message": "Ubadilishaji wa lugha kwa mkono: $1",
+    "description": "Correction state for a manual override. $1 is the language label."
+  },
+  "correctionRemembered": {
+    "message": "Urekebishaji uliokumbushwa: $1",
+    "description": "Correction state for a remembered correction. $1 is the language label."
+  },
+  "correctionDetected": {
+    "message": "Urekebishaji uliogunduliwa: $1",
+    "description": "Correction state for an automatic correction. $1 is the language label."
+  },
+  "correctionAlreadyCorrect": {
+    "message": "Lugha iliyotangazwa tayari inalingana na ukurasa",
+    "description": "Correction state when no change is needed."
+  },
+  "correctionExtensionDisabled": {
+    "message": "Kiendelezi kimezimwa",
+    "description": "Correction state when the extension is disabled."
+  },
+  "correctionAutomaticDisabled": {
+    "message": "Utambuzi wa kiotomatiki umezimwa",
+    "description": "Correction state when automatic detection is disabled."
+  },
+  "correctionLowConfidence": {
+    "message": "Uhakika wa ugunduzi uko chini ya kizingiti",
+    "description": "Correction state when detection confidence is too low."
+  },
+  "correctionNone": {
+    "message": "Hakuna marekebisho yanayoendelea",
+    "description": "Correction state when no correction is active."
+  },
+  "labelEnableCorrection": {
+    "message": "Wezesha urekebishaji wa lugha",
+    "description": "Checkbox label for enabling the extension."
+  },
+  "labelAutomaticDetection": {
+    "message": "Gundua lugha ya ukurasa kiotomatiki",
+    "description": "Checkbox label for automatic detection."
+  },
+  "labelManualOverrideSite": {
+    "message": "Uboreshaji wa mikono kwa tovuti hii",
+    "description": "Label for the manual site override language selector."
+  },
+  "optionChooseLanguage": {
+    "message": "Chagua lugha",
+    "description": "Placeholder option in the language selector."
+  },
+  "labelCustomLanguageTag": {
+    "message": "Lebo maalum ya lugha",
+    "description": "Label for the custom BCP 47 language tag field."
+  },
+  "placeholderCustomLanguageTag": {
+    "message": "Mfano: fr, uk, zh-CN",
+    "description": "Placeholder examples for the custom language tag field."
+  },
+  "helpCustomLanguageTag": {
+    "message": "Leo maalum hubadilisha thamani ya chaguo inapojazwa.",
+    "description": "Help text for the custom language tag field."
+  },
+  "buttonSaveOverride": {
+    "message": "Hifadhi upinduzi wa lugha",
+    "description": "Button that saves a manual language override."
+  },
+  "buttonUseDetected": {
+    "message": "Tumia lugha iliyogunduliwa",
+    "description": "Button that uses the detected language as the manual override."
+  },
+  "buttonClear": {
+    "message": "Batilisha wazi",
+    "description": "Button that clears the manual override."
+  },
+  "footerLocalDetection": {
+    "message": "Utambuzi unafanyika ndani ya Chrome.",
+    "description": "Privacy note in the popup footer."
+  },
+  "buttonOptions": {
+    "message": "Chaguzi",
+    "description": "Button that opens the options page."
+  },
+  "ariaCurrentPageStatus": {
+    "message": "Hali ya lugha ya ukurasa wa sasa",
+    "description": "Accessible label for the popup status section."
+  },
+  "ariaAutomaticSettings": {
+    "message": "Mipangilio ya marekebisho ya kiotomatiki",
+    "description": "Accessible label for the popup settings section."
+  },
+  "ariaManualOverride": {
+    "message": "Ubadilishaji wa lugha kwa mkono",
+    "description": "Accessible label for the popup manual override section."
+  },
+  "optionsTitle": {
+    "message": "Chaguzi za Marekebisho ya Lugha ya Ukurasa",
+    "description": "Options page title and heading."
+  },
+  "optionsIntro": {
+    "message": "Dhibiti ugunduzi wa kiotomatiki na marekebisho ya lugha yaliyohifadhiwa kwa kila tovuti.",
+    "description": "Introduction on the options page."
+  },
+  "optionsLoading": {
+    "message": "Inapakia mipangilio…",
+    "description": "Loading message on the options page."
+  },
+  "headingGeneral": {
+    "message": "Kawaida",
+    "description": "Heading for general settings."
+  },
+  "labelRememberDetected": {
+    "message": "Kumbuka marekebisho ya kiotomatiki yenye uhakika kwa kila tovuti",
+    "description": "Checkbox label for remembering confident automatic corrections."
+  },
+  "labelMinimumConfidence": {
+    "message": "Uhakika wa chini kabisa wa utambuzi: $1%",
+    "description": "Label for the confidence threshold. $1 is the percentage number."
+  },
+  "helpMinimumConfidence": {
+    "message": "Thamani kubwa hupunguza marekebisho yasiyo sahihi. Thamani ni asilimia iliyoripotiwa na kigunduzi cha lugha cha Chrome.",
+    "description": "Help text for the confidence threshold."
+  },
+  "headingManualOverrides": {
+    "message": "Ubadilishaji wa mikono",
+    "description": "Heading for manual site overrides."
+  },
+  "emptyManualOverrides": {
+    "message": "Hakuna kubadilisha kwa mkono. Tumia dirisha ibukizi la kiendelezi kwenye tovuti ili kuongeza moja.",
+    "description": "Empty state for manual overrides."
+  },
+  "tableSite": {
+    "message": "Tovuti",
+    "description": "Table header for a site host name."
+  },
+  "tableLanguage": {
+    "message": "Lugha",
+    "description": "Table header for a language."
+  },
+  "tableUpdated": {
+    "message": "Imesasishwa",
+    "description": "Table header for an update time."
+  },
+  "buttonRemove": {
+    "message": "Ondoa",
+    "description": "Button that removes one saved entry."
+  },
+  "headingRememberedCorrections": {
+    "message": "Marekebisho ya kiotomatiki yaliyokumbukwa",
+    "description": "Heading for remembered automatic corrections."
+  },
+  "buttonClearAll": {
+    "message": "Futa yote",
+    "description": "Button that clears all remembered corrections."
+  },
+  "emptyRememberedCorrections": {
+    "message": "Hakuna marekebisho ya kiotomatiki yanayokumbukwa bado.",
+    "description": "Empty state for remembered corrections."
+  },
+  "tableCorrection": {
+    "message": "Marekebisho",
+    "description": "Table header for a corrected language."
+  },
+  "tableDeclared": {
+    "message": "Imetangazwa",
+    "description": "Table header for the declared page language."
+  },
+  "confirmClearRemembered": {
+    "message": "Ondoa marekebisho yote ya kiotomatiki ya lugha yaliyokumbukwa?",
+    "description": "Confirmation before clearing all remembered corrections."
+  },
+  "statusRemovedOverride": {
+    "message": "Imeondolewa override kwa $1.",
+    "description": "Status after removing a manual override. $1 is the site host name."
+  },
+  "statusRemovedRemembered": {
+    "message": "Imeondolewa lugha iliyokumbukwa kwa $1.",
+    "description": "Status after removing a remembered correction. $1 is the site host name."
+  },
+  "statusClearedRemembered": {
+    "message": "Marekebisho ya lugha yaliyokumbukwa yameondolewa.",
+    "description": "Status after clearing all remembered corrections."
+  },
+  "timestampUnknown": {
+    "message": "Haijulikani",
+    "description": "Empty-state label for a missing timestamp."
+  },
+  "languageNotSet": {
+    "message": "Haijawekwa",
+    "description": "Empty-state label for a missing language tag."
+  }
+}

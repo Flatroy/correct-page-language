@@ -1,0 +1,286 @@
+{
+  "extensionName": {
+    "message": "اصلاح زبان صفحه",
+    "description": "Extension name shown in Chrome and the Chrome Web Store."
+  },
+  "extensionDescription": {
+    "message": "متادیتای نادرست زبان صفحه را اصلاح می‌کند تا Chrome Translate از زبان منبع صحیح استفاده کند.",
+    "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  },
+  "popupTagline": {
+    "message": "زبان صفحه‌ای را که توسط Chrome Translate استفاده می‌شود، اصلاح کنید.",
+    "description": "Short explanation below the popup title."
+  },
+  "statusActive": {
+    "message": "فعال",
+    "description": "Badge shown when a language correction is active."
+  },
+  "statusWatching": {
+    "message": "بدون اصلاح",
+    "description": "Badge shown when no language correction is active."
+  },
+  "statusLoading": {
+    "message": "در حال خواندن زبان صفحه…",
+    "description": "Loading message in the popup."
+  },
+  "errorUnsupportedPage": {
+    "message": "این افزونه فقط می‌تواند صفحات معمولی HTTP و HTTPS را بررسی کند. یک صفحه وب معمولی را باز کنید و دوباره امتحان کنید.",
+    "description": "Popup error for browser pages and unsupported URLs."
+  },
+  "errorContentScriptUnavailable": {
+    "message": "اسکریپت محتوای صفحه در دسترس نیست. صفحه را دوباره بارگذاری کنید، سپس دوباره امتحان کنید.",
+    "description": "Popup error when the content script cannot be reached."
+  },
+  "statusReloadPrompt": {
+    "message": "انجام شد. اگر کروم قبلاً پنجرهٔ پیشنهاد ترجمه را باز کرده است، صفحه را دوباره بارگذاری کنید.",
+    "description": "Success message after changing page language state."
+  },
+  "statusSettingsSaved": {
+    "message": "تنظیمات ذخیره شد.",
+    "description": "Success message after saving settings."
+  },
+  "errorSettingsSave": {
+    "message": "نمی‌توان تنظیمات را ذخیره کرد.",
+    "description": "Error message when settings cannot be saved."
+  },
+  "errorInvalidLanguageTag": {
+    "message": "یک زبان را انتخاب کنید یا یک برچسب زبان معتبر BCP 47 را وارد کنید.",
+    "description": "Validation error for the manual language override."
+  },
+  "buttonDetectAgain": {
+    "message": "دوباره تشخیص دهید",
+    "description": "Button that runs language detection again."
+  },
+  "labelDeclared": {
+    "message": "اعلام‌شده",
+    "description": "Label for the language declared by the page."
+  },
+  "labelCurrentLanguage": {
+    "message": "زبان فعلی",
+    "description": "Label for the current HTML lang attribute."
+  },
+  "labelDetected": {
+    "message": "شناسایی‌شده",
+    "description": "Label for the detected page language."
+  },
+  "labelCorrection": {
+    "message": "اصلاح",
+    "description": "Label for the active correction decision."
+  },
+  "detectionSummary": {
+    "message": "$1 · $2% · $3",
+    "description": "Detected language summary. $1 is the language label, $2 is the confidence percentage, and $3 is the reliability label."
+  },
+  "detectionReliable": {
+    "message": "قابل‌اعتماد",
+    "description": "Reliability label for a confident detection."
+  },
+  "detectionLowConfidence": {
+    "message": "اعتماد پایین",
+    "description": "Reliability label for a weak detection."
+  },
+  "detectionNoVisibleText": {
+    "message": "متن قابل مشاهده‌ای یافت نشد",
+    "description": "Detection state when the page has no usable visible text."
+  },
+  "detectionUndetermined": {
+    "message": "کروم نتوانست آن را تشخیص دهد",
+    "description": "Detection state when Chrome cannot determine the language."
+  },
+  "detectionNotRun": {
+    "message": "تشخیص هنوز اجرا نشده است",
+    "description": "Detection state before detection starts."
+  },
+  "detectionUnavailable": {
+    "message": "تشخیص در دسترس نیست",
+    "description": "Detection state when detection is unavailable."
+  },
+  "correctionManualOverride": {
+    "message": "تعریف دستی زبان: $1",
+    "description": "Correction state for a manual override. $1 is the language label."
+  },
+  "correctionRemembered": {
+    "message": "اصلاح به‌یاد‌آمده: $1",
+    "description": "Correction state for a remembered correction. $1 is the language label."
+  },
+  "correctionDetected": {
+    "message": "اصلاح تشخیص‌داده‌شده: $1",
+    "description": "Correction state for an automatic correction. $1 is the language label."
+  },
+  "correctionAlreadyCorrect": {
+    "message": "زبان اعلام‌شده از قبل با صفحه مطابقت دارد",
+    "description": "Correction state when no change is needed."
+  },
+  "correctionExtensionDisabled": {
+    "message": "این افزونه غیرفعال است",
+    "description": "Correction state when the extension is disabled."
+  },
+  "correctionAutomaticDisabled": {
+    "message": "تشخیص خودکار غیرفعال است",
+    "description": "Correction state when automatic detection is disabled."
+  },
+  "correctionLowConfidence": {
+    "message": "اعتماد به تشخیص زیر آستانه است",
+    "description": "Correction state when detection confidence is too low."
+  },
+  "correctionNone": {
+    "message": "هیچ اصلاحی فعال نیست",
+    "description": "Correction state when no correction is active."
+  },
+  "labelEnableCorrection": {
+    "message": "فعال‌سازی اصلاح زبان",
+    "description": "Checkbox label for enabling the extension."
+  },
+  "labelAutomaticDetection": {
+    "message": "زبان صفحه را به‌طور خودکار تشخیص دهید",
+    "description": "Checkbox label for automatic detection."
+  },
+  "labelManualOverrideSite": {
+    "message": "بیش‌نوشت دستی برای این سایت",
+    "description": "Label for the manual site override language selector."
+  },
+  "optionChooseLanguage": {
+    "message": "یک زبان را انتخاب کنید",
+    "description": "Placeholder option in the language selector."
+  },
+  "labelCustomLanguageTag": {
+    "message": "برچسب زبان سفارشی",
+    "description": "Label for the custom BCP 47 language tag field."
+  },
+  "placeholderCustomLanguageTag": {
+    "message": "مثال: fr, uk, zh-CN",
+    "description": "Placeholder examples for the custom language tag field."
+  },
+  "helpCustomLanguageTag": {
+    "message": "یک تگ سفارشی هنگام پر شدن، مقدار انتخاب را جایگزین می‌کند.",
+    "description": "Help text for the custom language tag field."
+  },
+  "buttonSaveOverride": {
+    "message": "ذخیرهٔ بازنویسی زبان",
+    "description": "Button that saves a manual language override."
+  },
+  "buttonUseDetected": {
+    "message": "از زبان تشخیص‌داده‌شده استفاده کنید",
+    "description": "Button that uses the detected language as the manual override."
+  },
+  "buttonClear": {
+    "message": "به‌روزرسانی واضح",
+    "description": "Button that clears the manual override."
+  },
+  "footerLocalDetection": {
+    "message": "تشخیص به‌صورت محلی در کروم اجرا می‌شود.",
+    "description": "Privacy note in the popup footer."
+  },
+  "buttonOptions": {
+    "message": "گزینه‌ها",
+    "description": "Button that opens the options page."
+  },
+  "ariaCurrentPageStatus": {
+    "message": "وضعیت زبان صفحهٔ جاری",
+    "description": "Accessible label for the popup status section."
+  },
+  "ariaAutomaticSettings": {
+    "message": "تنظیمات اصلاح خودکار",
+    "description": "Accessible label for the popup settings section."
+  },
+  "ariaManualOverride": {
+    "message": "تعویض دستی زبان",
+    "description": "Accessible label for the popup manual override section."
+  },
+  "optionsTitle": {
+    "message": "گزینه‌های اصلاح زبان صفحه",
+    "description": "Options page title and heading."
+  },
+  "optionsIntro": {
+    "message": "کنترل تشخیص خودکار و اصلاحات زبانی ذخیره‌شده برای هر سایت.",
+    "description": "Introduction on the options page."
+  },
+  "optionsLoading": {
+    "message": "در حال بارگذاری تنظیمات…",
+    "description": "Loading message on the options page."
+  },
+  "headingGeneral": {
+    "message": "عمومی",
+    "description": "Heading for general settings."
+  },
+  "labelRememberDetected": {
+    "message": "اصلاحات خودکار و مطمئن را برای هر سایت به خاطر بسپارید",
+    "description": "Checkbox label for remembering confident automatic corrections."
+  },
+  "labelMinimumConfidence": {
+    "message": "حداقل اطمینان تشخیص: $1٪",
+    "description": "Label for the confidence threshold. $1 is the percentage number."
+  },
+  "helpMinimumConfidence": {
+    "message": "مقادیر بالاتر اصلاحات نادرست را کاهش می‌دهند. مقدار، درصد گزارش‌شده توسط تشخیص‌دهنده محلی کروم است.",
+    "description": "Help text for the confidence threshold."
+  },
+  "headingManualOverrides": {
+    "message": "تعریف مجدد دستی",
+    "description": "Heading for manual site overrides."
+  },
+  "emptyManualOverrides": {
+    "message": "بدون بازنویسی دستی. برای افزودن یک مورد، از پنجرهٔ پاپ‌آپ افزونه در یک سایت استفاده کنید.",
+    "description": "Empty state for manual overrides."
+  },
+  "tableSite": {
+    "message": "سایت",
+    "description": "Table header for a site host name."
+  },
+  "tableLanguage": {
+    "message": "زبان",
+    "description": "Table header for a language."
+  },
+  "tableUpdated": {
+    "message": "به‌روزرسانی شد",
+    "description": "Table header for an update time."
+  },
+  "buttonRemove": {
+    "message": "حذف",
+    "description": "Button that removes one saved entry."
+  },
+  "headingRememberedCorrections": {
+    "message": "اصلاحات خودکار به‌خاطر سپرده شده",
+    "description": "Heading for remembered automatic corrections."
+  },
+  "buttonClearAll": {
+    "message": "پاک کردن همه",
+    "description": "Button that clears all remembered corrections."
+  },
+  "emptyRememberedCorrections": {
+    "message": "هنوز هیچ اصلاح خودکار به خاطر سپرده نشده است.",
+    "description": "Empty state for remembered corrections."
+  },
+  "tableCorrection": {
+    "message": "اصلاح",
+    "description": "Table header for a corrected language."
+  },
+  "tableDeclared": {
+    "message": "اعلام‌شده",
+    "description": "Table header for the declared page language."
+  },
+  "confirmClearRemembered": {
+    "message": "حذف تمام اصلاحات خودکار زبان ذخیره‌شده؟",
+    "description": "Confirmation before clearing all remembered corrections."
+  },
+  "statusRemovedOverride": {
+    "message": "سررشته‌برداری برای $1 حذف شد.",
+    "description": "Status after removing a manual override. $1 is the site host name."
+  },
+  "statusRemovedRemembered": {
+    "message": "زبان به‌یاد‌آمده برای $1 حذف شد.",
+    "description": "Status after removing a remembered correction. $1 is the site host name."
+  },
+  "statusClearedRemembered": {
+    "message": "اصلاحات زبان ذخیره‌شده حذف شدند.",
+    "description": "Status after clearing all remembered corrections."
+  },
+  "timestampUnknown": {
+    "message": "نامشخص",
+    "description": "Empty-state label for a missing timestamp."
+  },
+  "languageNotSet": {
+    "message": "تنظیم نشده",
+    "description": "Empty-state label for a missing language tag."
+  }
+}

@@ -1,0 +1,286 @@
+{
+  "extensionName": {
+    "message": "Korrektion af sidens sprog",
+    "description": "Extension name shown in Chrome and the Chrome Web Store."
+  },
+  "extensionDescription": {
+    "message": "Retter forkerte sprogmetadata på siden, så Chrome Translate bruger det rigtige kildesprog.",
+    "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  },
+  "popupTagline": {
+    "message": "Rettelse af det sprog, som Chrome Translate bruger på siden.",
+    "description": "Short explanation below the popup title."
+  },
+  "statusActive": {
+    "message": "Aktiv",
+    "description": "Badge shown when a language correction is active."
+  },
+  "statusWatching": {
+    "message": "Ingen rettelse",
+    "description": "Badge shown when no language correction is active."
+  },
+  "statusLoading": {
+    "message": "Læser sidens sprog…",
+    "description": "Loading message in the popup."
+  },
+  "errorUnsupportedPage": {
+    "message": "Denne udvidelse kan kun analysere almindelige HTTP- og HTTPS-sider. Åbn en almindelig webside, og prøv igen.",
+    "description": "Popup error for browser pages and unsupported URLs."
+  },
+  "errorContentScriptUnavailable": {
+    "message": "Scriptet til sideindholdet er ikke tilgængeligt. Genindlæs siden, og prøv igen.",
+    "description": "Popup error when the content script cannot be reached."
+  },
+  "statusReloadPrompt": {
+    "message": "Færdig. Genindlæs siden, hvis Chrome allerede har åbnet oversættelsesvinduet.",
+    "description": "Success message after changing page language state."
+  },
+  "statusSettingsSaved": {
+    "message": "Indstillinger gemt.",
+    "description": "Success message after saving settings."
+  },
+  "errorSettingsSave": {
+    "message": "Det var ikke muligt at gemme indstillingerne.",
+    "description": "Error message when settings cannot be saved."
+  },
+  "errorInvalidLanguageTag": {
+    "message": "Vælg et sprog, eller indtast en gyldig BCP 47-sprogkode.",
+    "description": "Validation error for the manual language override."
+  },
+  "buttonDetectAgain": {
+    "message": "Prøv igen",
+    "description": "Button that runs language detection again."
+  },
+  "labelDeclared": {
+    "message": "Deklareret",
+    "description": "Label for the language declared by the page."
+  },
+  "labelCurrentLanguage": {
+    "message": "Nuværende sprog",
+    "description": "Label for the current HTML lang attribute."
+  },
+  "labelDetected": {
+    "message": "Registreret",
+    "description": "Label for the detected page language."
+  },
+  "labelCorrection": {
+    "message": "Rettelse",
+    "description": "Label for the active correction decision."
+  },
+  "detectionSummary": {
+    "message": "$1 · $2% · $3",
+    "description": "Detected language summary. $1 is the language label, $2 is the confidence percentage, and $3 is the reliability label."
+  },
+  "detectionReliable": {
+    "message": "pålidelig",
+    "description": "Reliability label for a confident detection."
+  },
+  "detectionLowConfidence": {
+    "message": "lav sikkerhed",
+    "description": "Reliability label for a weak detection."
+  },
+  "detectionNoVisibleText": {
+    "message": "Der blev ikke fundet nogen synlig tekst",
+    "description": "Detection state when the page has no usable visible text."
+  },
+  "detectionUndetermined": {
+    "message": "Chrome kunne ikke fastslå det",
+    "description": "Detection state when Chrome cannot determine the language."
+  },
+  "detectionNotRun": {
+    "message": "Detektionen er endnu ikke kørt",
+    "description": "Detection state before detection starts."
+  },
+  "detectionUnavailable": {
+    "message": "Detektion utilgængelig",
+    "description": "Detection state when detection is unavailable."
+  },
+  "correctionManualOverride": {
+    "message": "Manuel sprogoverskrivning: $1",
+    "description": "Correction state for a manual override. $1 is the language label."
+  },
+  "correctionRemembered": {
+    "message": "Husk rettelse: $1",
+    "description": "Correction state for a remembered correction. $1 is the language label."
+  },
+  "correctionDetected": {
+    "message": "Registreret rettelse: $1",
+    "description": "Correction state for an automatic correction. $1 is the language label."
+  },
+  "correctionAlreadyCorrect": {
+    "message": "Det angivne sprog stemmer allerede overens med siden",
+    "description": "Correction state when no change is needed."
+  },
+  "correctionExtensionDisabled": {
+    "message": "Udvidelsen er deaktiveret",
+    "description": "Correction state when the extension is disabled."
+  },
+  "correctionAutomaticDisabled": {
+    "message": "Automatisk registrering er deaktiveret",
+    "description": "Correction state when automatic detection is disabled."
+  },
+  "correctionLowConfidence": {
+    "message": "Detektionssikkerheden ligger under tærsklen",
+    "description": "Correction state when detection confidence is too low."
+  },
+  "correctionNone": {
+    "message": "Der er ingen aktive rettelser",
+    "description": "Correction state when no correction is active."
+  },
+  "labelEnableCorrection": {
+    "message": "Aktivér sprogkorrektion",
+    "description": "Checkbox label for enabling the extension."
+  },
+  "labelAutomaticDetection": {
+    "message": "Registrer sidens sprog automatisk",
+    "description": "Checkbox label for automatic detection."
+  },
+  "labelManualOverrideSite": {
+    "message": "Manuel tilsidesættelse for dette websted",
+    "description": "Label for the manual site override language selector."
+  },
+  "optionChooseLanguage": {
+    "message": "Vælg et sprog",
+    "description": "Placeholder option in the language selector."
+  },
+  "labelCustomLanguageTag": {
+    "message": "Brugerdefineret sprogkode",
+    "description": "Label for the custom BCP 47 language tag field."
+  },
+  "placeholderCustomLanguageTag": {
+    "message": "Eksempel: fr, uk, zh-CN",
+    "description": "Placeholder examples for the custom language tag field."
+  },
+  "helpCustomLanguageTag": {
+    "message": "Et brugerdefineret tag erstatter værdien i rullemenuen, når den udfyldes.",
+    "description": "Help text for the custom language tag field."
+  },
+  "buttonSaveOverride": {
+    "message": "Gem sprogoverskrivning",
+    "description": "Button that saves a manual language override."
+  },
+  "buttonUseDetected": {
+    "message": "Brug det registrerede sprog",
+    "description": "Button that uses the detected language as the manual override."
+  },
+  "buttonClear": {
+    "message": "Ryd overskrivning",
+    "description": "Button that clears the manual override."
+  },
+  "footerLocalDetection": {
+    "message": "Detekteringen foregår lokalt i Chrome.",
+    "description": "Privacy note in the popup footer."
+  },
+  "buttonOptions": {
+    "message": "Indstillinger",
+    "description": "Button that opens the options page."
+  },
+  "ariaCurrentPageStatus": {
+    "message": "Nuværende sprogstatus for siden",
+    "description": "Accessible label for the popup status section."
+  },
+  "ariaAutomaticSettings": {
+    "message": "Indstillinger for automatisk korrektion",
+    "description": "Accessible label for the popup settings section."
+  },
+  "ariaManualOverride": {
+    "message": "Manuel sprogoverskrivning",
+    "description": "Accessible label for the popup manual override section."
+  },
+  "optionsTitle": {
+    "message": "Indstillinger for korrektion af sidesprog",
+    "description": "Options page title and heading."
+  },
+  "optionsIntro": {
+    "message": "Styr den automatiske registrering og de sprogkorrektioner, der gemmes for hvert websted.",
+    "description": "Introduction on the options page."
+  },
+  "optionsLoading": {
+    "message": "Indstillinger indlæses…",
+    "description": "Loading message on the options page."
+  },
+  "headingGeneral": {
+    "message": "Generelt",
+    "description": "Heading for general settings."
+  },
+  "labelRememberDetected": {
+    "message": "Husk, at der foretages sikre automatiske rettelser for hvert websted",
+    "description": "Checkbox label for remembering confident automatic corrections."
+  },
+  "labelMinimumConfidence": {
+    "message": "Minimumssikkerhed for genkendelse: $1%",
+    "description": "Label for the confidence threshold. $1 is the percentage number."
+  },
+  "helpMinimumConfidence": {
+    "message": "Højere værdier reducerer antallet af fejlagtige rettelser. Værdien er den procentdel, der rapporteres af Chromes lokale detektor.",
+    "description": "Help text for the confidence threshold."
+  },
+  "headingManualOverrides": {
+    "message": "Manuelle overskrivninger",
+    "description": "Heading for manual site overrides."
+  },
+  "emptyManualOverrides": {
+    "message": "Ingen manuelle ændringer. Brug udvidelsens pop op-vindue på et websted for at tilføje en.",
+    "description": "Empty state for manual overrides."
+  },
+  "tableSite": {
+    "message": "Websted",
+    "description": "Table header for a site host name."
+  },
+  "tableLanguage": {
+    "message": "Sprog",
+    "description": "Table header for a language."
+  },
+  "tableUpdated": {
+    "message": "Opdateret",
+    "description": "Table header for an update time."
+  },
+  "buttonRemove": {
+    "message": "Fjern",
+    "description": "Button that removes one saved entry."
+  },
+  "headingRememberedCorrections": {
+    "message": "Huskede automatiske rettelser",
+    "description": "Heading for remembered automatic corrections."
+  },
+  "buttonClearAll": {
+    "message": "Ryd alt",
+    "description": "Button that clears all remembered corrections."
+  },
+  "emptyRememberedCorrections": {
+    "message": "Der gemmes endnu ikke automatiske rettelser.",
+    "description": "Empty state for remembered corrections."
+  },
+  "tableCorrection": {
+    "message": "Rettelse",
+    "description": "Table header for a corrected language."
+  },
+  "tableDeclared": {
+    "message": "Deklareret",
+    "description": "Table header for the declared page language."
+  },
+  "confirmClearRemembered": {
+    "message": "Skal alle gemte automatiske sprogkorrektioner fjernes?",
+    "description": "Confirmation before clearing all remembered corrections."
+  },
+  "statusRemovedOverride": {
+    "message": "Overskrivningen for $1 er fjernet.",
+    "description": "Status after removing a manual override. $1 is the site host name."
+  },
+  "statusRemovedRemembered": {
+    "message": "Det gemte sprog for $1 er blevet fjernet.",
+    "description": "Status after removing a remembered correction. $1 is the site host name."
+  },
+  "statusClearedRemembered": {
+    "message": "Gemte sprogrettelser er fjernet.",
+    "description": "Status after clearing all remembered corrections."
+  },
+  "timestampUnknown": {
+    "message": "Ukendt",
+    "description": "Empty-state label for a missing timestamp."
+  },
+  "languageNotSet": {
+    "message": "Ikke angivet",
+    "description": "Empty-state label for a missing language tag."
+  }
+}

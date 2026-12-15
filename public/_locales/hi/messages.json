@@ -1,0 +1,286 @@
+{
+  "extensionName": {
+    "message": "पृष्ठ भाषा सुधार",
+    "description": "Extension name shown in Chrome and the Chrome Web Store."
+  },
+  "extensionDescription": {
+    "message": "गलत पेज भाषा मेटाडेटा को सुधारता है ताकि Chrome Translate सही स्रोत भाषा का उपयोग करे।",
+    "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  },
+  "popupTagline": {
+    "message": "Chrome Translate द्वारा उपयोग की जाने वाली पृष्ठ भाषा को ठीक करें।",
+    "description": "Short explanation below the popup title."
+  },
+  "statusActive": {
+    "message": "सक्रिय",
+    "description": "Badge shown when a language correction is active."
+  },
+  "statusWatching": {
+    "message": "कोई सुधार नहीं",
+    "description": "Badge shown when no language correction is active."
+  },
+  "statusLoading": {
+    "message": "पृष्ठ भाषा पढ़ रहा है…",
+    "description": "Loading message in the popup."
+  },
+  "errorUnsupportedPage": {
+    "message": "यह एक्सटेंशन केवल सामान्य HTTP और HTTPS पृष्ठों का निरीक्षण कर सकता है। एक सामान्य वेब पेज खोलें और फिर से प्रयास करें।",
+    "description": "Popup error for browser pages and unsupported URLs."
+  },
+  "errorContentScriptUnavailable": {
+    "message": "पेज कंटेंट स्क्रिप्ट उपलब्ध नहीं है। पेज को रीलोड करें, फिर से प्रयास करें।",
+    "description": "Popup error when the content script cannot be reached."
+  },
+  "statusReloadPrompt": {
+    "message": "हो गया। यदि Chrome ने पहले ही अपना अनुवाद प्रॉम्प्ट खोल दिया है, तो पेज को पुनः लोड करें।",
+    "description": "Success message after changing page language state."
+  },
+  "statusSettingsSaved": {
+    "message": "सेटिंग्स सहेजी गईं।",
+    "description": "Success message after saving settings."
+  },
+  "errorSettingsSave": {
+    "message": "सेटिंग्स सहेजी नहीं जा सकीं।",
+    "description": "Error message when settings cannot be saved."
+  },
+  "errorInvalidLanguageTag": {
+    "message": "एक भाषा चुनें या एक मान्य BCP 47 भाषा टैग दर्ज करें।",
+    "description": "Validation error for the manual language override."
+  },
+  "buttonDetectAgain": {
+    "message": "फिर से पता लगाएँ",
+    "description": "Button that runs language detection again."
+  },
+  "labelDeclared": {
+    "message": "घोषित",
+    "description": "Label for the language declared by the page."
+  },
+  "labelCurrentLanguage": {
+    "message": "वर्तमान भाषा",
+    "description": "Label for the current HTML lang attribute."
+  },
+  "labelDetected": {
+    "message": "पहचाना गया",
+    "description": "Label for the detected page language."
+  },
+  "labelCorrection": {
+    "message": "सुधार",
+    "description": "Label for the active correction decision."
+  },
+  "detectionSummary": {
+    "message": "$1 · $2% · $3",
+    "description": "Detected language summary. $1 is the language label, $2 is the confidence percentage, and $3 is the reliability label."
+  },
+  "detectionReliable": {
+    "message": "विश्वसनीय",
+    "description": "Reliability label for a confident detection."
+  },
+  "detectionLowConfidence": {
+    "message": "कम विश्वसनीयता",
+    "description": "Reliability label for a weak detection."
+  },
+  "detectionNoVisibleText": {
+    "message": "कोई दृश्यमान पाठ नहीं मिला",
+    "description": "Detection state when the page has no usable visible text."
+  },
+  "detectionUndetermined": {
+    "message": "क्रोम इसे निर्धारित नहीं कर सका",
+    "description": "Detection state when Chrome cannot determine the language."
+  },
+  "detectionNotRun": {
+    "message": "डिटेक्शन अभी तक नहीं चला है",
+    "description": "Detection state before detection starts."
+  },
+  "detectionUnavailable": {
+    "message": "डिटेक्शन अनुपलब्ध",
+    "description": "Detection state when detection is unavailable."
+  },
+  "correctionManualOverride": {
+    "message": "मैनुअल भाषा ओवरराइड: $1",
+    "description": "Correction state for a manual override. $1 is the language label."
+  },
+  "correctionRemembered": {
+    "message": "याद रखी गई सुधार: $1",
+    "description": "Correction state for a remembered correction. $1 is the language label."
+  },
+  "correctionDetected": {
+    "message": "पहचाना गया सुधार: $1",
+    "description": "Correction state for an automatic correction. $1 is the language label."
+  },
+  "correctionAlreadyCorrect": {
+    "message": "घोषित भाषा पहले से ही पृष्ठ से मेल खाती है",
+    "description": "Correction state when no change is needed."
+  },
+  "correctionExtensionDisabled": {
+    "message": "विस्तार अक्षम है",
+    "description": "Correction state when the extension is disabled."
+  },
+  "correctionAutomaticDisabled": {
+    "message": "स्वचालित पहचान अक्षम है",
+    "description": "Correction state when automatic detection is disabled."
+  },
+  "correctionLowConfidence": {
+    "message": "डिटेक्शन का आत्मविश्वास सीमा से नीचे है",
+    "description": "Correction state when detection confidence is too low."
+  },
+  "correctionNone": {
+    "message": "कोई सुधार सक्रिय नहीं है",
+    "description": "Correction state when no correction is active."
+  },
+  "labelEnableCorrection": {
+    "message": "भाषा सुधार सक्षम करें",
+    "description": "Checkbox label for enabling the extension."
+  },
+  "labelAutomaticDetection": {
+    "message": "पृष्ठ की भाषा स्वचालित रूप से पहचानें",
+    "description": "Checkbox label for automatic detection."
+  },
+  "labelManualOverrideSite": {
+    "message": "इस साइट के लिए मैनुअल ओवरराइड",
+    "description": "Label for the manual site override language selector."
+  },
+  "optionChooseLanguage": {
+    "message": "एक भाषा चुनें",
+    "description": "Placeholder option in the language selector."
+  },
+  "labelCustomLanguageTag": {
+    "message": "कस्टम भाषा टैग",
+    "description": "Label for the custom BCP 47 language tag field."
+  },
+  "placeholderCustomLanguageTag": {
+    "message": "उदाहरण: fr, uk, zh-CN",
+    "description": "Placeholder examples for the custom language tag field."
+  },
+  "helpCustomLanguageTag": {
+    "message": "एक कस्टम टैग भरने पर चयन मान को प्रतिस्थापित करता है।",
+    "description": "Help text for the custom language tag field."
+  },
+  "buttonSaveOverride": {
+    "message": "भाषा ओवरराइड सहेजें",
+    "description": "Button that saves a manual language override."
+  },
+  "buttonUseDetected": {
+    "message": "पहचाने गए भाषा का उपयोग करें",
+    "description": "Button that uses the detected language as the manual override."
+  },
+  "buttonClear": {
+    "message": "स्पष्ट ओवरराइड",
+    "description": "Button that clears the manual override."
+  },
+  "footerLocalDetection": {
+    "message": "डिटेक्शन क्रोम में स्थानीय रूप से चलता है।",
+    "description": "Privacy note in the popup footer."
+  },
+  "buttonOptions": {
+    "message": "विकल्प",
+    "description": "Button that opens the options page."
+  },
+  "ariaCurrentPageStatus": {
+    "message": "वर्तमान पृष्ठ भाषा की स्थिति",
+    "description": "Accessible label for the popup status section."
+  },
+  "ariaAutomaticSettings": {
+    "message": "स्वचालित सुधार सेटिंग्स",
+    "description": "Accessible label for the popup settings section."
+  },
+  "ariaManualOverride": {
+    "message": "मैनुअल भाषा ओवरराइड",
+    "description": "Accessible label for the popup manual override section."
+  },
+  "optionsTitle": {
+    "message": "पृष्ठ भाषा सुधार विकल्प",
+    "description": "Options page title and heading."
+  },
+  "optionsIntro": {
+    "message": "स्वचालित पहचान और प्रत्येक साइट के लिए संग्रहीत भाषा सुधारों को नियंत्रित करें।",
+    "description": "Introduction on the options page."
+  },
+  "optionsLoading": {
+    "message": "सेटिंग्स लोड हो रही हैं…",
+    "description": "Loading message on the options page."
+  },
+  "headingGeneral": {
+    "message": "सामान्य",
+    "description": "Heading for general settings."
+  },
+  "labelRememberDetected": {
+    "message": "प्रत्येक साइट पर आत्मविश्वासपूर्ण स्वचालित सुधारों को याद रखें",
+    "description": "Checkbox label for remembering confident automatic corrections."
+  },
+  "labelMinimumConfidence": {
+    "message": "न्यूनतम पहचान विश्वास: $1%",
+    "description": "Label for the confidence threshold. $1 is the percentage number."
+  },
+  "helpMinimumConfidence": {
+    "message": "उच्च मान झूठी सुधारों को कम करते हैं। यह मान Chrome के स्थानीय डिटेक्टर द्वारा रिपोर्ट की गई प्रतिशत है।",
+    "description": "Help text for the confidence threshold."
+  },
+  "headingManualOverrides": {
+    "message": "मैनुअल ओवरराइड",
+    "description": "Heading for manual site overrides."
+  },
+  "emptyManualOverrides": {
+    "message": "कोई मैनुअल ओवरराइड नहीं। किसी साइट पर एक्सटेंशन पॉपअप का उपयोग करके एक जोड़ें।",
+    "description": "Empty state for manual overrides."
+  },
+  "tableSite": {
+    "message": "साइट",
+    "description": "Table header for a site host name."
+  },
+  "tableLanguage": {
+    "message": "भाषा",
+    "description": "Table header for a language."
+  },
+  "tableUpdated": {
+    "message": "अपडेट किया गया",
+    "description": "Table header for an update time."
+  },
+  "buttonRemove": {
+    "message": "हटाएँ",
+    "description": "Button that removes one saved entry."
+  },
+  "headingRememberedCorrections": {
+    "message": "याद रखी गई स्वचालित सुधार",
+    "description": "Heading for remembered automatic corrections."
+  },
+  "buttonClearAll": {
+    "message": "सभी साफ़ करें",
+    "description": "Button that clears all remembered corrections."
+  },
+  "emptyRememberedCorrections": {
+    "message": "अभी तक कोई स्वचालित सुधार याद नहीं रखे गए हैं।",
+    "description": "Empty state for remembered corrections."
+  },
+  "tableCorrection": {
+    "message": "सुधार",
+    "description": "Table header for a corrected language."
+  },
+  "tableDeclared": {
+    "message": "घोषित",
+    "description": "Table header for the declared page language."
+  },
+  "confirmClearRemembered": {
+    "message": "क्या सभी याद किए गए स्वचालित भाषा सुधार हटा दिए जाएँ?",
+    "description": "Confirmation before clearing all remembered corrections."
+  },
+  "statusRemovedOverride": {
+    "message": "$1 के लिए ओवरराइड हटा दिया गया।",
+    "description": "Status after removing a manual override. $1 is the site host name."
+  },
+  "statusRemovedRemembered": {
+    "message": "$1 के लिए याद रखी गई भाषा हटा दी गई।",
+    "description": "Status after removing a remembered correction. $1 is the site host name."
+  },
+  "statusClearedRemembered": {
+    "message": "याद रखे गए भाषा सुधार हटा दिए गए।",
+    "description": "Status after clearing all remembered corrections."
+  },
+  "timestampUnknown": {
+    "message": "अज्ञात",
+    "description": "Empty-state label for a missing timestamp."
+  },
+  "languageNotSet": {
+    "message": "सेट नहीं किया गया",
+    "description": "Empty-state label for a missing language tag."
+  }
+}

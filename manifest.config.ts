@@ -3,10 +3,12 @@ import packageJson from "./package.json" with { type: "json" }
 
 export default {
   manifest_version: 3,
-  name: packageJson.displayName,
-  description: packageJson.description,
+  name: "__MSG_extensionName__",
+  description: "__MSG_extensionDescription__",
+  default_locale: "en",
   version: packageJson.version,
   action: {
+    default_title: "__MSG_extensionName__",
     default_popup: "src/ui/action-popup/index.html",
     default_icon: {
       16: "src/assets/icon-16.png",

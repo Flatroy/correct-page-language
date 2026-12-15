@@ -1,0 +1,286 @@
+{
+  "extensionName": {
+    "message": "Pagwawasto ng Wika ng Pahina",
+    "description": "Extension name shown in Chrome and the Chrome Web Store."
+  },
+  "extensionDescription": {
+    "message": "Itinatama ang maling metadata ng wika ng pahina upang gamitin ng Chrome Translate ang tamang wikang pinagmulan.",
+    "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  },
+  "popupTagline": {
+    "message": "Ayusin ang wika ng pahina na ginagamit ng Chrome Translate.",
+    "description": "Short explanation below the popup title."
+  },
+  "statusActive": {
+    "message": "Aktibo",
+    "description": "Badge shown when a language correction is active."
+  },
+  "statusWatching": {
+    "message": "Walang pagwawasto",
+    "description": "Badge shown when no language correction is active."
+  },
+  "statusLoading": {
+    "message": "Binabasa ang wika ng pahina…",
+    "description": "Loading message in the popup."
+  },
+  "errorUnsupportedPage": {
+    "message": "Ang extension na ito ay maaari lamang suriin ang mga karaniwang pahina ng HTTP at HTTPS. Buksan ang isang karaniwang web page at subukan muli.",
+    "description": "Popup error for browser pages and unsupported URLs."
+  },
+  "errorContentScriptUnavailable": {
+    "message": "Hindi magagamit ang script ng nilalaman ng pahina. I-reload ang pahina, pagkatapos ay subukan muli.",
+    "description": "Popup error when the content script cannot be reached."
+  },
+  "statusReloadPrompt": {
+    "message": "Tapos na. I-reload ang pahina kung binuksan na ng Chrome ang prompt ng pagsasalin.",
+    "description": "Success message after changing page language state."
+  },
+  "statusSettingsSaved": {
+    "message": "Nailigtas ang mga setting.",
+    "description": "Success message after saving settings."
+  },
+  "errorSettingsSave": {
+    "message": "Hindi na-save ang mga setting.",
+    "description": "Error message when settings cannot be saved."
+  },
+  "errorInvalidLanguageTag": {
+    "message": "Pumili ng wika o maglagay ng wastong BCP 47 language tag.",
+    "description": "Validation error for the manual language override."
+  },
+  "buttonDetectAgain": {
+    "message": "Tuklasin muli",
+    "description": "Button that runs language detection again."
+  },
+  "labelDeclared": {
+    "message": "Idineklara",
+    "description": "Label for the language declared by the page."
+  },
+  "labelCurrentLanguage": {
+    "message": "Kasalukuyang wika",
+    "description": "Label for the current HTML lang attribute."
+  },
+  "labelDetected": {
+    "message": "Nadiskubre",
+    "description": "Label for the detected page language."
+  },
+  "labelCorrection": {
+    "message": "Pagwawasto",
+    "description": "Label for the active correction decision."
+  },
+  "detectionSummary": {
+    "message": "$1 · $2% · $3",
+    "description": "Detected language summary. $1 is the language label, $2 is the confidence percentage, and $3 is the reliability label."
+  },
+  "detectionReliable": {
+    "message": "maaasahan",
+    "description": "Reliability label for a confident detection."
+  },
+  "detectionLowConfidence": {
+    "message": "mababang kumpiyansa",
+    "description": "Reliability label for a weak detection."
+  },
+  "detectionNoVisibleText": {
+    "message": "Walang nakitang teksto",
+    "description": "Detection state when the page has no usable visible text."
+  },
+  "detectionUndetermined": {
+    "message": "Hindi matukoy ng Chrome",
+    "description": "Detection state when Chrome cannot determine the language."
+  },
+  "detectionNotRun": {
+    "message": "Hindi pa naipapatakbo ang pagtuklas",
+    "description": "Detection state before detection starts."
+  },
+  "detectionUnavailable": {
+    "message": "Hindi magagamit ang pagtuklas",
+    "description": "Detection state when detection is unavailable."
+  },
+  "correctionManualOverride": {
+    "message": "Manu-manong pag-o-override ng wika: $1",
+    "description": "Correction state for a manual override. $1 is the language label."
+  },
+  "correctionRemembered": {
+    "message": "Naalala na pagwawasto: $1",
+    "description": "Correction state for a remembered correction. $1 is the language label."
+  },
+  "correctionDetected": {
+    "message": "Natukoy na pagwawasto: $1",
+    "description": "Correction state for an automatic correction. $1 is the language label."
+  },
+  "correctionAlreadyCorrect": {
+    "message": "Ang idineklarang wika ay tumutugma na sa pahina",
+    "description": "Correction state when no change is needed."
+  },
+  "correctionExtensionDisabled": {
+    "message": "Ang extension ay hindi pinagana",
+    "description": "Correction state when the extension is disabled."
+  },
+  "correctionAutomaticDisabled": {
+    "message": "Hindi naka-enable ang awtomatikong pagtuklas",
+    "description": "Correction state when automatic detection is disabled."
+  },
+  "correctionLowConfidence": {
+    "message": "Ang kumpiyansa sa pagtuklas ay nasa ibaba ng threshold",
+    "description": "Correction state when detection confidence is too low."
+  },
+  "correctionNone": {
+    "message": "Walang aktibong koreksyon",
+    "description": "Correction state when no correction is active."
+  },
+  "labelEnableCorrection": {
+    "message": "I-enable ang pagwawasto ng wika",
+    "description": "Checkbox label for enabling the extension."
+  },
+  "labelAutomaticDetection": {
+    "message": "Awtomatikong tuklasin ang wika ng pahina",
+    "description": "Checkbox label for automatic detection."
+  },
+  "labelManualOverrideSite": {
+    "message": "Manu-manong pag-o-override para sa site na ito",
+    "description": "Label for the manual site override language selector."
+  },
+  "optionChooseLanguage": {
+    "message": "Pumili ng wika",
+    "description": "Placeholder option in the language selector."
+  },
+  "labelCustomLanguageTag": {
+    "message": "Pasadyang tag ng wika",
+    "description": "Label for the custom BCP 47 language tag field."
+  },
+  "placeholderCustomLanguageTag": {
+    "message": "Halimbawa: fr, uk, zh-CN",
+    "description": "Placeholder examples for the custom language tag field."
+  },
+  "helpCustomLanguageTag": {
+    "message": "Pinalitan ng pasadyang tag ang halaga ng select kapag napunan ito.",
+    "description": "Help text for the custom language tag field."
+  },
+  "buttonSaveOverride": {
+    "message": "I-save ang override ng wika",
+    "description": "Button that saves a manual language override."
+  },
+  "buttonUseDetected": {
+    "message": "Gamitin ang natukoy na wika",
+    "description": "Button that uses the detected language as the manual override."
+  },
+  "buttonClear": {
+    "message": "Malinaw na paglipat",
+    "description": "Button that clears the manual override."
+  },
+  "footerLocalDetection": {
+    "message": "Ang pagtuklas ay tumatakbo nang lokal sa Chrome.",
+    "description": "Privacy note in the popup footer."
+  },
+  "buttonOptions": {
+    "message": "Mga pagpipilian",
+    "description": "Button that opens the options page."
+  },
+  "ariaCurrentPageStatus": {
+    "message": "Kasalukuyang katayuan ng wika ng pahina",
+    "description": "Accessible label for the popup status section."
+  },
+  "ariaAutomaticSettings": {
+    "message": "Awtomatikong mga setting ng pagwawasto",
+    "description": "Accessible label for the popup settings section."
+  },
+  "ariaManualOverride": {
+    "message": "Manwal na pag-o-override ng wika",
+    "description": "Accessible label for the popup manual override section."
+  },
+  "optionsTitle": {
+    "message": "Mga Opsyon sa Pagwawasto ng Wika ng Pahina",
+    "description": "Options page title and heading."
+  },
+  "optionsIntro": {
+    "message": "Kontrolin ang awtomatikong pagtuklas at ang mga naitalang pagwawasto ng wika para sa bawat site.",
+    "description": "Introduction on the options page."
+  },
+  "optionsLoading": {
+    "message": "Naglo-load ng mga setting…",
+    "description": "Loading message on the options page."
+  },
+  "headingGeneral": {
+    "message": "Pangkalahatan",
+    "description": "Heading for general settings."
+  },
+  "labelRememberDetected": {
+    "message": "Tandaan ang kumpiyansang awtomatikong pagwawasto sa bawat site",
+    "description": "Checkbox label for remembering confident automatic corrections."
+  },
+  "labelMinimumConfidence": {
+    "message": "Pinakamababang kumpiyansa sa pagtukoy: $1%",
+    "description": "Label for the confidence threshold. $1 is the percentage number."
+  },
+  "helpMinimumConfidence": {
+    "message": "Ang mas mataas na halaga ay nagpapababa ng mga maling pagwawasto. Ang halaga ay ang porsyento na iniulat ng lokal na detektor ng Chrome.",
+    "description": "Help text for the confidence threshold."
+  },
+  "headingManualOverrides": {
+    "message": "Manu-manong pagbabago",
+    "description": "Heading for manual site overrides."
+  },
+  "emptyManualOverrides": {
+    "message": "Walang manwal na pagbabago. Gamitin ang popup ng extension sa isang site para magdagdag ng isa.",
+    "description": "Empty state for manual overrides."
+  },
+  "tableSite": {
+    "message": "Site",
+    "description": "Table header for a site host name."
+  },
+  "tableLanguage": {
+    "message": "Wika",
+    "description": "Table header for a language."
+  },
+  "tableUpdated": {
+    "message": "Na-update",
+    "description": "Table header for an update time."
+  },
+  "buttonRemove": {
+    "message": "Alisin",
+    "description": "Button that removes one saved entry."
+  },
+  "headingRememberedCorrections": {
+    "message": "Naalala ang mga awtomatikong koreksyon",
+    "description": "Heading for remembered automatic corrections."
+  },
+  "buttonClearAll": {
+    "message": "I-clear ang lahat",
+    "description": "Button that clears all remembered corrections."
+  },
+  "emptyRememberedCorrections": {
+    "message": "Wala pang naitatala na awtomatikong pagwawasto.",
+    "description": "Empty state for remembered corrections."
+  },
+  "tableCorrection": {
+    "message": "Pagwawasto",
+    "description": "Table header for a corrected language."
+  },
+  "tableDeclared": {
+    "message": "Idineklara",
+    "description": "Table header for the declared page language."
+  },
+  "confirmClearRemembered": {
+    "message": "Alisin ang lahat ng naalala na awtomatikong pagwawasto ng wika?",
+    "description": "Confirmation before clearing all remembered corrections."
+  },
+  "statusRemovedOverride": {
+    "message": "Tinanggal ang override para sa $1.",
+    "description": "Status after removing a manual override. $1 is the site host name."
+  },
+  "statusRemovedRemembered": {
+    "message": "Tinanggal ang naalala na wika para sa $1.",
+    "description": "Status after removing a remembered correction. $1 is the site host name."
+  },
+  "statusClearedRemembered": {
+    "message": "Tinanggal ang mga naalala na pagwawasto ng wika.",
+    "description": "Status after clearing all remembered corrections."
+  },
+  "timestampUnknown": {
+    "message": "Hindi kilala",
+    "description": "Empty-state label for a missing timestamp."
+  },
+  "languageNotSet": {
+    "message": "Hindi nakatakda",
+    "description": "Empty-state label for a missing language tag."
+  }
+}

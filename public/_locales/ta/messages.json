@@ -1,0 +1,286 @@
+{
+  "extensionName": {
+    "message": "பக்க மொழி திருத்தம்",
+    "description": "Extension name shown in Chrome and the Chrome Web Store."
+  },
+  "extensionDescription": {
+    "message": "கிரோம் மொழிபெயர்ப்பு சரியான மூல மொழியைப் பயன்படுத்த, தவறான பக்க மொழி மெட்டாடேட்டாவை இது சரிசெய்கிறது.",
+    "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  },
+  "popupTagline": {
+    "message": "கிரோம் மொழிபெயர்ப்பு பயன்படுத்தும் பக்க மொழியைச் சரிசெய்யவும்.",
+    "description": "Short explanation below the popup title."
+  },
+  "statusActive": {
+    "message": "செயல்படும்",
+    "description": "Badge shown when a language correction is active."
+  },
+  "statusWatching": {
+    "message": "திருத்தம் இல்லை",
+    "description": "Badge shown when no language correction is active."
+  },
+  "statusLoading": {
+    "message": "பக்கத்தின் மொழியைப் படிக்கிறது…",
+    "description": "Loading message in the popup."
+  },
+  "errorUnsupportedPage": {
+    "message": "இந்த நீட்டிப்பானது சாதாரண HTTP மற்றும் HTTPS பக்கங்களை மட்டுமே ஆய்வு செய்ய முடியும். ஒரு வழக்கமான வலைப்பக்கத்தைத் திறந்து மீண்டும் முயற்சிக்கவும்.",
+    "description": "Popup error for browser pages and unsupported URLs."
+  },
+  "errorContentScriptUnavailable": {
+    "message": "பக்க உள்ளடக்க ஸ்கிரிப்ட் கிடைக்கவில்லை. பக்கத்தை மீண்டும் ஏற்றுவதோடு, மீண்டும் முயற்சிக்கவும்.",
+    "description": "Popup error when the content script cannot be reached."
+  },
+  "statusReloadPrompt": {
+    "message": "முடிந்தது. Chrome ஏற்கனவே அதன் மொழிபெயர்ப்பு உரையைக் காட்டியிருந்தால், பக்கத்தை மீண்டும் ஏற்றவும்.",
+    "description": "Success message after changing page language state."
+  },
+  "statusSettingsSaved": {
+    "message": "அமைப்புகள் சேமிக்கப்பட்டன.",
+    "description": "Success message after saving settings."
+  },
+  "errorSettingsSave": {
+    "message": "அமைப்புகளைச் சேமிக்க முடியவில்லை.",
+    "description": "Error message when settings cannot be saved."
+  },
+  "errorInvalidLanguageTag": {
+    "message": "ஒரு மொழியைத் தேர்ந்தெடுக்கவும் அல்லது செல்லுபடியாகும் BCP 47 மொழிக் குறியீட்டை உள்ளிடவும்.",
+    "description": "Validation error for the manual language override."
+  },
+  "buttonDetectAgain": {
+    "message": "மீண்டும் கண்டறிக",
+    "description": "Button that runs language detection again."
+  },
+  "labelDeclared": {
+    "message": "அறிவிக்கப்பட்டது",
+    "description": "Label for the language declared by the page."
+  },
+  "labelCurrentLanguage": {
+    "message": "தற்போதைய மொழி",
+    "description": "Label for the current HTML lang attribute."
+  },
+  "labelDetected": {
+    "message": "கண்டறியப்பட்டது",
+    "description": "Label for the detected page language."
+  },
+  "labelCorrection": {
+    "message": "திருத்தம்",
+    "description": "Label for the active correction decision."
+  },
+  "detectionSummary": {
+    "message": "$1 · $2% · $3",
+    "description": "Detected language summary. $1 is the language label, $2 is the confidence percentage, and $3 is the reliability label."
+  },
+  "detectionReliable": {
+    "message": "நம்பகமான",
+    "description": "Reliability label for a confident detection."
+  },
+  "detectionLowConfidence": {
+    "message": "குறைந்த நம்பகத்தன்மை",
+    "description": "Reliability label for a weak detection."
+  },
+  "detectionNoVisibleText": {
+    "message": "காணக்கூடிய உரை எதுவும் காணப்படவில்லை",
+    "description": "Detection state when the page has no usable visible text."
+  },
+  "detectionUndetermined": {
+    "message": "கிரோமால் அதைக் கண்டறிய முடியவில்லை",
+    "description": "Detection state when Chrome cannot determine the language."
+  },
+  "detectionNotRun": {
+    "message": "கண்டறிதல் இன்னும் இயங்கவில்லை",
+    "description": "Detection state before detection starts."
+  },
+  "detectionUnavailable": {
+    "message": "கண்டறிதல் கிடைக்கவில்லை",
+    "description": "Detection state when detection is unavailable."
+  },
+  "correctionManualOverride": {
+    "message": "கையால் மொழியை மீறல்: $1",
+    "description": "Correction state for a manual override. $1 is the language label."
+  },
+  "correctionRemembered": {
+    "message": "நினைவில் உள்ள திருத்தம்: $1",
+    "description": "Correction state for a remembered correction. $1 is the language label."
+  },
+  "correctionDetected": {
+    "message": "கண்டறியப்பட்ட திருத்தம்: $1",
+    "description": "Correction state for an automatic correction. $1 is the language label."
+  },
+  "correctionAlreadyCorrect": {
+    "message": "அறிவிக்கப்பட்ட மொழி ஏற்கனவே பக்கத்துடன் பொருந்துகிறது",
+    "description": "Correction state when no change is needed."
+  },
+  "correctionExtensionDisabled": {
+    "message": "நீட்டிப்பு முடக்கப்பட்டுள்ளது",
+    "description": "Correction state when the extension is disabled."
+  },
+  "correctionAutomaticDisabled": {
+    "message": "தானியங்கி கண்டறிதல் முடக்கப்பட்டுள்ளது",
+    "description": "Correction state when automatic detection is disabled."
+  },
+  "correctionLowConfidence": {
+    "message": "கண்டறிதல் நம்பகத்தன்மை வரம்புக்குக் குறைவாக உள்ளது",
+    "description": "Correction state when detection confidence is too low."
+  },
+  "correctionNone": {
+    "message": "சரிசெய்தல் எதுவும் செயலில் இல்லை",
+    "description": "Correction state when no correction is active."
+  },
+  "labelEnableCorrection": {
+    "message": "மொழி திருத்தத்தை இயக்கவும்",
+    "description": "Checkbox label for enabling the extension."
+  },
+  "labelAutomaticDetection": {
+    "message": "பக்கத்தின் மொழியைத் தானாகக் கண்டறியுங்கள்",
+    "description": "Checkbox label for automatic detection."
+  },
+  "labelManualOverrideSite": {
+    "message": "இந்த தளத்திற்கு கைமுறை மீறல்",
+    "description": "Label for the manual site override language selector."
+  },
+  "optionChooseLanguage": {
+    "message": "ஒரு மொழியைத் தேர்ந்தெடுக்கவும்",
+    "description": "Placeholder option in the language selector."
+  },
+  "labelCustomLanguageTag": {
+    "message": "தனிப்பயன் மொழி குறிச்சொல்",
+    "description": "Label for the custom BCP 47 language tag field."
+  },
+  "placeholderCustomLanguageTag": {
+    "message": "எடுத்துக்காட்டு: fr, uk, zh-CN",
+    "description": "Placeholder examples for the custom language tag field."
+  },
+  "helpCustomLanguageTag": {
+    "message": "ஒரு தனிப்பயன் குறி, நிரப்பப்படும்போது தேர்ந்தெடுத்த மதிப்பை மாற்றுகிறது.",
+    "description": "Help text for the custom language tag field."
+  },
+  "buttonSaveOverride": {
+    "message": "மொழி மீறலைச் சேமி",
+    "description": "Button that saves a manual language override."
+  },
+  "buttonUseDetected": {
+    "message": "கண்டறியப்பட்ட மொழியைப் பயன்படுத்தவும்",
+    "description": "Button that uses the detected language as the manual override."
+  },
+  "buttonClear": {
+    "message": "தெளிவான மீறல்",
+    "description": "Button that clears the manual override."
+  },
+  "footerLocalDetection": {
+    "message": "கண்டறிதல் Chrome-இல் உள்ளூரில் இயங்குகிறது.",
+    "description": "Privacy note in the popup footer."
+  },
+  "buttonOptions": {
+    "message": "விருப்பங்கள்",
+    "description": "Button that opens the options page."
+  },
+  "ariaCurrentPageStatus": {
+    "message": "தற்போதைய பக்க மொழி நிலை",
+    "description": "Accessible label for the popup status section."
+  },
+  "ariaAutomaticSettings": {
+    "message": "தானியங்கி திருத்த அமைப்புகள்",
+    "description": "Accessible label for the popup settings section."
+  },
+  "ariaManualOverride": {
+    "message": "கையால் மொழியை மீறல்",
+    "description": "Accessible label for the popup manual override section."
+  },
+  "optionsTitle": {
+    "message": "பக்க மொழி திருத்த விருப்பங்கள்",
+    "description": "Options page title and heading."
+  },
+  "optionsIntro": {
+    "message": "ஒவ்வொரு தளத்திற்கும் சேமிக்கப்பட்ட தானியங்கி கண்டறிதல் மற்றும் மொழி திருத்தங்களைக் கட்டுப்படுத்துங்கள்.",
+    "description": "Introduction on the options page."
+  },
+  "optionsLoading": {
+    "message": "அமைப்புகளை ஏற்றுகிறது…",
+    "description": "Loading message on the options page."
+  },
+  "headingGeneral": {
+    "message": "பொதுவான",
+    "description": "Heading for general settings."
+  },
+  "labelRememberDetected": {
+    "message": "ஒவ்வொரு தளத்திற்கும் நம்பிக்கையான தானியங்கு திருத்தங்களை நினைவில் கொள்க",
+    "description": "Checkbox label for remembering confident automatic corrections."
+  },
+  "labelMinimumConfidence": {
+    "message": "குறைந்தபட்ச கண்டறிதல் நம்பிக்கை: $1%",
+    "description": "Label for the confidence threshold. $1 is the percentage number."
+  },
+  "helpMinimumConfidence": {
+    "message": "உயர் மதிப்புகள் தவறான திருத்தங்களைக் குறைக்கின்றன. இந்த மதிப்பு, Chrome-இன் உள்ளூர் கண்டறியும் கருவி தெரிவிக்கும் சதவீதமாகும்.",
+    "description": "Help text for the confidence threshold."
+  },
+  "headingManualOverrides": {
+    "message": "கைமுறை மீறல்கள்",
+    "description": "Heading for manual site overrides."
+  },
+  "emptyManualOverrides": {
+    "message": "கைமுறையான மாற்றுகள் இல்லை. ஒன்றைச் சேர்க்க, ஒரு தளத்தில் நீட்டிப்பு பாப்அப்பைப் பயன்படுத்தவும்.",
+    "description": "Empty state for manual overrides."
+  },
+  "tableSite": {
+    "message": "தளம்",
+    "description": "Table header for a site host name."
+  },
+  "tableLanguage": {
+    "message": "மொழி",
+    "description": "Table header for a language."
+  },
+  "tableUpdated": {
+    "message": "புதுப்பிக்கப்பட்டது",
+    "description": "Table header for an update time."
+  },
+  "buttonRemove": {
+    "message": "நீக்கு",
+    "description": "Button that removes one saved entry."
+  },
+  "headingRememberedCorrections": {
+    "message": "நினைவில் கொள்ளப்பட்ட தானியங்கி திருத்தங்கள்",
+    "description": "Heading for remembered automatic corrections."
+  },
+  "buttonClearAll": {
+    "message": "அனைத்தையும் நீக்கு",
+    "description": "Button that clears all remembered corrections."
+  },
+  "emptyRememberedCorrections": {
+    "message": "இன்னும் எந்த தானியங்கி திருத்தங்களும் நினைவில் கொள்ளப்படவில்லை.",
+    "description": "Empty state for remembered corrections."
+  },
+  "tableCorrection": {
+    "message": "திருத்தம்",
+    "description": "Table header for a corrected language."
+  },
+  "tableDeclared": {
+    "message": "அறிவிக்கப்பட்டது",
+    "description": "Table header for the declared page language."
+  },
+  "confirmClearRemembered": {
+    "message": "நினைவில் உள்ள அனைத்து தானியங்கி மொழி திருத்தங்களையும் நீக்குகிறீர்களா?",
+    "description": "Confirmation before clearing all remembered corrections."
+  },
+  "statusRemovedOverride": {
+    "message": "$1-க்கான ஓவர்ரைடை நீக்கப்பட்டது.",
+    "description": "Status after removing a manual override. $1 is the site host name."
+  },
+  "statusRemovedRemembered": {
+    "message": "$1-க்கான நினைவில் இருந்த மொழி நீக்கப்பட்டது.",
+    "description": "Status after removing a remembered correction. $1 is the site host name."
+  },
+  "statusClearedRemembered": {
+    "message": "நினைவில் உள்ள மொழி திருத்தங்கள் நீக்கப்பட்டன.",
+    "description": "Status after clearing all remembered corrections."
+  },
+  "timestampUnknown": {
+    "message": "அறியப்படாதது",
+    "description": "Empty-state label for a missing timestamp."
+  },
+  "languageNotSet": {
+    "message": "அமைக்கப்படவில்லை",
+    "description": "Empty-state label for a missing language tag."
+  }
+}

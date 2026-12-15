@@ -1,0 +1,286 @@
+{
+  "extensionName": {
+    "message": "Popravljanje jezika strani",
+    "description": "Extension name shown in Chrome and the Chrome Web Store."
+  },
+  "extensionDescription": {
+    "message": "Popravi napačne metapodatke o jeziku strani, tako da Chrome Translate uporabi pravi izvorni jezik.",
+    "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  },
+  "popupTagline": {
+    "message": "Popravite jezik strani, ki ga uporablja Chrome Translate.",
+    "description": "Short explanation below the popup title."
+  },
+  "statusActive": {
+    "message": "Aktivno",
+    "description": "Badge shown when a language correction is active."
+  },
+  "statusWatching": {
+    "message": "Brez popravkov",
+    "description": "Badge shown when no language correction is active."
+  },
+  "statusLoading": {
+    "message": "Preberem jezik strani…",
+    "description": "Loading message in the popup."
+  },
+  "errorUnsupportedPage": {
+    "message": "Ta razširitev lahko pregleduje le običajne strani HTTP in HTTPS. Odprite običajno spletno stran in poskusite znova.",
+    "description": "Popup error for browser pages and unsupported URLs."
+  },
+  "errorContentScriptUnavailable": {
+    "message": "Skrpt za vsebino strani ni na voljo. Osvežite stran in poskusite znova.",
+    "description": "Popup error when the content script cannot be reached."
+  },
+  "statusReloadPrompt": {
+    "message": "Končano. Ponovno naložite stran, če je Chrome že odprl okno za prevajanje.",
+    "description": "Success message after changing page language state."
+  },
+  "statusSettingsSaved": {
+    "message": "Nastavitve so shranjene.",
+    "description": "Success message after saving settings."
+  },
+  "errorSettingsSave": {
+    "message": "Nastavitev ni bilo mogoče shraniti.",
+    "description": "Error message when settings cannot be saved."
+  },
+  "errorInvalidLanguageTag": {
+    "message": "Izberite jezik ali vnesite veljavno jezikovno oznako po standardu BCP 47.",
+    "description": "Validation error for the manual language override."
+  },
+  "buttonDetectAgain": {
+    "message": "Ponovno zaznaj",
+    "description": "Button that runs language detection again."
+  },
+  "labelDeclared": {
+    "message": "Deklarirano",
+    "description": "Label for the language declared by the page."
+  },
+  "labelCurrentLanguage": {
+    "message": "Trenutni jezik",
+    "description": "Label for the current HTML lang attribute."
+  },
+  "labelDetected": {
+    "message": "Zaznano",
+    "description": "Label for the detected page language."
+  },
+  "labelCorrection": {
+    "message": "Popravek",
+    "description": "Label for the active correction decision."
+  },
+  "detectionSummary": {
+    "message": "$1 · $2% · $3",
+    "description": "Detected language summary. $1 is the language label, $2 is the confidence percentage, and $3 is the reliability label."
+  },
+  "detectionReliable": {
+    "message": "zanesljivo",
+    "description": "Reliability label for a confident detection."
+  },
+  "detectionLowConfidence": {
+    "message": "nizka zanesljivost",
+    "description": "Reliability label for a weak detection."
+  },
+  "detectionNoVisibleText": {
+    "message": "Ni bilo najdenega vidnega besedila",
+    "description": "Detection state when the page has no usable visible text."
+  },
+  "detectionUndetermined": {
+    "message": "Chrome tega ni mogel ugotoviti",
+    "description": "Detection state when Chrome cannot determine the language."
+  },
+  "detectionNotRun": {
+    "message": "Prepoznavanje še ni bilo izvedeno",
+    "description": "Detection state before detection starts."
+  },
+  "detectionUnavailable": {
+    "message": "Zaznavanje ni na voljo",
+    "description": "Detection state when detection is unavailable."
+  },
+  "correctionManualOverride": {
+    "message": "Ročno prepisovanje jezika: $1",
+    "description": "Correction state for a manual override. $1 is the language label."
+  },
+  "correctionRemembered": {
+    "message": "Shranjena popravka: $1",
+    "description": "Correction state for a remembered correction. $1 is the language label."
+  },
+  "correctionDetected": {
+    "message": "Zaznana popravka: $1",
+    "description": "Correction state for an automatic correction. $1 is the language label."
+  },
+  "correctionAlreadyCorrect": {
+    "message": "Določen jezik se že ujema s stranjo",
+    "description": "Correction state when no change is needed."
+  },
+  "correctionExtensionDisabled": {
+    "message": "Razširitev je onemogočena",
+    "description": "Correction state when the extension is disabled."
+  },
+  "correctionAutomaticDisabled": {
+    "message": "Samodejno zaznavanje je onemogočeno",
+    "description": "Correction state when automatic detection is disabled."
+  },
+  "correctionLowConfidence": {
+    "message": "Zanesljivost zaznave je pod pragom",
+    "description": "Correction state when detection confidence is too low."
+  },
+  "correctionNone": {
+    "message": "Ni aktivnih popravkov",
+    "description": "Correction state when no correction is active."
+  },
+  "labelEnableCorrection": {
+    "message": "Omogoči popravljanje jezika",
+    "description": "Checkbox label for enabling the extension."
+  },
+  "labelAutomaticDetection": {
+    "message": "Samodejno zaznavanje jezika strani",
+    "description": "Checkbox label for automatic detection."
+  },
+  "labelManualOverrideSite": {
+    "message": "Ročno prepisovanje za to spletno mesto",
+    "description": "Label for the manual site override language selector."
+  },
+  "optionChooseLanguage": {
+    "message": "Izberite jezik",
+    "description": "Placeholder option in the language selector."
+  },
+  "labelCustomLanguageTag": {
+    "message": "Prilagojena jezikovna oznaka",
+    "description": "Label for the custom BCP 47 language tag field."
+  },
+  "placeholderCustomLanguageTag": {
+    "message": "Primer: fr, uk, zh-CN",
+    "description": "Placeholder examples for the custom language tag field."
+  },
+  "helpCustomLanguageTag": {
+    "message": "Po vnosu vrednosti v izbirno polje se ta nadomesti s prilagojeno oznako.",
+    "description": "Help text for the custom language tag field."
+  },
+  "buttonSaveOverride": {
+    "message": "Shrani prepis jezika",
+    "description": "Button that saves a manual language override."
+  },
+  "buttonUseDetected": {
+    "message": "Uporabi zaznan jezik",
+    "description": "Button that uses the detected language as the manual override."
+  },
+  "buttonClear": {
+    "message": "Izbriši prepis",
+    "description": "Button that clears the manual override."
+  },
+  "footerLocalDetection": {
+    "message": "Prepoznavanje poteka lokalno v brskalniku Chrome.",
+    "description": "Privacy note in the popup footer."
+  },
+  "buttonOptions": {
+    "message": "Možnosti",
+    "description": "Button that opens the options page."
+  },
+  "ariaCurrentPageStatus": {
+    "message": "Trenutno stanje jezika strani",
+    "description": "Accessible label for the popup status section."
+  },
+  "ariaAutomaticSettings": {
+    "message": "Nastavitve samodejnega popravljanja",
+    "description": "Accessible label for the popup settings section."
+  },
+  "ariaManualOverride": {
+    "message": "Ročno prepisovanje jezika",
+    "description": "Accessible label for the popup manual override section."
+  },
+  "optionsTitle": {
+    "message": "Možnosti popravljanja jezika strani",
+    "description": "Options page title and heading."
+  },
+  "optionsIntro": {
+    "message": "Nadzorujte samodejno zaznavanje in jezikovne popravke, shranjene za vsako spletno mesto.",
+    "description": "Introduction on the options page."
+  },
+  "optionsLoading": {
+    "message": "Nalaganje nastavitev…",
+    "description": "Loading message on the options page."
+  },
+  "headingGeneral": {
+    "message": "Splošno",
+    "description": "Heading for general settings."
+  },
+  "labelRememberDetected": {
+    "message": "Zapomnite si zanesljive samodejne popravke za posamezne spletne strani",
+    "description": "Checkbox label for remembering confident automatic corrections."
+  },
+  "labelMinimumConfidence": {
+    "message": "Minimalna stopnja zanesljivosti zaznavanja: $1%",
+    "description": "Label for the confidence threshold. $1 is the percentage number."
+  },
+  "helpMinimumConfidence": {
+    "message": "Višje vrednosti zmanjšujejo število napačnih popravkov. Vrednost je odstotek, ki ga poroča Chromeov detektor lokalnih nastavitev.",
+    "description": "Help text for the confidence threshold."
+  },
+  "headingManualOverrides": {
+    "message": "Ročna prepisovanja",
+    "description": "Heading for manual site overrides."
+  },
+  "emptyManualOverrides": {
+    "message": "Ročno prepisovanje ni mogoče. Če želite dodati napis, uporabite pojavno okno razširitve na spletni strani.",
+    "description": "Empty state for manual overrides."
+  },
+  "tableSite": {
+    "message": "Spletna stran",
+    "description": "Table header for a site host name."
+  },
+  "tableLanguage": {
+    "message": "Jezik",
+    "description": "Table header for a language."
+  },
+  "tableUpdated": {
+    "message": "Posodobljeno",
+    "description": "Table header for an update time."
+  },
+  "buttonRemove": {
+    "message": "Odstrani",
+    "description": "Button that removes one saved entry."
+  },
+  "headingRememberedCorrections": {
+    "message": "Shranjene samodejne popravke",
+    "description": "Heading for remembered automatic corrections."
+  },
+  "buttonClearAll": {
+    "message": "Izbriši vse",
+    "description": "Button that clears all remembered corrections."
+  },
+  "emptyRememberedCorrections": {
+    "message": "Zaenkrat se avtomatske popravke še ne shranjujejo.",
+    "description": "Empty state for remembered corrections."
+  },
+  "tableCorrection": {
+    "message": "Popravek",
+    "description": "Table header for a corrected language."
+  },
+  "tableDeclared": {
+    "message": "Deklarirano",
+    "description": "Table header for the declared page language."
+  },
+  "confirmClearRemembered": {
+    "message": "Ali naj se odstranijo vse shranjene samodejne popravke jezika?",
+    "description": "Confirmation before clearing all remembered corrections."
+  },
+  "statusRemovedOverride": {
+    "message": "Odstranjena je bila prepisna nastavitev za $1.",
+    "description": "Status after removing a manual override. $1 is the site host name."
+  },
+  "statusRemovedRemembered": {
+    "message": "Odstranjen je bil shranjeni jezik za $1.",
+    "description": "Status after removing a remembered correction. $1 is the site host name."
+  },
+  "statusClearedRemembered": {
+    "message": "Shranjene jezikovne popravke smo odstranili.",
+    "description": "Status after clearing all remembered corrections."
+  },
+  "timestampUnknown": {
+    "message": "Neznano",
+    "description": "Empty-state label for a missing timestamp."
+  },
+  "languageNotSet": {
+    "message": "Ni določeno",
+    "description": "Empty-state label for a missing language tag."
+  }
+}

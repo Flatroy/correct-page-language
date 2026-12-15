@@ -1,0 +1,286 @@
+{
+  "extensionName": {
+    "message": "പേജ് ഭാഷാ തിരുത്തൽ",
+    "description": "Extension name shown in Chrome and the Chrome Web Store."
+  },
+  "extensionDescription": {
+    "message": "ക്രോം ട്രാൻസ്ലേറ്റ് ശരിയായ ഉറവിട ഭാഷ ഉപയോഗിക്കുന്നതിനായി, തെറ്റായ പേജ് ഭാഷാ മെറ്റാഡാറ്റ തിരുത്തുന്നു.",
+    "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  },
+  "popupTagline": {
+    "message": "ക്രോം ട്രാൻസ്ലേറ്റ് ഉപയോഗിക്കുന്ന പേജിന്റെ ഭാഷ ശരിയാക്കുക.",
+    "description": "Short explanation below the popup title."
+  },
+  "statusActive": {
+    "message": "സജീവം",
+    "description": "Badge shown when a language correction is active."
+  },
+  "statusWatching": {
+    "message": "തിരുത്തലുകളൊന്നുമില്ല",
+    "description": "Badge shown when no language correction is active."
+  },
+  "statusLoading": {
+    "message": "പേജിന്റെ ഭാഷ വായിക്കുന്നു…",
+    "description": "Loading message in the popup."
+  },
+  "errorUnsupportedPage": {
+    "message": "ഈ എക്സ്റ്റൻഷന് സാധാരണ HTTP, HTTPS പേജുകൾ മാത്രമേ പരിശോധിക്കാൻ കഴിയൂ. ഒരു സാധാരണ വെബ് പേജ് തുറന്ന് വീണ്ടും ശ്രമിക്കുക.",
+    "description": "Popup error for browser pages and unsupported URLs."
+  },
+  "errorContentScriptUnavailable": {
+    "message": "പേജ് ഉള്ളടക്ക സ്ക്രിപ്റ്റ് ലഭ്യമല്ല. പേജ് റീലോഡ് ചെയ്ത് വീണ്ടും ശ്രമിക്കുക.",
+    "description": "Popup error when the content script cannot be reached."
+  },
+  "statusReloadPrompt": {
+    "message": "പൂർത്തിയായി. ക്രോം ഇതിനകം അതിൻ്റെ വിവർത്തന പ്രോംപ്റ്റ് തുറന്നിട്ടുണ്ടെങ്കിൽ പേജ് റീലോഡ് ചെയ്യുക.",
+    "description": "Success message after changing page language state."
+  },
+  "statusSettingsSaved": {
+    "message": "സെറ്റിംഗ്‌സ് സേവ് ചെയ്തു.",
+    "description": "Success message after saving settings."
+  },
+  "errorSettingsSave": {
+    "message": "സെറ്റിംഗുകൾ സേവ് ചെയ്യാൻ കഴിഞ്ഞില്ല.",
+    "description": "Error message when settings cannot be saved."
+  },
+  "errorInvalidLanguageTag": {
+    "message": "ഒരു ഭാഷ തിരഞ്ഞെടുക്കുക അല്ലെങ്കിൽ സാധുവായ ഒരു BCP 47 ഭാഷാ ടാഗ് നൽകുക.",
+    "description": "Validation error for the manual language override."
+  },
+  "buttonDetectAgain": {
+    "message": "വീണ്ടും കണ്ടെത്തുക",
+    "description": "Button that runs language detection again."
+  },
+  "labelDeclared": {
+    "message": "പ്രഖ്യാപിച്ചത്",
+    "description": "Label for the language declared by the page."
+  },
+  "labelCurrentLanguage": {
+    "message": "നിലവിലെ ഭാഷ",
+    "description": "Label for the current HTML lang attribute."
+  },
+  "labelDetected": {
+    "message": "കണ്ടെത്തി",
+    "description": "Label for the detected page language."
+  },
+  "labelCorrection": {
+    "message": "തിരുത്തൽ",
+    "description": "Label for the active correction decision."
+  },
+  "detectionSummary": {
+    "message": "$1 · $2% · $3",
+    "description": "Detected language summary. $1 is the language label, $2 is the confidence percentage, and $3 is the reliability label."
+  },
+  "detectionReliable": {
+    "message": "വിശ്വസനീയം",
+    "description": "Reliability label for a confident detection."
+  },
+  "detectionLowConfidence": {
+    "message": "കുറഞ്ഞ വിശ്വാസ്യത",
+    "description": "Reliability label for a weak detection."
+  },
+  "detectionNoVisibleText": {
+    "message": "കാണാവുന്ന ടെക്സ്റ്റ് കണ്ടെത്തിയില്ല",
+    "description": "Detection state when the page has no usable visible text."
+  },
+  "detectionUndetermined": {
+    "message": "ക്രോമിന് അത് നിർണ്ണയിക്കാൻ കഴിഞ്ഞില്ല",
+    "description": "Detection state when Chrome cannot determine the language."
+  },
+  "detectionNotRun": {
+    "message": "ഡെറ്റക്ഷൻ ഇതുവരെ പ്രവർത്തിച്ചിട്ടില്ല",
+    "description": "Detection state before detection starts."
+  },
+  "detectionUnavailable": {
+    "message": "കണ്ടെത്തൽ ലഭ്യമല്ല",
+    "description": "Detection state when detection is unavailable."
+  },
+  "correctionManualOverride": {
+    "message": "കൈകൊണ്ട് ഭാഷ മാറ്റിയെഴുതൽ: $1",
+    "description": "Correction state for a manual override. $1 is the language label."
+  },
+  "correctionRemembered": {
+    "message": "ഓർമ്മിച്ച തിരുത്തൽ: $1",
+    "description": "Correction state for a remembered correction. $1 is the language label."
+  },
+  "correctionDetected": {
+    "message": "കണ്ടെത്തിയ തിരുത്തൽ: $1",
+    "description": "Correction state for an automatic correction. $1 is the language label."
+  },
+  "correctionAlreadyCorrect": {
+    "message": "പ്രഖ്യാപിച്ച ഭാഷ ഇതിനകം പേജുമായി പൊരുത്തപ്പെടുന്നു",
+    "description": "Correction state when no change is needed."
+  },
+  "correctionExtensionDisabled": {
+    "message": "എക്സ്റ്റൻഷൻ പ്രവർത്തനരഹിതമാക്കിയിരിക്കുന്നു",
+    "description": "Correction state when the extension is disabled."
+  },
+  "correctionAutomaticDisabled": {
+    "message": "സ്വയമേവയുള്ള കണ്ടെത്തൽ പ്രവർത്തനരഹിതമാക്കിയിരിക്കുന്നു",
+    "description": "Correction state when automatic detection is disabled."
+  },
+  "correctionLowConfidence": {
+    "message": "കണ്ടെത്തലിന്റെ വിശ്വാസ്യത പരിധിക്ക് താഴെയാണ്",
+    "description": "Correction state when detection confidence is too low."
+  },
+  "correctionNone": {
+    "message": "തിരുത്തലുകളൊന്നും പ്രവർത്തനക്ഷമമല്ല",
+    "description": "Correction state when no correction is active."
+  },
+  "labelEnableCorrection": {
+    "message": "ഭാഷാ തിരുത്തൽ പ്രവർത്തനക്ഷമമാക്കുക",
+    "description": "Checkbox label for enabling the extension."
+  },
+  "labelAutomaticDetection": {
+    "message": "പേജിന്റെ ഭാഷ സ്വയമേവ കണ്ടെത്തുക",
+    "description": "Checkbox label for automatic detection."
+  },
+  "labelManualOverrideSite": {
+    "message": "ഈ സൈറ്റിനായി നേരിട്ട് മാറ്റം വരുത്തുക",
+    "description": "Label for the manual site override language selector."
+  },
+  "optionChooseLanguage": {
+    "message": "ഒരു ഭാഷ തിരഞ്ഞെടുക്കുക",
+    "description": "Placeholder option in the language selector."
+  },
+  "labelCustomLanguageTag": {
+    "message": "ഇഷ്ടാനുസൃത ഭാഷാ ടാഗ്",
+    "description": "Label for the custom BCP 47 language tag field."
+  },
+  "placeholderCustomLanguageTag": {
+    "message": "ഉദാഹരണം: fr, uk, zh-CN",
+    "description": "Placeholder examples for the custom language tag field."
+  },
+  "helpCustomLanguageTag": {
+    "message": "നിറയ്ക്കുമ്പോൾ ഒരു കസ്റ്റം ടാഗ് സെലക്റ്റ് മൂല്യത്തിന് പകരം വയ്ക്കുന്നു.",
+    "description": "Help text for the custom language tag field."
+  },
+  "buttonSaveOverride": {
+    "message": "ഭാഷാ ഓവർറൈഡ് സേവ് ചെയ്യുക",
+    "description": "Button that saves a manual language override."
+  },
+  "buttonUseDetected": {
+    "message": "കണ്ടെത്തിയ ഭാഷ ഉപയോഗിക്കുക",
+    "description": "Button that uses the detected language as the manual override."
+  },
+  "buttonClear": {
+    "message": "ഓവർറൈഡ് മായ്ക്കുക",
+    "description": "Button that clears the manual override."
+  },
+  "footerLocalDetection": {
+    "message": "ഡെറ്റക്ഷൻ ക്രോമിൽ പ്രാദേശികമായി പ്രവർത്തിക്കുന്നു.",
+    "description": "Privacy note in the popup footer."
+  },
+  "buttonOptions": {
+    "message": "ഓപ്ഷനുകൾ",
+    "description": "Button that opens the options page."
+  },
+  "ariaCurrentPageStatus": {
+    "message": "നിലവിലെ പേജ് ഭാഷയുടെ നില",
+    "description": "Accessible label for the popup status section."
+  },
+  "ariaAutomaticSettings": {
+    "message": "സ്വയമേവയുള്ള തിരുത്തൽ ക്രമീകരണങ്ങൾ",
+    "description": "Accessible label for the popup settings section."
+  },
+  "ariaManualOverride": {
+    "message": "ഭാഷ നേരിട്ട് മാറ്റുക",
+    "description": "Accessible label for the popup manual override section."
+  },
+  "optionsTitle": {
+    "message": "പേജ് ഭാഷാ തിരുത്തൽ ഓപ്ഷനുകൾ",
+    "description": "Options page title and heading."
+  },
+  "optionsIntro": {
+    "message": "ഓരോ സൈറ്റിനും വേണ്ടിയുള്ള ഓട്ടോമാറ്റിക് ഡിറ്റക്ഷനും സംഭരിച്ചിരിക്കുന്ന ഭാഷാ തിരുത്തലുകളും നിയന്ത്രിക്കുക.",
+    "description": "Introduction on the options page."
+  },
+  "optionsLoading": {
+    "message": "ക്രമീകരണങ്ങൾ ലോഡ് ചെയ്യുന്നു…",
+    "description": "Loading message on the options page."
+  },
+  "headingGeneral": {
+    "message": "പൊതുവായത്",
+    "description": "Heading for general settings."
+  },
+  "labelRememberDetected": {
+    "message": "ഓരോ സൈറ്റിനും ഉറപ്പുള്ള ഓട്ടോമാറ്റിക് തിരുത്തലുകൾ ഓർമ്മിക്കുക",
+    "description": "Checkbox label for remembering confident automatic corrections."
+  },
+  "labelMinimumConfidence": {
+    "message": "കുറഞ്ഞത് കണ്ടെത്തൽ വിശ്വാസ്യത: $1%",
+    "description": "Label for the confidence threshold. $1 is the percentage number."
+  },
+  "helpMinimumConfidence": {
+    "message": "ഉയർന്ന മൂല്യങ്ങൾ തെറ്റായ തിരുത്തലുകൾ കുറയ്ക്കുന്നു. Chrome-ന്റെ ലോക്കൽ ഡിറ്റക്ടർ റിപ്പോർട്ട് ചെയ്യുന്ന ശതമാനമാണ് ഈ മൂല്യം.",
+    "description": "Help text for the confidence threshold."
+  },
+  "headingManualOverrides": {
+    "message": "മാനുവൽ ഓവർറൈഡുകൾ",
+    "description": "Heading for manual site overrides."
+  },
+  "emptyManualOverrides": {
+    "message": "മാനുവൽ ഓവർറൈഡുകൾ ഇല്ല. ഒരെണ്ണം ചേർക്കാൻ ഒരു സൈറ്റിൽ എക്സ്റ്റൻഷൻ പോപ്പ്അപ്പ് ഉപയോഗിക്കുക.",
+    "description": "Empty state for manual overrides."
+  },
+  "tableSite": {
+    "message": "സൈറ്റ്",
+    "description": "Table header for a site host name."
+  },
+  "tableLanguage": {
+    "message": "ഭാഷ",
+    "description": "Table header for a language."
+  },
+  "tableUpdated": {
+    "message": "പുതുക്കിയത്",
+    "description": "Table header for an update time."
+  },
+  "buttonRemove": {
+    "message": "നീക്കം ചെയ്യുക",
+    "description": "Button that removes one saved entry."
+  },
+  "headingRememberedCorrections": {
+    "message": "ഓർമ്മിച്ച ഓട്ടോമാറ്റിക് തിരുത്തലുകൾ",
+    "description": "Heading for remembered automatic corrections."
+  },
+  "buttonClearAll": {
+    "message": "എല്ലാം മായ്ക്കുക",
+    "description": "Button that clears all remembered corrections."
+  },
+  "emptyRememberedCorrections": {
+    "message": "ഇതുവരെ യാന്ത്രികമായ തിരുത്തലുകളൊന്നും ഓർമ്മിച്ചെടുക്കുന്നില്ല.",
+    "description": "Empty state for remembered corrections."
+  },
+  "tableCorrection": {
+    "message": "തിരുത്തൽ",
+    "description": "Table header for a corrected language."
+  },
+  "tableDeclared": {
+    "message": "പ്രഖ്യാപിച്ചത്",
+    "description": "Table header for the declared page language."
+  },
+  "confirmClearRemembered": {
+    "message": "ഓർമ്മിച്ചെടുത്ത എല്ലാ ഓട്ടോമാറ്റിക് ഭാഷാ തിരുത്തലുകളും നീക്കം ചെയ്യുക?",
+    "description": "Confirmation before clearing all remembered corrections."
+  },
+  "statusRemovedOverride": {
+    "message": "$1-നുള്ള ഓവർറൈഡ് നീക്കം ചെയ്തു.",
+    "description": "Status after removing a manual override. $1 is the site host name."
+  },
+  "statusRemovedRemembered": {
+    "message": "$1-നായി ഓർമ്മവെച്ച ഭാഷ നീക്കം ചെയ്തു.",
+    "description": "Status after removing a remembered correction. $1 is the site host name."
+  },
+  "statusClearedRemembered": {
+    "message": "ഓർമ്മിച്ച ഭാഷാ തിരുത്തലുകൾ നീക്കം ചെയ്തു.",
+    "description": "Status after clearing all remembered corrections."
+  },
+  "timestampUnknown": {
+    "message": "അജ്ഞാതം",
+    "description": "Empty-state label for a missing timestamp."
+  },
+  "languageNotSet": {
+    "message": "സജ്ജീകരിച്ചിട്ടില്ല",
+    "description": "Empty-state label for a missing language tag."
+  }
+}

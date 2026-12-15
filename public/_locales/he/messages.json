@@ -1,0 +1,286 @@
+{
+  "extensionName": {
+    "message": "תיקון שפת הדף",
+    "description": "Extension name shown in Chrome and the Chrome Web Store."
+  },
+  "extensionDescription": {
+    "message": "מתקן מטא-נתונים שגויים של שפת הדף, כך ש-Chrome Translate ישתמש בשפת המקור הנכונה.",
+    "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  },
+  "popupTagline": {
+    "message": "תקן את שפת הדף שבה משתמש 'תרגום Chrome'.",
+    "description": "Short explanation below the popup title."
+  },
+  "statusActive": {
+    "message": "פעיל",
+    "description": "Badge shown when a language correction is active."
+  },
+  "statusWatching": {
+    "message": "אין תיקון",
+    "description": "Badge shown when no language correction is active."
+  },
+  "statusLoading": {
+    "message": "קורא את שפת הדף…",
+    "description": "Loading message in the popup."
+  },
+  "errorUnsupportedPage": {
+    "message": "תוסף זה יכול לבדוק רק דפי HTTP ו-HTTPS רגילים. פתחו דף אינטרנט רגיל ונסו שוב.",
+    "description": "Popup error for browser pages and unsupported URLs."
+  },
+  "errorContentScriptUnavailable": {
+    "message": "סקריפט תוכן הדף אינו זמין. טען מחדש את הדף, ואז נסה שוב.",
+    "description": "Popup error when the content script cannot be reached."
+  },
+  "statusReloadPrompt": {
+    "message": "בוצע. טען מחדש את הדף אם Chrome כבר פתח את חלון התרגום.",
+    "description": "Success message after changing page language state."
+  },
+  "statusSettingsSaved": {
+    "message": "ההגדרות נשמרו.",
+    "description": "Success message after saving settings."
+  },
+  "errorSettingsSave": {
+    "message": "לא ניתן לשמור את ההגדרות.",
+    "description": "Error message when settings cannot be saved."
+  },
+  "errorInvalidLanguageTag": {
+    "message": "בחרו שפה או הזינו תג שפה תקין לפי תקן BCP 47.",
+    "description": "Validation error for the manual language override."
+  },
+  "buttonDetectAgain": {
+    "message": "זהה שוב",
+    "description": "Button that runs language detection again."
+  },
+  "labelDeclared": {
+    "message": "מוצהר",
+    "description": "Label for the language declared by the page."
+  },
+  "labelCurrentLanguage": {
+    "message": "השפה הנוכחית",
+    "description": "Label for the current HTML lang attribute."
+  },
+  "labelDetected": {
+    "message": "זוהה",
+    "description": "Label for the detected page language."
+  },
+  "labelCorrection": {
+    "message": "תיקון",
+    "description": "Label for the active correction decision."
+  },
+  "detectionSummary": {
+    "message": "$1 · $2% · $3",
+    "description": "Detected language summary. $1 is the language label, $2 is the confidence percentage, and $3 is the reliability label."
+  },
+  "detectionReliable": {
+    "message": "אמין",
+    "description": "Reliability label for a confident detection."
+  },
+  "detectionLowConfidence": {
+    "message": "רמת ביטחון נמוכה",
+    "description": "Reliability label for a weak detection."
+  },
+  "detectionNoVisibleText": {
+    "message": "לא נמצא טקסט גלוי",
+    "description": "Detection state when the page has no usable visible text."
+  },
+  "detectionUndetermined": {
+    "message": "Chrome לא הצליח לקבוע זאת",
+    "description": "Detection state when Chrome cannot determine the language."
+  },
+  "detectionNotRun": {
+    "message": "הזיהוי טרם בוצע",
+    "description": "Detection state before detection starts."
+  },
+  "detectionUnavailable": {
+    "message": "זיהוי אינו זמין",
+    "description": "Detection state when detection is unavailable."
+  },
+  "correctionManualOverride": {
+    "message": "עקיפת שפה ידנית: $1",
+    "description": "Correction state for a manual override. $1 is the language label."
+  },
+  "correctionRemembered": {
+    "message": "תיקון שנשמר: $1",
+    "description": "Correction state for a remembered correction. $1 is the language label."
+  },
+  "correctionDetected": {
+    "message": "תיקון שזוהה: $1",
+    "description": "Correction state for an automatic correction. $1 is the language label."
+  },
+  "correctionAlreadyCorrect": {
+    "message": "השפה המוצהרת כבר תואמת את הדף",
+    "description": "Correction state when no change is needed."
+  },
+  "correctionExtensionDisabled": {
+    "message": "התוסף מושבת",
+    "description": "Correction state when the extension is disabled."
+  },
+  "correctionAutomaticDisabled": {
+    "message": "הזיהוי האוטומטי מושבת",
+    "description": "Correction state when automatic detection is disabled."
+  },
+  "correctionLowConfidence": {
+    "message": "רמת הביטחון בזיהוי נמוכה מהסף",
+    "description": "Correction state when detection confidence is too low."
+  },
+  "correctionNone": {
+    "message": "אין תיקון פעיל",
+    "description": "Correction state when no correction is active."
+  },
+  "labelEnableCorrection": {
+    "message": "הפעל תיקון שפה",
+    "description": "Checkbox label for enabling the extension."
+  },
+  "labelAutomaticDetection": {
+    "message": "זיהוי שפת הדף באופן אוטומטי",
+    "description": "Checkbox label for automatic detection."
+  },
+  "labelManualOverrideSite": {
+    "message": "עקיפה ידנית עבור אתר זה",
+    "description": "Label for the manual site override language selector."
+  },
+  "optionChooseLanguage": {
+    "message": "בחר שפה",
+    "description": "Placeholder option in the language selector."
+  },
+  "labelCustomLanguageTag": {
+    "message": "תג שפה מותאם אישית",
+    "description": "Label for the custom BCP 47 language tag field."
+  },
+  "placeholderCustomLanguageTag": {
+    "message": "דוגמה: fr, uk, zh-CN",
+    "description": "Placeholder examples for the custom language tag field."
+  },
+  "helpCustomLanguageTag": {
+    "message": "תג מותאם אישית מחליף את הערך שנבחר בעת מילויו.",
+    "description": "Help text for the custom language tag field."
+  },
+  "buttonSaveOverride": {
+    "message": "שמור את הגדרת השפה",
+    "description": "Button that saves a manual language override."
+  },
+  "buttonUseDetected": {
+    "message": "השתמש בשפה שזוהתה",
+    "description": "Button that uses the detected language as the manual override."
+  },
+  "buttonClear": {
+    "message": "נקה את העקיפה",
+    "description": "Button that clears the manual override."
+  },
+  "footerLocalDetection": {
+    "message": "הזיהוי מתבצע באופן מקומי ב-Chrome.",
+    "description": "Privacy note in the popup footer."
+  },
+  "buttonOptions": {
+    "message": "אפשרויות",
+    "description": "Button that opens the options page."
+  },
+  "ariaCurrentPageStatus": {
+    "message": "סטטוס שפת הדף הנוכחי",
+    "description": "Accessible label for the popup status section."
+  },
+  "ariaAutomaticSettings": {
+    "message": "הגדרות תיקון אוטומטי",
+    "description": "Accessible label for the popup settings section."
+  },
+  "ariaManualOverride": {
+    "message": "עקיפת שפה ידנית",
+    "description": "Accessible label for the popup manual override section."
+  },
+  "optionsTitle": {
+    "message": "אפשרויות תיקון שפת הדף",
+    "description": "Options page title and heading."
+  },
+  "optionsIntro": {
+    "message": "שלוט בזיהוי האוטומטי ובתיקוני השפה שנשמרו עבור כל אתר.",
+    "description": "Introduction on the options page."
+  },
+  "optionsLoading": {
+    "message": "טוען הגדרות…",
+    "description": "Loading message on the options page."
+  },
+  "headingGeneral": {
+    "message": "כללי",
+    "description": "Heading for general settings."
+  },
+  "labelRememberDetected": {
+    "message": "זכרו: תיקונים אוטומטיים מדויקים לכל אתר",
+    "description": "Checkbox label for remembering confident automatic corrections."
+  },
+  "labelMinimumConfidence": {
+    "message": "רמת ביטחון מינימלית בזיהוי: $1%",
+    "description": "Label for the confidence threshold. $1 is the percentage number."
+  },
+  "helpMinimumConfidence": {
+    "message": "ערכים גבוהים יותר מפחיתים תיקונים שגויים. הערך הוא האחוז המדווח על ידי גלאי השפה המקומית של Chrome.",
+    "description": "Help text for the confidence threshold."
+  },
+  "headingManualOverrides": {
+    "message": "עקיפות ידניות",
+    "description": "Heading for manual site overrides."
+  },
+  "emptyManualOverrides": {
+    "message": "אין לעקוף את ההגדרות באופן ידני. השתמשו בחלון הקופץ של התוסף באתר כדי להוסיף תווית.",
+    "description": "Empty state for manual overrides."
+  },
+  "tableSite": {
+    "message": "אתר",
+    "description": "Table header for a site host name."
+  },
+  "tableLanguage": {
+    "message": "שפה",
+    "description": "Table header for a language."
+  },
+  "tableUpdated": {
+    "message": "עודכן",
+    "description": "Table header for an update time."
+  },
+  "buttonRemove": {
+    "message": "הסר",
+    "description": "Button that removes one saved entry."
+  },
+  "headingRememberedCorrections": {
+    "message": "תיקונים אוטומטיים שנשמרו",
+    "description": "Heading for remembered automatic corrections."
+  },
+  "buttonClearAll": {
+    "message": "נקה הכל",
+    "description": "Button that clears all remembered corrections."
+  },
+  "emptyRememberedCorrections": {
+    "message": "נכון לעכשיו, לא נשמרים תיקונים אוטומטיים.",
+    "description": "Empty state for remembered corrections."
+  },
+  "tableCorrection": {
+    "message": "תיקון",
+    "description": "Table header for a corrected language."
+  },
+  "tableDeclared": {
+    "message": "מוצהר",
+    "description": "Table header for the declared page language."
+  },
+  "confirmClearRemembered": {
+    "message": "להסיר את כל התיקונים האוטומטיים לשפה שנשמרו?",
+    "description": "Confirmation before clearing all remembered corrections."
+  },
+  "statusRemovedOverride": {
+    "message": "הוסרה ההגדרה העוקפת עבור $1.",
+    "description": "Status after removing a manual override. $1 is the site host name."
+  },
+  "statusRemovedRemembered": {
+    "message": "הוסרה השפה שנשמרה עבור $1.",
+    "description": "Status after removing a remembered correction. $1 is the site host name."
+  },
+  "statusClearedRemembered": {
+    "message": "תיקוני השפה שנשמרו הוסרו.",
+    "description": "Status after clearing all remembered corrections."
+  },
+  "timestampUnknown": {
+    "message": "לא ידוע",
+    "description": "Empty-state label for a missing timestamp."
+  },
+  "languageNotSet": {
+    "message": "לא מוגדר",
+    "description": "Empty-state label for a missing language tag."
+  }
+}

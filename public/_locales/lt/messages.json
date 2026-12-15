@@ -1,0 +1,286 @@
+{
+  "extensionName": {
+    "message": "Puslapio kalbos taisymas",
+    "description": "Extension name shown in Chrome and the Chrome Web Store."
+  },
+  "extensionDescription": {
+    "message": "Ištaiso neteisingus puslapio kalbos metaduomenis, kad „Chrome Translate“ naudotų teisingą šaltinio kalbą.",
+    "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  },
+  "popupTagline": {
+    "message": "Ištaisykite „Chrome Translate“ naudojamą puslapio kalbą.",
+    "description": "Short explanation below the popup title."
+  },
+  "statusActive": {
+    "message": "Aktyvuota",
+    "description": "Badge shown when a language correction is active."
+  },
+  "statusWatching": {
+    "message": "Nereikia taisyti",
+    "description": "Badge shown when no language correction is active."
+  },
+  "statusLoading": {
+    "message": "Skaitoma puslapio kalba…",
+    "description": "Loading message in the popup."
+  },
+  "errorUnsupportedPage": {
+    "message": "Šis plėtinys gali tikrinti tik įprastus HTTP ir HTTPS puslapius. Atidarykite įprastą tinklalapį ir pabandykite dar kartą.",
+    "description": "Popup error for browser pages and unsupported URLs."
+  },
+  "errorContentScriptUnavailable": {
+    "message": "Puslapio turinio scenarijus nėra prieinamas. Atnaujinkite puslapį ir pabandykite dar kartą.",
+    "description": "Popup error when the content script cannot be reached."
+  },
+  "statusReloadPrompt": {
+    "message": "Baigta. Jei „Chrome“ jau atidarė vertimo langą, atnaujinkite puslapį.",
+    "description": "Success message after changing page language state."
+  },
+  "statusSettingsSaved": {
+    "message": "Nustatymai išsaugoti.",
+    "description": "Success message after saving settings."
+  },
+  "errorSettingsSave": {
+    "message": "Nepavyko išsaugoti nustatymų.",
+    "description": "Error message when settings cannot be saved."
+  },
+  "errorInvalidLanguageTag": {
+    "message": "Pasirinkite kalbą arba įveskite galiojančią BCP 47 kalbos žymą.",
+    "description": "Validation error for the manual language override."
+  },
+  "buttonDetectAgain": {
+    "message": "Aptikti iš naujo",
+    "description": "Button that runs language detection again."
+  },
+  "labelDeclared": {
+    "message": "Deklaruota",
+    "description": "Label for the language declared by the page."
+  },
+  "labelCurrentLanguage": {
+    "message": "Dabartinė kalba",
+    "description": "Label for the current HTML lang attribute."
+  },
+  "labelDetected": {
+    "message": "Aptikta",
+    "description": "Label for the detected page language."
+  },
+  "labelCorrection": {
+    "message": "Pataisymas",
+    "description": "Label for the active correction decision."
+  },
+  "detectionSummary": {
+    "message": "$1 · $2% · $3",
+    "description": "Detected language summary. $1 is the language label, $2 is the confidence percentage, and $3 is the reliability label."
+  },
+  "detectionReliable": {
+    "message": "patikimas",
+    "description": "Reliability label for a confident detection."
+  },
+  "detectionLowConfidence": {
+    "message": "mažas patikimumas",
+    "description": "Reliability label for a weak detection."
+  },
+  "detectionNoVisibleText": {
+    "message": "Nerasta matomo teksto",
+    "description": "Detection state when the page has no usable visible text."
+  },
+  "detectionUndetermined": {
+    "message": "„Chrome“ negalėjo to nustatyti",
+    "description": "Detection state when Chrome cannot determine the language."
+  },
+  "detectionNotRun": {
+    "message": "Aptikimas dar nebuvo atliktas",
+    "description": "Detection state before detection starts."
+  },
+  "detectionUnavailable": {
+    "message": "Aptikimas neįmanomas",
+    "description": "Detection state when detection is unavailable."
+  },
+  "correctionManualOverride": {
+    "message": "Rankinis kalbos perrašymas: $1",
+    "description": "Correction state for a manual override. $1 is the language label."
+  },
+  "correctionRemembered": {
+    "message": "Įsiminta pataisa: $1",
+    "description": "Correction state for a remembered correction. $1 is the language label."
+  },
+  "correctionDetected": {
+    "message": "Aptiktas pataisymas: $1",
+    "description": "Correction state for an automatic correction. $1 is the language label."
+  },
+  "correctionAlreadyCorrect": {
+    "message": "Nurodyta kalba jau atitinka puslapio kalbą",
+    "description": "Correction state when no change is needed."
+  },
+  "correctionExtensionDisabled": {
+    "message": "Plėtinys yra išjungtas",
+    "description": "Correction state when the extension is disabled."
+  },
+  "correctionAutomaticDisabled": {
+    "message": "Automatinis nustatymas išjungtas",
+    "description": "Correction state when automatic detection is disabled."
+  },
+  "correctionLowConfidence": {
+    "message": "Aptikimo tikslumas yra žemiau ribos",
+    "description": "Correction state when detection confidence is too low."
+  },
+  "correctionNone": {
+    "message": "Nėra aktyvių pataisymų",
+    "description": "Correction state when no correction is active."
+  },
+  "labelEnableCorrection": {
+    "message": "Įjunkite kalbos taisymą",
+    "description": "Checkbox label for enabling the extension."
+  },
+  "labelAutomaticDetection": {
+    "message": "Automatiškai nustatyti puslapio kalbą",
+    "description": "Checkbox label for automatic detection."
+  },
+  "labelManualOverrideSite": {
+    "message": "Rankinis perrašymas šiai svetainei",
+    "description": "Label for the manual site override language selector."
+  },
+  "optionChooseLanguage": {
+    "message": "Pasirinkite kalbą",
+    "description": "Placeholder option in the language selector."
+  },
+  "labelCustomLanguageTag": {
+    "message": "Pasirinktinė kalbos žyma",
+    "description": "Label for the custom BCP 47 language tag field."
+  },
+  "placeholderCustomLanguageTag": {
+    "message": "Pavyzdys: fr, uk, zh-CN",
+    "description": "Placeholder examples for the custom language tag field."
+  },
+  "helpCustomLanguageTag": {
+    "message": "Įvedus reikšmę, pasirinkimo laukelio vertė pakeičiama pasirinktu žymekliu.",
+    "description": "Help text for the custom language tag field."
+  },
+  "buttonSaveOverride": {
+    "message": "Išsaugoti kalbos perrašymą",
+    "description": "Button that saves a manual language override."
+  },
+  "buttonUseDetected": {
+    "message": "Naudokite nustatytą kalbą",
+    "description": "Button that uses the detected language as the manual override."
+  },
+  "buttonClear": {
+    "message": "Išvalyti perrašymus",
+    "description": "Button that clears the manual override."
+  },
+  "footerLocalDetection": {
+    "message": "Aptikimas vyksta lokaliai „Chrome“ naršyklėje.",
+    "description": "Privacy note in the popup footer."
+  },
+  "buttonOptions": {
+    "message": "Parinktys",
+    "description": "Button that opens the options page."
+  },
+  "ariaCurrentPageStatus": {
+    "message": "Dabartinė puslapio kalbos būsena",
+    "description": "Accessible label for the popup status section."
+  },
+  "ariaAutomaticSettings": {
+    "message": "Automatinio taisymo nustatymai",
+    "description": "Accessible label for the popup settings section."
+  },
+  "ariaManualOverride": {
+    "message": "Rankinis kalbos perrašymas",
+    "description": "Accessible label for the popup manual override section."
+  },
+  "optionsTitle": {
+    "message": "Puslapio kalbos taisymo parinktys",
+    "description": "Options page title and heading."
+  },
+  "optionsIntro": {
+    "message": "Valdykite automatinį aptikimą ir kiekvienai svetainei išsaugotus kalbos pataisymus.",
+    "description": "Introduction on the options page."
+  },
+  "optionsLoading": {
+    "message": "Įkeliama nustatymų informacija…",
+    "description": "Loading message on the options page."
+  },
+  "headingGeneral": {
+    "message": "Bendrieji",
+    "description": "Heading for general settings."
+  },
+  "labelRememberDetected": {
+    "message": "Įsiminkite patikimus automatinius pataisymus kiekvienai svetainei",
+    "description": "Checkbox label for remembering confident automatic corrections."
+  },
+  "labelMinimumConfidence": {
+    "message": "Minimalus atpažinimo patikimumas: $1%",
+    "description": "Label for the confidence threshold. $1 is the percentage number."
+  },
+  "helpMinimumConfidence": {
+    "message": "Didesnės reikšmės sumažina klaidingų pataisymų skaičių. Reikšmė yra procentinė dalis, kurią nurodo „Chrome“ vietos nustatymo detektorius.",
+    "description": "Help text for the confidence threshold."
+  },
+  "headingManualOverrides": {
+    "message": "Rankinis perrašymas",
+    "description": "Heading for manual site overrides."
+  },
+  "emptyManualOverrides": {
+    "message": "Rankinio perrašymo galimybės nėra. Norėdami pridėti, naudokite išplėtimo iškylančią langą svetainėje.",
+    "description": "Empty state for manual overrides."
+  },
+  "tableSite": {
+    "message": "Svetainė",
+    "description": "Table header for a site host name."
+  },
+  "tableLanguage": {
+    "message": "Kalba",
+    "description": "Table header for a language."
+  },
+  "tableUpdated": {
+    "message": "Atnaujinta",
+    "description": "Table header for an update time."
+  },
+  "buttonRemove": {
+    "message": "Pašalinti",
+    "description": "Button that removes one saved entry."
+  },
+  "headingRememberedCorrections": {
+    "message": "Įsiminti automatiniai pataisymai",
+    "description": "Heading for remembered automatic corrections."
+  },
+  "buttonClearAll": {
+    "message": "Išvalyti viską",
+    "description": "Button that clears all remembered corrections."
+  },
+  "emptyRememberedCorrections": {
+    "message": "Kol kas automatiniai pataisymai nėra įsimenami.",
+    "description": "Empty state for remembered corrections."
+  },
+  "tableCorrection": {
+    "message": "Pataisymas",
+    "description": "Table header for a corrected language."
+  },
+  "tableDeclared": {
+    "message": "Deklaruota",
+    "description": "Table header for the declared page language."
+  },
+  "confirmClearRemembered": {
+    "message": "Pašalinti visus įsimintus automatinius kalbos pataisymus?",
+    "description": "Confirmation before clearing all remembered corrections."
+  },
+  "statusRemovedOverride": {
+    "message": "Pašalintas $1 perrašymas.",
+    "description": "Status after removing a manual override. $1 is the site host name."
+  },
+  "statusRemovedRemembered": {
+    "message": "Ištrinta $1 įsiminta kalba.",
+    "description": "Status after removing a remembered correction. $1 is the site host name."
+  },
+  "statusClearedRemembered": {
+    "message": "Išsaugoti kalbos pataisymai pašalinti.",
+    "description": "Status after clearing all remembered corrections."
+  },
+  "timestampUnknown": {
+    "message": "Nežinoma",
+    "description": "Empty-state label for a missing timestamp."
+  },
+  "languageNotSet": {
+    "message": "Nenustatyta",
+    "description": "Empty-state label for a missing language tag."
+  }
+}

@@ -8,6 +8,7 @@ import {
   type ContentScriptMessage,
   type PageLanguageSnapshot,
 } from "@/shared/messages"
+import { t } from "@/shared/i18n"
 import { saveSettings } from "@/shared/storage"
 import { sendToActiveTab } from "./tab-messaging"
 import { COMMON_LANGUAGE_OPTIONS } from "@/shared/supported-languages"
@@ -42,56 +43,66 @@ const detectedLanguage = computed(() =>
 const detectionText = computed(() => {
   if (state.value.detection.status === "detected") {
     const reliability = state.value.detection.reliable
-      ? "reliable"
-      : "low confidence"
-    return `${languageLabel(state.value.detection.language)} · ${state.value.detection.percentage}% · ${reliability}`
+      ? t("detectionReliable")
+      : t("detectionLowConfidence")
+    return t("detectionSummary", [
+      languageLabel(state.value.detection.language),
+      state.value.detection.percentage,
+      reliability,
+    ])
   }
 
   if (state.value.detection.status === "empty-input") {
-    return "No visible text found"
+    return t("detectionNoVisibleText")
   }
 
   if (state.value.detection.status === "undetermined") {
-    return "Chrome could not determine it"
+    return t("detectionUndetermined")
   }
 
   if (state.value.detection.status === "not-run") {
-    return "Detection has not run yet"
+    return t("detectionNotRun")
   }
 
-  return "Detection unavailable"
+  return t("detectionUnavailable")
 })
 
 const correctionText = computed(() => {
   if (state.value.correction.action === "apply") {
     if (state.value.correction.reason === "manual-override") {
-      return `Manual override: ${languageLabel(state.value.correction.language)}`
+      return t("correctionManualOverride", [
+        languageLabel(state.value.correction.language),
+      ])
     }
 
     if (state.value.correction.reason === "remembered-language") {
-      return `Remembered correction: ${languageLabel(state.value.correction.language)}`
+      return t("correctionRemembered", [
+        languageLabel(state.value.correction.language),
+      ])
     }
 
-    return `Detected correction: ${languageLabel(state.value.correction.language)}`
+    return t("correctionDetected", [
+      languageLabel(state.value.correction.language),
+    ])
   }
 
   if (state.value.correction.reason === "already-correct") {
-    return "The declared language already matches the page"
+    return t("correctionAlreadyCorrect")
   }
 
   if (state.value.correction.reason === "extension-disabled") {
-    return "The extension is disabled"
+    return t("correctionExtensionDisabled")
   }
 
   if (state.value.correction.reason === "automatic-detection-disabled") {
-    return "Automatic detection is disabled"
+    return t("correctionAutomaticDisabled")
   }
 
   if (state.value.correction.reason === "detection-not-reliable") {
-    return "Detection confidence is below the threshold"
+    return t("correctionLowConfidence")
   }
 
-  return "No correction is active"
+  return t("correctionNone")
 })
 
 function synchronizeManualInputs(): void {
@@ -119,8 +130,7 @@ async function refreshState(): Promise<void> {
   })
 
   if (result.status === "unavailable") {
-    errorMessage.value =
-      "Correct Page Language can only inspect normal HTTP and HTTPS pages. Open a regular web page and try again."
+    errorMessage.value = t("errorUnsupportedPage")
     return
   }
 
@@ -138,15 +148,13 @@ async function runMessage(message: ContentScriptMessage): Promise<void> {
     const result = await sendToActiveTab(message)
 
     if (result.status === "unavailable") {
-      errorMessage.value =
-        "The page content script is not available. Reload the page, then try again."
+      errorMessage.value = t("errorContentScriptUnavailable")
       return
     }
 
     state.value = result.snapshot
     synchronizeManualInputs()
-    statusMessage.value =
-      "Done. Reload the page if Chrome has already opened its translation prompt."
+    statusMessage.value = t("statusReloadPrompt")
   } finally {
     isBusy.value = false
   }
@@ -157,16 +165,15 @@ async function persistSettings(): Promise<void> {
 
   try {
     await saveSettings(state.value.settings)
-    statusMessage.value = "Settings saved."
+    statusMessage.value = t("statusSettingsSaved")
   } catch {
-    errorMessage.value = "Could not save settings."
+    errorMessage.value = t("errorSettingsSave")
   }
 }
 
 async function applyManualLanguage(): Promise<void> {
   if (!canApplyManual.value) {
-    errorMessage.value =
-      "Choose a language or enter a valid BCP 47 language tag."
+    errorMessage.value = t("errorInvalidLanguageTag")
     return
   }
 
@@ -209,20 +216,20 @@ onMounted(async () => {
   <main class="popup-shell stack">
     <header class="row space-between">
       <div>
-        <h1>Correct Page Language</h1>
-        <p class="muted">Fix the page language for Chrome Translate.</p>
+        <h1>{{ t("extensionName") }}</h1>
+        <p class="muted">{{ t("popupTagline") }}</p>
       </div>
       <span
         v-if="state.correction.action === 'apply'"
         class="badge success"
       >
-        Active
+        {{ t("statusActive") }}
       </span>
       <span
         v-else
         class="badge warning"
       >
-        Watching
+        {{ t("statusWatching") }}
       </span>
     </header>
 
@@ -230,7 +237,7 @@ onMounted(async () => {
       v-if="isLoading"
       class="card"
     >
-      Reading page language…
+      {{ t("statusLoading") }}
     </p>
 
     <div
@@ -243,7 +250,7 @@ onMounted(async () => {
     <template v-else>
       <section
         class="card stack"
-        aria-label="Current page language status"
+        :aria-label="t('ariaCurrentPageStatus')"
       >
         <div class="row space-between">
           <strong>{{ state.hostname }}</strong>
@@ -252,25 +259,25 @@ onMounted(async () => {
             type="button"
             @click="detectNow"
           >
-            Detect again
+            {{ t("buttonDetectAgain") }}
           </button>
         </div>
 
         <dl class="status-grid">
-          <dt>Declared</dt>
+          <dt>{{ t("labelDeclared") }}</dt>
           <dd>{{ languageLabel(state.originalDeclaredLanguage) }}</dd>
-          <dt>Current lang</dt>
+          <dt>{{ t("labelCurrentLanguage") }}</dt>
           <dd>{{ languageLabel(state.currentHtmlLanguage) }}</dd>
-          <dt>Detected</dt>
+          <dt>{{ t("labelDetected") }}</dt>
           <dd>{{ detectionText }}</dd>
-          <dt>Correction</dt>
+          <dt>{{ t("labelCorrection") }}</dt>
           <dd>{{ correctionText }}</dd>
         </dl>
       </section>
 
       <section
         class="card stack"
-        aria-label="Automatic correction settings"
+        :aria-label="t('ariaAutomaticSettings')"
       >
         <label class="row">
           <input
@@ -278,7 +285,7 @@ onMounted(async () => {
             type="checkbox"
             @change="persistSettings"
           />
-          Enable language correction
+          {{ t("labelEnableCorrection") }}
         </label>
 
         <label class="row">
@@ -288,21 +295,21 @@ onMounted(async () => {
             :disabled="!state.settings.enabled"
             @change="persistSettings"
           />
-          Detect page language automatically
+          {{ t("labelAutomaticDetection") }}
         </label>
       </section>
 
       <section
         class="card stack"
-        aria-label="Manual language override"
+        :aria-label="t('ariaManualOverride')"
       >
         <div>
-          <label for="language-select">Manual override for this site</label>
+          <label for="language-select">{{ t("labelManualOverrideSite") }}</label>
           <select
             id="language-select"
             v-model="selectedLanguage"
           >
-            <option value="">Choose a language</option>
+            <option value="">{{ t("optionChooseLanguage") }}</option>
             <option
               v-for="language in languageOptions"
               :key="language"
@@ -314,16 +321,16 @@ onMounted(async () => {
         </div>
 
         <div>
-          <label for="custom-language">Custom language tag</label>
+          <label for="custom-language">{{ t("labelCustomLanguageTag") }}</label>
           <input
             id="custom-language"
             v-model="customLanguage"
-            placeholder="Example: fr, uk, zh-CN"
+            :placeholder="t('placeholderCustomLanguageTag')"
             autocapitalize="off"
             spellcheck="false"
           />
           <p class="help-text">
-            A custom tag replaces the select value when filled in.
+            {{ t("helpCustomLanguageTag") }}
           </p>
         </div>
 
@@ -334,7 +341,7 @@ onMounted(async () => {
             :disabled="!canApplyManual"
             @click="applyManualLanguage"
           >
-            Save override
+            {{ t("buttonSaveOverride") }}
           </button>
           <button
             v-if="detectedLanguage.length > 0"
@@ -342,7 +349,7 @@ onMounted(async () => {
             :disabled="isBusy"
             @click="useDetectedLanguage"
           >
-            Use detected
+            {{ t("buttonUseDetected") }}
           </button>
           <button
             v-if="state.manualOverrideLanguage.length > 0"
@@ -350,7 +357,7 @@ onMounted(async () => {
             :disabled="isBusy"
             @click="clearManualLanguage"
           >
-            Clear
+            {{ t("buttonClear") }}
           </button>
         </div>
       </section>
@@ -370,13 +377,13 @@ onMounted(async () => {
     </p>
 
     <footer class="row space-between">
-      <span class="help-text">Detection runs locally in Chrome.</span>
+      <span class="help-text">{{ t("footerLocalDetection") }}</span>
       <button
         class="link-button"
         type="button"
         @click="openOptions"
       >
-        Options
+        {{ t("buttonOptions") }}
       </button>
     </footer>
   </main>

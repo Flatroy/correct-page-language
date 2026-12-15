@@ -1,0 +1,286 @@
+{
+  "extensionName": {
+    "message": "Lapas valodas labošana",
+    "description": "Extension name shown in Chrome and the Chrome Web Store."
+  },
+  "extensionDescription": {
+    "message": "Labojas nepareizos lapas valodas metadatus, lai „Chrome Translate“ izmantotu pareizo avota valodu.",
+    "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  },
+  "popupTagline": {
+    "message": "Labojiet lapas valodu, ko izmanto „Chrome Translate“.",
+    "description": "Short explanation below the popup title."
+  },
+  "statusActive": {
+    "message": "Aktīvs",
+    "description": "Badge shown when a language correction is active."
+  },
+  "statusWatching": {
+    "message": "Nekādas korekcijas",
+    "description": "Badge shown when no language correction is active."
+  },
+  "statusLoading": {
+    "message": "Lasu lapas valodu…",
+    "description": "Loading message in the popup."
+  },
+  "errorUnsupportedPage": {
+    "message": "Šis paplašinājums var pārbaudīt tikai parastās HTTP un HTTPS lapas. Atveriet parastu tīmekļa lapu un mēģiniet vēlreiz.",
+    "description": "Popup error for browser pages and unsupported URLs."
+  },
+  "errorContentScriptUnavailable": {
+    "message": "Lapas satura skripts nav pieejams. Atjaunojiet lapu un mēģiniet vēlreiz.",
+    "description": "Popup error when the content script cannot be reached."
+  },
+  "statusReloadPrompt": {
+    "message": "Gatavs. Atjaunojiet lapu, ja „Chrome“ jau ir atvēris tulkošanas logu.",
+    "description": "Success message after changing page language state."
+  },
+  "statusSettingsSaved": {
+    "message": "Iestatījumi saglabāti.",
+    "description": "Success message after saving settings."
+  },
+  "errorSettingsSave": {
+    "message": "Neizdevās saglabāt iestatījumus.",
+    "description": "Error message when settings cannot be saved."
+  },
+  "errorInvalidLanguageTag": {
+    "message": "Izvēlieties valodu vai ievadiet derīgu BCP 47 valodas kodu.",
+    "description": "Validation error for the manual language override."
+  },
+  "buttonDetectAgain": {
+    "message": "Atkārtoti noteikt",
+    "description": "Button that runs language detection again."
+  },
+  "labelDeclared": {
+    "message": "Deklarēts",
+    "description": "Label for the language declared by the page."
+  },
+  "labelCurrentLanguage": {
+    "message": "Pašreizējā valoda",
+    "description": "Label for the current HTML lang attribute."
+  },
+  "labelDetected": {
+    "message": "Atklāts",
+    "description": "Label for the detected page language."
+  },
+  "labelCorrection": {
+    "message": "Korekcija",
+    "description": "Label for the active correction decision."
+  },
+  "detectionSummary": {
+    "message": "$1 · $2% · $3",
+    "description": "Detected language summary. $1 is the language label, $2 is the confidence percentage, and $3 is the reliability label."
+  },
+  "detectionReliable": {
+    "message": "uzticams",
+    "description": "Reliability label for a confident detection."
+  },
+  "detectionLowConfidence": {
+    "message": "zema pārliecība",
+    "description": "Reliability label for a weak detection."
+  },
+  "detectionNoVisibleText": {
+    "message": "Nav atrasts redzams teksts",
+    "description": "Detection state when the page has no usable visible text."
+  },
+  "detectionUndetermined": {
+    "message": "„Chrome“ nevarēja to noteikt",
+    "description": "Detection state when Chrome cannot determine the language."
+  },
+  "detectionNotRun": {
+    "message": "Atklāšana vēl nav veikta",
+    "description": "Detection state before detection starts."
+  },
+  "detectionUnavailable": {
+    "message": "Atklāšana nav pieejama",
+    "description": "Detection state when detection is unavailable."
+  },
+  "correctionManualOverride": {
+    "message": "Valodas manuāla pārrakstīšana: $1",
+    "description": "Correction state for a manual override. $1 is the language label."
+  },
+  "correctionRemembered": {
+    "message": "Ierakstītā labojuma: $1",
+    "description": "Correction state for a remembered correction. $1 is the language label."
+  },
+  "correctionDetected": {
+    "message": "Konstatētā korekcija: $1",
+    "description": "Correction state for an automatic correction. $1 is the language label."
+  },
+  "correctionAlreadyCorrect": {
+    "message": "Deklarētā valoda jau atbilst lapas valodai",
+    "description": "Correction state when no change is needed."
+  },
+  "correctionExtensionDisabled": {
+    "message": "Paplašinājums ir atspējots",
+    "description": "Correction state when the extension is disabled."
+  },
+  "correctionAutomaticDisabled": {
+    "message": "Automātiskā atpazīšana ir atspējota",
+    "description": "Correction state when automatic detection is disabled."
+  },
+  "correctionLowConfidence": {
+    "message": "Atklāšanas ticamība ir zemāka par slieksni",
+    "description": "Correction state when detection confidence is too low."
+  },
+  "correctionNone": {
+    "message": "Nav aktīvu labojumu",
+    "description": "Correction state when no correction is active."
+  },
+  "labelEnableCorrection": {
+    "message": "Ieslēgt valodas labošanu",
+    "description": "Checkbox label for enabling the extension."
+  },
+  "labelAutomaticDetection": {
+    "message": "Automātiski noteikt lapas valodu",
+    "description": "Checkbox label for automatic detection."
+  },
+  "labelManualOverrideSite": {
+    "message": "Manuāla pārrakstīšana šai vietnei",
+    "description": "Label for the manual site override language selector."
+  },
+  "optionChooseLanguage": {
+    "message": "Izvēlieties valodu",
+    "description": "Placeholder option in the language selector."
+  },
+  "labelCustomLanguageTag": {
+    "message": "Pielāgota valodas birka",
+    "description": "Label for the custom BCP 47 language tag field."
+  },
+  "placeholderCustomLanguageTag": {
+    "message": "Piemērs: fr, uk, zh-CN",
+    "description": "Placeholder examples for the custom language tag field."
+  },
+  "helpCustomLanguageTag": {
+    "message": "Pēc aizpildīšanas izvēles vērtību aizstāj pielāgota birka.",
+    "description": "Help text for the custom language tag field."
+  },
+  "buttonSaveOverride": {
+    "message": "Saglabāt valodas pārrakstīšanu",
+    "description": "Button that saves a manual language override."
+  },
+  "buttonUseDetected": {
+    "message": "Izmantot atpazīto valodu",
+    "description": "Button that uses the detected language as the manual override."
+  },
+  "buttonClear": {
+    "message": "Dzēst pārrakstījumu",
+    "description": "Button that clears the manual override."
+  },
+  "footerLocalDetection": {
+    "message": "Atpazīšana notiek lokāli pārlūkprogrammā „Chrome“.",
+    "description": "Privacy note in the popup footer."
+  },
+  "buttonOptions": {
+    "message": "Iestatījumi",
+    "description": "Button that opens the options page."
+  },
+  "ariaCurrentPageStatus": {
+    "message": "Pašreizējā lapas valodas statuss",
+    "description": "Accessible label for the popup status section."
+  },
+  "ariaAutomaticSettings": {
+    "message": "Automātiskās labošanas iestatījumi",
+    "description": "Accessible label for the popup settings section."
+  },
+  "ariaManualOverride": {
+    "message": "Valodas pārrakstīšana manuāli",
+    "description": "Accessible label for the popup manual override section."
+  },
+  "optionsTitle": {
+    "message": "Lapas valodas labošanas opcijas",
+    "description": "Options page title and heading."
+  },
+  "optionsIntro": {
+    "message": "Vadiet automātisko atpazīšanu un katrai vietnei saglabātās valodas korekcijas.",
+    "description": "Introduction on the options page."
+  },
+  "optionsLoading": {
+    "message": "Ielādē iestatījumus…",
+    "description": "Loading message on the options page."
+  },
+  "headingGeneral": {
+    "message": "Vispārīgi",
+    "description": "Heading for general settings."
+  },
+  "labelRememberDetected": {
+    "message": "Atcerieties, ka automātiskās korekcijas tiek veiktas atbilstoši katrai vietnei",
+    "description": "Checkbox label for remembering confident automatic corrections."
+  },
+  "labelMinimumConfidence": {
+    "message": "Minimālā atpazīšanas ticamība: $1%",
+    "description": "Label for the confidence threshold. $1 is the percentage number."
+  },
+  "helpMinimumConfidence": {
+    "message": "Augstākas vērtības samazina nepareizu labojumu skaitu. Vērtība ir procentuālā daļa, ko norāda „Chrome“ valodas noteikšanas rīks.",
+    "description": "Help text for the confidence threshold."
+  },
+  "headingManualOverrides": {
+    "message": "Manuālas pārrakstīšanas",
+    "description": "Heading for manual site overrides."
+  },
+  "emptyManualOverrides": {
+    "message": "Nav iespējams veikt manuālas izmaiņas. Lai pievienotu valodu, izmantojiet paplašinājuma uzlecošo logu vietnē.",
+    "description": "Empty state for manual overrides."
+  },
+  "tableSite": {
+    "message": "Vietne",
+    "description": "Table header for a site host name."
+  },
+  "tableLanguage": {
+    "message": "Valoda",
+    "description": "Table header for a language."
+  },
+  "tableUpdated": {
+    "message": "Atjaunināts",
+    "description": "Table header for an update time."
+  },
+  "buttonRemove": {
+    "message": "Dzēst",
+    "description": "Button that removes one saved entry."
+  },
+  "headingRememberedCorrections": {
+    "message": "Iegūtie automātiskie labojumi",
+    "description": "Heading for remembered automatic corrections."
+  },
+  "buttonClearAll": {
+    "message": "Dzēst visu",
+    "description": "Button that clears all remembered corrections."
+  },
+  "emptyRememberedCorrections": {
+    "message": "Automatiskās labojumu vēsture pagaidām netiek saglabāta.",
+    "description": "Empty state for remembered corrections."
+  },
+  "tableCorrection": {
+    "message": "Korekcija",
+    "description": "Table header for a corrected language."
+  },
+  "tableDeclared": {
+    "message": "Deklarēts",
+    "description": "Table header for the declared page language."
+  },
+  "confirmClearRemembered": {
+    "message": "Dzēst visas saglabātās automātiskās valodas korekcijas?",
+    "description": "Confirmation before clearing all remembered corrections."
+  },
+  "statusRemovedOverride": {
+    "message": "Noņemta $1 pārrakstīšana.",
+    "description": "Status after removing a manual override. $1 is the site host name."
+  },
+  "statusRemovedRemembered": {
+    "message": "No $1 tika noņemta saglabātā valoda.",
+    "description": "Status after removing a remembered correction. $1 is the site host name."
+  },
+  "statusClearedRemembered": {
+    "message": "Atmiņā saglabātie valodas labojumi ir noņemti.",
+    "description": "Status after clearing all remembered corrections."
+  },
+  "timestampUnknown": {
+    "message": "Nezināms",
+    "description": "Empty-state label for a missing timestamp."
+  },
+  "languageNotSet": {
+    "message": "Nav iestatīts",
+    "description": "Empty-state label for a missing language tag."
+  }
+}

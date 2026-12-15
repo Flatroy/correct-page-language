@@ -1,0 +1,286 @@
+{
+  "extensionName": {
+    "message": "页面语言校正",
+    "description": "Extension name shown in Chrome and the Chrome Web Store."
+  },
+  "extensionDescription": {
+    "message": "更正错误的页面语言元数据，以便 Chrome 翻译功能使用正确的源语言。",
+    "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  },
+  "popupTagline": {
+    "message": "修正 Chrome 翻译所使用的页面语言。",
+    "description": "Short explanation below the popup title."
+  },
+  "statusActive": {
+    "message": "已启用",
+    "description": "Badge shown when a language correction is active."
+  },
+  "statusWatching": {
+    "message": "无需修正",
+    "description": "Badge shown when no language correction is active."
+  },
+  "statusLoading": {
+    "message": "正在读取页面语言……",
+    "description": "Loading message in the popup."
+  },
+  "errorUnsupportedPage": {
+    "message": "此扩展程序仅能检查普通的 HTTP 和 HTTPS 页面。请打开一个常规网页，然后重试。",
+    "description": "Popup error for browser pages and unsupported URLs."
+  },
+  "errorContentScriptUnavailable": {
+    "message": "页面内容脚本不可用。请重新加载页面，然后重试。",
+    "description": "Popup error when the content script cannot be reached."
+  },
+  "statusReloadPrompt": {
+    "message": "完成。如果 Chrome 已经弹出了翻译提示框，请重新加载页面。",
+    "description": "Success message after changing page language state."
+  },
+  "statusSettingsSaved": {
+    "message": "设置已保存。",
+    "description": "Success message after saving settings."
+  },
+  "errorSettingsSave": {
+    "message": "无法保存设置。",
+    "description": "Error message when settings cannot be saved."
+  },
+  "errorInvalidLanguageTag": {
+    "message": "请选择一种语言或输入有效的 BCP 47 语言标签。",
+    "description": "Validation error for the manual language override."
+  },
+  "buttonDetectAgain": {
+    "message": "重新检测",
+    "description": "Button that runs language detection again."
+  },
+  "labelDeclared": {
+    "message": "已声明",
+    "description": "Label for the language declared by the page."
+  },
+  "labelCurrentLanguage": {
+    "message": "当前语言",
+    "description": "Label for the current HTML lang attribute."
+  },
+  "labelDetected": {
+    "message": "已检测到",
+    "description": "Label for the detected page language."
+  },
+  "labelCorrection": {
+    "message": "更正",
+    "description": "Label for the active correction decision."
+  },
+  "detectionSummary": {
+    "message": "$1 · $2% · $3",
+    "description": "Detected language summary. $1 is the language label, $2 is the confidence percentage, and $3 is the reliability label."
+  },
+  "detectionReliable": {
+    "message": "可靠",
+    "description": "Reliability label for a confident detection."
+  },
+  "detectionLowConfidence": {
+    "message": "低置信度",
+    "description": "Reliability label for a weak detection."
+  },
+  "detectionNoVisibleText": {
+    "message": "未找到可见文本",
+    "description": "Detection state when the page has no usable visible text."
+  },
+  "detectionUndetermined": {
+    "message": "Chrome 无法确定",
+    "description": "Detection state when Chrome cannot determine the language."
+  },
+  "detectionNotRun": {
+    "message": "尚未运行检测",
+    "description": "Detection state before detection starts."
+  },
+  "detectionUnavailable": {
+    "message": "无法检测",
+    "description": "Detection state when detection is unavailable."
+  },
+  "correctionManualOverride": {
+    "message": "手动语言覆盖：$1",
+    "description": "Correction state for a manual override. $1 is the language label."
+  },
+  "correctionRemembered": {
+    "message": "已保存的修正：$1",
+    "description": "Correction state for a remembered correction. $1 is the language label."
+  },
+  "correctionDetected": {
+    "message": "检测到的修正：$1",
+    "description": "Correction state for an automatic correction. $1 is the language label."
+  },
+  "correctionAlreadyCorrect": {
+    "message": "声明的语言已与页面匹配",
+    "description": "Correction state when no change is needed."
+  },
+  "correctionExtensionDisabled": {
+    "message": "该扩展程序已禁用",
+    "description": "Correction state when the extension is disabled."
+  },
+  "correctionAutomaticDisabled": {
+    "message": "自动检测已禁用",
+    "description": "Correction state when automatic detection is disabled."
+  },
+  "correctionLowConfidence": {
+    "message": "检测置信度低于阈值",
+    "description": "Correction state when detection confidence is too low."
+  },
+  "correctionNone": {
+    "message": "当前没有启用的修正项",
+    "description": "Correction state when no correction is active."
+  },
+  "labelEnableCorrection": {
+    "message": "启用语言更正",
+    "description": "Checkbox label for enabling the extension."
+  },
+  "labelAutomaticDetection": {
+    "message": "自动检测页面语言",
+    "description": "Checkbox label for automatic detection."
+  },
+  "labelManualOverrideSite": {
+    "message": "手动覆盖此网站",
+    "description": "Label for the manual site override language selector."
+  },
+  "optionChooseLanguage": {
+    "message": "选择一种语言",
+    "description": "Placeholder option in the language selector."
+  },
+  "labelCustomLanguageTag": {
+    "message": "自定义语言标签",
+    "description": "Label for the custom BCP 47 language tag field."
+  },
+  "placeholderCustomLanguageTag": {
+    "message": "示例：fr, uk, zh-CN",
+    "description": "Placeholder examples for the custom language tag field."
+  },
+  "helpCustomLanguageTag": {
+    "message": "填写后，自定义标签将替换下拉菜单的选项值。",
+    "description": "Help text for the custom language tag field."
+  },
+  "buttonSaveOverride": {
+    "message": "保存语言覆盖设置",
+    "description": "Button that saves a manual language override."
+  },
+  "buttonUseDetected": {
+    "message": "使用检测到的语言",
+    "description": "Button that uses the detected language as the manual override."
+  },
+  "buttonClear": {
+    "message": "清除覆盖设置",
+    "description": "Button that clears the manual override."
+  },
+  "footerLocalDetection": {
+    "message": "检测过程在 Chrome 本地运行。",
+    "description": "Privacy note in the popup footer."
+  },
+  "buttonOptions": {
+    "message": "选项",
+    "description": "Button that opens the options page."
+  },
+  "ariaCurrentPageStatus": {
+    "message": "当前页面语言状态",
+    "description": "Accessible label for the popup status section."
+  },
+  "ariaAutomaticSettings": {
+    "message": "自动更正设置",
+    "description": "Accessible label for the popup settings section."
+  },
+  "ariaManualOverride": {
+    "message": "手动语言覆盖",
+    "description": "Accessible label for the popup manual override section."
+  },
+  "optionsTitle": {
+    "message": "页面语言校正选项",
+    "description": "Options page title and heading."
+  },
+  "optionsIntro": {
+    "message": "控制自动检测功能，以及为每个网站存储的语言更正信息。",
+    "description": "Introduction on the options page."
+  },
+  "optionsLoading": {
+    "message": "正在加载设置……",
+    "description": "Loading message on the options page."
+  },
+  "headingGeneral": {
+    "message": "通用",
+    "description": "Heading for general settings."
+  },
+  "labelRememberDetected": {
+    "message": "记住针对每个网站的可靠自动更正",
+    "description": "Checkbox label for remembering confident automatic corrections."
+  },
+  "labelMinimumConfidence": {
+    "message": "最低检测置信度：$1%",
+    "description": "Label for the confidence threshold. $1 is the percentage number."
+  },
+  "helpMinimumConfidence": {
+    "message": "数值越高，误更正的情况越少。该数值即 Chrome 本地检测器报告的百分比。",
+    "description": "Help text for the confidence threshold."
+  },
+  "headingManualOverrides": {
+    "message": "手动覆盖",
+    "description": "Heading for manual site overrides."
+  },
+  "emptyManualOverrides": {
+    "message": "不支持手动覆盖。请在网站上使用扩展程序的弹出窗口添加语言选项。",
+    "description": "Empty state for manual overrides."
+  },
+  "tableSite": {
+    "message": "网站",
+    "description": "Table header for a site host name."
+  },
+  "tableLanguage": {
+    "message": "语言",
+    "description": "Table header for a language."
+  },
+  "tableUpdated": {
+    "message": "已更新",
+    "description": "Table header for an update time."
+  },
+  "buttonRemove": {
+    "message": "删除",
+    "description": "Button that removes one saved entry."
+  },
+  "headingRememberedCorrections": {
+    "message": "已保存的自动更正",
+    "description": "Heading for remembered automatic corrections."
+  },
+  "buttonClearAll": {
+    "message": "清除全部",
+    "description": "Button that clears all remembered corrections."
+  },
+  "emptyRememberedCorrections": {
+    "message": "目前尚未记录任何自动更正。",
+    "description": "Empty state for remembered corrections."
+  },
+  "tableCorrection": {
+    "message": "更正",
+    "description": "Table header for a corrected language."
+  },
+  "tableDeclared": {
+    "message": "已声明",
+    "description": "Table header for the declared page language."
+  },
+  "confirmClearRemembered": {
+    "message": "清除所有已保存的自动语言更正记录？",
+    "description": "Confirmation before clearing all remembered corrections."
+  },
+  "statusRemovedOverride": {
+    "message": "已移除对 $1 的覆盖设置。",
+    "description": "Status after removing a manual override. $1 is the site host name."
+  },
+  "statusRemovedRemembered": {
+    "message": "已清除 $1 的已保存语言设置。",
+    "description": "Status after removing a remembered correction. $1 is the site host name."
+  },
+  "statusClearedRemembered": {
+    "message": "已移除“已记住的语言更正”选项。",
+    "description": "Status after clearing all remembered corrections."
+  },
+  "timestampUnknown": {
+    "message": "未知",
+    "description": "Empty-state label for a missing timestamp."
+  },
+  "languageNotSet": {
+    "message": "未设置",
+    "description": "Empty-state label for a missing language tag."
+  }
+}

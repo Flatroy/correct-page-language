@@ -1,12 +1,16 @@
 import { UNDETERMINED_LANGUAGE } from "./constants"
+import { currentUiLocale, t } from "./i18n"
 import { canonicalLanguageTag, languageDisplayName } from "./language"
 
-export function languageTagLabel(languageTag: string, locale = "en"): string {
+export function languageTagLabel(
+  languageTag: string,
+  locale = currentUiLocale(),
+): string {
   if (
     languageTag.trim().length === 0 ||
     languageTag === UNDETERMINED_LANGUAGE
   ) {
-    return "Not set"
+    return t("languageNotSet")
   }
 
   const canonicalTag = canonicalLanguageTag(languageTag)
@@ -15,7 +19,7 @@ export function languageTagLabel(languageTag: string, locale = "en"): string {
 
 export function timestampLabel(timestamp: number): string {
   if (timestamp <= 0) {
-    return "Unknown"
+    return t("timestampUnknown")
   }
 
   return new Intl.DateTimeFormat(undefined, {

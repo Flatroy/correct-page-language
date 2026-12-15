@@ -1,0 +1,286 @@
+{
+  "extensionName": {
+    "message": "Коррекция языка страницы",
+    "description": "Extension name shown in Chrome and the Chrome Web Store."
+  },
+  "extensionDescription": {
+    "message": "Исправляет неверные метаданные о языке страницы, чтобы Chrome Translate использовал правильный исходный язык.",
+    "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  },
+  "popupTagline": {
+    "message": "Исправьте язык страницы, используемый Chrome Translate.",
+    "description": "Short explanation below the popup title."
+  },
+  "statusActive": {
+    "message": "Активно",
+    "description": "Badge shown when a language correction is active."
+  },
+  "statusWatching": {
+    "message": "Без исправлений",
+    "description": "Badge shown when no language correction is active."
+  },
+  "statusLoading": {
+    "message": "Определяется язык страницы…",
+    "description": "Loading message in the popup."
+  },
+  "errorUnsupportedPage": {
+    "message": "Это расширение может анализировать только обычные страницы HTTP и HTTPS. Откройте обычную веб-страницу и попробуйте ещё раз.",
+    "description": "Popup error for browser pages and unsupported URLs."
+  },
+  "errorContentScriptUnavailable": {
+    "message": "Скрипт содержимого страницы недоступен. Перезагрузите страницу и попробуйте ещё раз.",
+    "description": "Popup error when the content script cannot be reached."
+  },
+  "statusReloadPrompt": {
+    "message": "Готово. Перезагрузите страницу, если Chrome уже открыл окно запроса на перевод.",
+    "description": "Success message after changing page language state."
+  },
+  "statusSettingsSaved": {
+    "message": "Настройки сохранены.",
+    "description": "Success message after saving settings."
+  },
+  "errorSettingsSave": {
+    "message": "Не удалось сохранить настройки.",
+    "description": "Error message when settings cannot be saved."
+  },
+  "errorInvalidLanguageTag": {
+    "message": "Выберите язык или введите допустимый языковой тег по стандарту BCP 47.",
+    "description": "Validation error for the manual language override."
+  },
+  "buttonDetectAgain": {
+    "message": "Повторить проверку",
+    "description": "Button that runs language detection again."
+  },
+  "labelDeclared": {
+    "message": "Объявлены",
+    "description": "Label for the language declared by the page."
+  },
+  "labelCurrentLanguage": {
+    "message": "Текущий язык",
+    "description": "Label for the current HTML lang attribute."
+  },
+  "labelDetected": {
+    "message": "Обнаружено",
+    "description": "Label for the detected page language."
+  },
+  "labelCorrection": {
+    "message": "Исправление",
+    "description": "Label for the active correction decision."
+  },
+  "detectionSummary": {
+    "message": "$1 · $2% · $3",
+    "description": "Detected language summary. $1 is the language label, $2 is the confidence percentage, and $3 is the reliability label."
+  },
+  "detectionReliable": {
+    "message": "надежно",
+    "description": "Reliability label for a confident detection."
+  },
+  "detectionLowConfidence": {
+    "message": "низкая степень достоверности",
+    "description": "Reliability label for a weak detection."
+  },
+  "detectionNoVisibleText": {
+    "message": "Видимый текст не найден",
+    "description": "Detection state when the page has no usable visible text."
+  },
+  "detectionUndetermined": {
+    "message": "Chrome не смог определить это",
+    "description": "Detection state when Chrome cannot determine the language."
+  },
+  "detectionNotRun": {
+    "message": "Обнаружение ещё не запущено",
+    "description": "Detection state before detection starts."
+  },
+  "detectionUnavailable": {
+    "message": "Функция обнаружения недоступна",
+    "description": "Detection state when detection is unavailable."
+  },
+  "correctionManualOverride": {
+    "message": "Ручная замена языка: $1",
+    "description": "Correction state for a manual override. $1 is the language label."
+  },
+  "correctionRemembered": {
+    "message": "Запомненное исправление: $1",
+    "description": "Correction state for a remembered correction. $1 is the language label."
+  },
+  "correctionDetected": {
+    "message": "Обнаруженная поправка: $1",
+    "description": "Correction state for an automatic correction. $1 is the language label."
+  },
+  "correctionAlreadyCorrect": {
+    "message": "Указанный язык уже соответствует языку страницы",
+    "description": "Correction state when no change is needed."
+  },
+  "correctionExtensionDisabled": {
+    "message": "Расширение отключено",
+    "description": "Correction state when the extension is disabled."
+  },
+  "correctionAutomaticDisabled": {
+    "message": "Автоматическое определение отключено",
+    "description": "Correction state when automatic detection is disabled."
+  },
+  "correctionLowConfidence": {
+    "message": "Уровень достоверности обнаружения ниже порогового значения",
+    "description": "Correction state when detection confidence is too low."
+  },
+  "correctionNone": {
+    "message": "Исправления не активны",
+    "description": "Correction state when no correction is active."
+  },
+  "labelEnableCorrection": {
+    "message": "Включить исправление языка",
+    "description": "Checkbox label for enabling the extension."
+  },
+  "labelAutomaticDetection": {
+    "message": "Автоматическое определение языка страницы",
+    "description": "Checkbox label for automatic detection."
+  },
+  "labelManualOverrideSite": {
+    "message": "Ручная настройка для этого сайта",
+    "description": "Label for the manual site override language selector."
+  },
+  "optionChooseLanguage": {
+    "message": "Выберите язык",
+    "description": "Placeholder option in the language selector."
+  },
+  "labelCustomLanguageTag": {
+    "message": "Пользовательский языковой тег",
+    "description": "Label for the custom BCP 47 language tag field."
+  },
+  "placeholderCustomLanguageTag": {
+    "message": "Пример: fr, uk, zh-CN",
+    "description": "Placeholder examples for the custom language tag field."
+  },
+  "helpCustomLanguageTag": {
+    "message": "Пользовательский тег заменяет значение выбора при его заполнении.",
+    "description": "Help text for the custom language tag field."
+  },
+  "buttonSaveOverride": {
+    "message": "Сохранить переопределение языка",
+    "description": "Button that saves a manual language override."
+  },
+  "buttonUseDetected": {
+    "message": "Использовать обнаруженный язык",
+    "description": "Button that uses the detected language as the manual override."
+  },
+  "buttonClear": {
+    "message": "Очистить переопределение",
+    "description": "Button that clears the manual override."
+  },
+  "footerLocalDetection": {
+    "message": "Обнаружение происходит локально в Chrome.",
+    "description": "Privacy note in the popup footer."
+  },
+  "buttonOptions": {
+    "message": "Настройки",
+    "description": "Button that opens the options page."
+  },
+  "ariaCurrentPageStatus": {
+    "message": "Текущий статус языка страницы",
+    "description": "Accessible label for the popup status section."
+  },
+  "ariaAutomaticSettings": {
+    "message": "Настройки автоматической коррекции",
+    "description": "Accessible label for the popup settings section."
+  },
+  "ariaManualOverride": {
+    "message": "Ручное переопределение языка",
+    "description": "Accessible label for the popup manual override section."
+  },
+  "optionsTitle": {
+    "message": "Параметры коррекции языка страницы",
+    "description": "Options page title and heading."
+  },
+  "optionsIntro": {
+    "message": "Управляйте автоматическим определением языка и исправлениями языка, сохраненными для каждого сайта.",
+    "description": "Introduction on the options page."
+  },
+  "optionsLoading": {
+    "message": "Загрузка настроек…",
+    "description": "Loading message on the options page."
+  },
+  "headingGeneral": {
+    "message": "Общие сведения",
+    "description": "Heading for general settings."
+  },
+  "labelRememberDetected": {
+    "message": "Запомнить надежные автоматические исправления для каждого сайта",
+    "description": "Checkbox label for remembering confident automatic corrections."
+  },
+  "labelMinimumConfidence": {
+    "message": "Минимальная степень достоверности распознавания: $1%",
+    "description": "Label for the confidence threshold. $1 is the percentage number."
+  },
+  "helpMinimumConfidence": {
+    "message": "Более высокие значения уменьшают количество ложных исправлений. Значение представляет собой процент, определяемый детектором локализации Chrome.",
+    "description": "Help text for the confidence threshold."
+  },
+  "headingManualOverrides": {
+    "message": "Ручные переопределения",
+    "description": "Heading for manual site overrides."
+  },
+  "emptyManualOverrides": {
+    "message": "Ручное переопределение недопустимо. Чтобы добавить перевод, воспользуйтесь всплывающим окном расширения на сайте.",
+    "description": "Empty state for manual overrides."
+  },
+  "tableSite": {
+    "message": "Сайт",
+    "description": "Table header for a site host name."
+  },
+  "tableLanguage": {
+    "message": "Язык",
+    "description": "Table header for a language."
+  },
+  "tableUpdated": {
+    "message": "Обновлено",
+    "description": "Table header for an update time."
+  },
+  "buttonRemove": {
+    "message": "Удалить",
+    "description": "Button that removes one saved entry."
+  },
+  "headingRememberedCorrections": {
+    "message": "Запомненные автоматические исправления",
+    "description": "Heading for remembered automatic corrections."
+  },
+  "buttonClearAll": {
+    "message": "Очистить всё",
+    "description": "Button that clears all remembered corrections."
+  },
+  "emptyRememberedCorrections": {
+    "message": "Пока что автоматические исправления не сохраняются.",
+    "description": "Empty state for remembered corrections."
+  },
+  "tableCorrection": {
+    "message": "Исправление",
+    "description": "Table header for a corrected language."
+  },
+  "tableDeclared": {
+    "message": "Объявлены",
+    "description": "Table header for the declared page language."
+  },
+  "confirmClearRemembered": {
+    "message": "Удалить все сохраненные автоматические исправления языка?",
+    "description": "Confirmation before clearing all remembered corrections."
+  },
+  "statusRemovedOverride": {
+    "message": "Удалено переопределение для $1.",
+    "description": "Status after removing a manual override. $1 is the site host name."
+  },
+  "statusRemovedRemembered": {
+    "message": "Удален запомненный язык для $1.",
+    "description": "Status after removing a remembered correction. $1 is the site host name."
+  },
+  "statusClearedRemembered": {
+    "message": "Исправления языка, сохраненные ранее, удалены.",
+    "description": "Status after clearing all remembered corrections."
+  },
+  "timestampUnknown": {
+    "message": "Неизвестно",
+    "description": "Empty-state label for a missing timestamp."
+  },
+  "languageNotSet": {
+    "message": "Не указано",
+    "description": "Empty-state label for a missing language tag."
+  }
+}

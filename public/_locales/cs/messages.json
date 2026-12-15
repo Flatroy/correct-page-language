@@ -1,0 +1,286 @@
+{
+  "extensionName": {
+    "message": "Oprava jazyka stránky",
+    "description": "Extension name shown in Chrome and the Chrome Web Store."
+  },
+  "extensionDescription": {
+    "message": "Opravuje nesprávná metadata o jazyku stránky, aby služba Chrome Translate použila správný zdrojový jazyk.",
+    "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  },
+  "popupTagline": {
+    "message": "Opravte jazyk stránky používaný službou Chrome Translate.",
+    "description": "Short explanation below the popup title."
+  },
+  "statusActive": {
+    "message": "Aktivní",
+    "description": "Badge shown when a language correction is active."
+  },
+  "statusWatching": {
+    "message": "Žádná oprava",
+    "description": "Badge shown when no language correction is active."
+  },
+  "statusLoading": {
+    "message": "Čtení jazyka stránky…",
+    "description": "Loading message in the popup."
+  },
+  "errorUnsupportedPage": {
+    "message": "Toto rozšíření dokáže zkontrolovat pouze běžné stránky HTTP a HTTPS. Otevřete běžnou webovou stránku a zkuste to znovu.",
+    "description": "Popup error for browser pages and unsupported URLs."
+  },
+  "errorContentScriptUnavailable": {
+    "message": "Skript obsahu stránky není k dispozici. Obnovte stránku a zkuste to znovu.",
+    "description": "Popup error when the content script cannot be reached."
+  },
+  "statusReloadPrompt": {
+    "message": "Hotovo. Pokud Chrome již otevřel výzvu k překladu, znovu načtěte stránku.",
+    "description": "Success message after changing page language state."
+  },
+  "statusSettingsSaved": {
+    "message": "Nastavení uloženo.",
+    "description": "Success message after saving settings."
+  },
+  "errorSettingsSave": {
+    "message": "Nastavení se nepodařilo uložit.",
+    "description": "Error message when settings cannot be saved."
+  },
+  "errorInvalidLanguageTag": {
+    "message": "Vyberte jazyk nebo zadejte platný jazykový kód podle normy BCP 47.",
+    "description": "Validation error for the manual language override."
+  },
+  "buttonDetectAgain": {
+    "message": "Zkontrolovat znovu",
+    "description": "Button that runs language detection again."
+  },
+  "labelDeclared": {
+    "message": "Deklarováno",
+    "description": "Label for the language declared by the page."
+  },
+  "labelCurrentLanguage": {
+    "message": "Aktuální jazyk",
+    "description": "Label for the current HTML lang attribute."
+  },
+  "labelDetected": {
+    "message": "Zjištěno",
+    "description": "Label for the detected page language."
+  },
+  "labelCorrection": {
+    "message": "Oprava",
+    "description": "Label for the active correction decision."
+  },
+  "detectionSummary": {
+    "message": "$1 · $2% · $3",
+    "description": "Detected language summary. $1 is the language label, $2 is the confidence percentage, and $3 is the reliability label."
+  },
+  "detectionReliable": {
+    "message": "spolehlivé",
+    "description": "Reliability label for a confident detection."
+  },
+  "detectionLowConfidence": {
+    "message": "nízká spolehlivost",
+    "description": "Reliability label for a weak detection."
+  },
+  "detectionNoVisibleText": {
+    "message": "Nebylo nalezeno žádné viditelné textové údaje",
+    "description": "Detection state when the page has no usable visible text."
+  },
+  "detectionUndetermined": {
+    "message": "Chrome to nedokázal určit",
+    "description": "Detection state when Chrome cannot determine the language."
+  },
+  "detectionNotRun": {
+    "message": "Detekce ještě nebyla spuštěna",
+    "description": "Detection state before detection starts."
+  },
+  "detectionUnavailable": {
+    "message": "Detekce není k dispozici",
+    "description": "Detection state when detection is unavailable."
+  },
+  "correctionManualOverride": {
+    "message": "Ruční přepsání jazyka: $1",
+    "description": "Correction state for a manual override. $1 is the language label."
+  },
+  "correctionRemembered": {
+    "message": "Zapamatovaná oprava: $1",
+    "description": "Correction state for a remembered correction. $1 is the language label."
+  },
+  "correctionDetected": {
+    "message": "Zjištěná oprava: $1",
+    "description": "Correction state for an automatic correction. $1 is the language label."
+  },
+  "correctionAlreadyCorrect": {
+    "message": "Deklarovaný jazyk již odpovídá stránce",
+    "description": "Correction state when no change is needed."
+  },
+  "correctionExtensionDisabled": {
+    "message": "Rozšíření je deaktivováno",
+    "description": "Correction state when the extension is disabled."
+  },
+  "correctionAutomaticDisabled": {
+    "message": "Automatická detekce je vypnutá",
+    "description": "Correction state when automatic detection is disabled."
+  },
+  "correctionLowConfidence": {
+    "message": "Úroveň spolehlivosti detekce je pod prahovou hodnotou",
+    "description": "Correction state when detection confidence is too low."
+  },
+  "correctionNone": {
+    "message": "Žádná oprava není aktivní",
+    "description": "Correction state when no correction is active."
+  },
+  "labelEnableCorrection": {
+    "message": "Povolit opravu jazyka",
+    "description": "Checkbox label for enabling the extension."
+  },
+  "labelAutomaticDetection": {
+    "message": "Automaticky rozpoznat jazyk stránky",
+    "description": "Checkbox label for automatic detection."
+  },
+  "labelManualOverrideSite": {
+    "message": "Ruční přepsání pro tento web",
+    "description": "Label for the manual site override language selector."
+  },
+  "optionChooseLanguage": {
+    "message": "Vyberte jazyk",
+    "description": "Placeholder option in the language selector."
+  },
+  "labelCustomLanguageTag": {
+    "message": "Vlastní jazyková značka",
+    "description": "Label for the custom BCP 47 language tag field."
+  },
+  "placeholderCustomLanguageTag": {
+    "message": "Příklad: fr, uk, zh-CN",
+    "description": "Placeholder examples for the custom language tag field."
+  },
+  "helpCustomLanguageTag": {
+    "message": "Po vyplnění nahradí hodnotu v rozevíracím seznamu vlastní značka.",
+    "description": "Help text for the custom language tag field."
+  },
+  "buttonSaveOverride": {
+    "message": "Uložit přepsání jazyka",
+    "description": "Button that saves a manual language override."
+  },
+  "buttonUseDetected": {
+    "message": "Použít detekovaný jazyk",
+    "description": "Button that uses the detected language as the manual override."
+  },
+  "buttonClear": {
+    "message": "Vymazat přepsání",
+    "description": "Button that clears the manual override."
+  },
+  "footerLocalDetection": {
+    "message": "Detekce probíhá lokálně v prohlížeči Chrome.",
+    "description": "Privacy note in the popup footer."
+  },
+  "buttonOptions": {
+    "message": "Možnosti",
+    "description": "Button that opens the options page."
+  },
+  "ariaCurrentPageStatus": {
+    "message": "Aktuální stav jazyka stránky",
+    "description": "Accessible label for the popup status section."
+  },
+  "ariaAutomaticSettings": {
+    "message": "Nastavení automatické opravy",
+    "description": "Accessible label for the popup settings section."
+  },
+  "ariaManualOverride": {
+    "message": "Ruční přepsání jazyka",
+    "description": "Accessible label for the popup manual override section."
+  },
+  "optionsTitle": {
+    "message": "Možnosti opravy jazyka stránky",
+    "description": "Options page title and heading."
+  },
+  "optionsIntro": {
+    "message": "Ovládejte automatickou detekci a jazykové opravy uložené pro jednotlivé weby.",
+    "description": "Introduction on the options page."
+  },
+  "optionsLoading": {
+    "message": "Načítání nastavení…",
+    "description": "Loading message on the options page."
+  },
+  "headingGeneral": {
+    "message": "Obecné",
+    "description": "Heading for general settings."
+  },
+  "labelRememberDetected": {
+    "message": "Zapamatujte si spolehlivé automatické opravy pro jednotlivé weby",
+    "description": "Checkbox label for remembering confident automatic corrections."
+  },
+  "labelMinimumConfidence": {
+    "message": "Minimální spolehlivost detekce: $1%",
+    "description": "Label for the confidence threshold. $1 is the percentage number."
+  },
+  "helpMinimumConfidence": {
+    "message": "Vyšší hodnoty snižují počet chybných oprav. Hodnota představuje procento nahlášené detektorem lokalizace prohlížeče Chrome.",
+    "description": "Help text for the confidence threshold."
+  },
+  "headingManualOverrides": {
+    "message": "Ruční přepsání",
+    "description": "Heading for manual site overrides."
+  },
+  "emptyManualOverrides": {
+    "message": "Žádné ruční přepsání. Chcete-li něco přidat, použijte vyskakovací okno rozšíření na daném webu.",
+    "description": "Empty state for manual overrides."
+  },
+  "tableSite": {
+    "message": "Web",
+    "description": "Table header for a site host name."
+  },
+  "tableLanguage": {
+    "message": "Jazyk",
+    "description": "Table header for a language."
+  },
+  "tableUpdated": {
+    "message": "Aktualizováno",
+    "description": "Table header for an update time."
+  },
+  "buttonRemove": {
+    "message": "Odstranit",
+    "description": "Button that removes one saved entry."
+  },
+  "headingRememberedCorrections": {
+    "message": "Zapamatované automatické opravy",
+    "description": "Heading for remembered automatic corrections."
+  },
+  "buttonClearAll": {
+    "message": "Vymazat vše",
+    "description": "Button that clears all remembered corrections."
+  },
+  "emptyRememberedCorrections": {
+    "message": "Zatím se žádné automatické opravy neukládají do paměti.",
+    "description": "Empty state for remembered corrections."
+  },
+  "tableCorrection": {
+    "message": "Oprava",
+    "description": "Table header for a corrected language."
+  },
+  "tableDeclared": {
+    "message": "Deklarováno",
+    "description": "Table header for the declared page language."
+  },
+  "confirmClearRemembered": {
+    "message": "Odstranit všechny uložené automatické opravy jazyka?",
+    "description": "Confirmation before clearing all remembered corrections."
+  },
+  "statusRemovedOverride": {
+    "message": "Bylo odstraněno přepsání pro $1.",
+    "description": "Status after removing a manual override. $1 is the site host name."
+  },
+  "statusRemovedRemembered": {
+    "message": "Odstraněn zapamatovaný jazyk pro $1.",
+    "description": "Status after removing a remembered correction. $1 is the site host name."
+  },
+  "statusClearedRemembered": {
+    "message": "Uložené jazykové opravy byly odstraněny.",
+    "description": "Status after clearing all remembered corrections."
+  },
+  "timestampUnknown": {
+    "message": "Neznámé",
+    "description": "Empty-state label for a missing timestamp."
+  },
+  "languageNotSet": {
+    "message": "Není nastaveno",
+    "description": "Empty-state label for a missing language tag."
+  }
+}

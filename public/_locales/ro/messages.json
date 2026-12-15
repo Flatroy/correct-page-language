@@ -1,0 +1,286 @@
+{
+  "extensionName": {
+    "message": "Corectarea limbii paginii",
+    "description": "Extension name shown in Chrome and the Chrome Web Store."
+  },
+  "extensionDescription": {
+    "message": "Corectează metadatele incorecte privind limba paginii, astfel încât Chrome Translate să utilizeze limba sursă corectă.",
+    "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  },
+  "popupTagline": {
+    "message": "Corectați limba paginii utilizată de Chrome Translate.",
+    "description": "Short explanation below the popup title."
+  },
+  "statusActive": {
+    "message": "Activ",
+    "description": "Badge shown when a language correction is active."
+  },
+  "statusWatching": {
+    "message": "Fără corecturi",
+    "description": "Badge shown when no language correction is active."
+  },
+  "statusLoading": {
+    "message": "Se citește limba paginii…",
+    "description": "Loading message in the popup."
+  },
+  "errorUnsupportedPage": {
+    "message": "Această extensie poate verifica doar pagini HTTP și HTTPS obișnuite. Deschideți o pagină web obișnuită și încercați din nou.",
+    "description": "Popup error for browser pages and unsupported URLs."
+  },
+  "errorContentScriptUnavailable": {
+    "message": "Scriptul de conținut al paginii nu este disponibil. Reîncarcă pagina, apoi încearcă din nou.",
+    "description": "Popup error when the content script cannot be reached."
+  },
+  "statusReloadPrompt": {
+    "message": "Gata. Reîncarcă pagina dacă Chrome a afișat deja fereastra de traducere.",
+    "description": "Success message after changing page language state."
+  },
+  "statusSettingsSaved": {
+    "message": "Setările au fost salvate.",
+    "description": "Success message after saving settings."
+  },
+  "errorSettingsSave": {
+    "message": "Nu s-au putut salva setările.",
+    "description": "Error message when settings cannot be saved."
+  },
+  "errorInvalidLanguageTag": {
+    "message": "Alegeți o limbă sau introduceți o etichetă de limbă BCP 47 validă.",
+    "description": "Validation error for the manual language override."
+  },
+  "buttonDetectAgain": {
+    "message": "Detectează din nou",
+    "description": "Button that runs language detection again."
+  },
+  "labelDeclared": {
+    "message": "Declarate",
+    "description": "Label for the language declared by the page."
+  },
+  "labelCurrentLanguage": {
+    "message": "Limba curentă",
+    "description": "Label for the current HTML lang attribute."
+  },
+  "labelDetected": {
+    "message": "Detectat",
+    "description": "Label for the detected page language."
+  },
+  "labelCorrection": {
+    "message": "Corectare",
+    "description": "Label for the active correction decision."
+  },
+  "detectionSummary": {
+    "message": "$1 · $2% · $3",
+    "description": "Detected language summary. $1 is the language label, $2 is the confidence percentage, and $3 is the reliability label."
+  },
+  "detectionReliable": {
+    "message": "fiabil",
+    "description": "Reliability label for a confident detection."
+  },
+  "detectionLowConfidence": {
+    "message": "încredere scăzută",
+    "description": "Reliability label for a weak detection."
+  },
+  "detectionNoVisibleText": {
+    "message": "Nu s-a găsit niciun text vizibil",
+    "description": "Detection state when the page has no usable visible text."
+  },
+  "detectionUndetermined": {
+    "message": "Chrome nu a putut determina acest lucru",
+    "description": "Detection state when Chrome cannot determine the language."
+  },
+  "detectionNotRun": {
+    "message": "Detectarea nu a fost încă efectuată",
+    "description": "Detection state before detection starts."
+  },
+  "detectionUnavailable": {
+    "message": "Detectarea nu este disponibilă",
+    "description": "Detection state when detection is unavailable."
+  },
+  "correctionManualOverride": {
+    "message": "Suprascriere manuală a limbii: $1",
+    "description": "Correction state for a manual override. $1 is the language label."
+  },
+  "correctionRemembered": {
+    "message": "Corecție memorată: $1",
+    "description": "Correction state for a remembered correction. $1 is the language label."
+  },
+  "correctionDetected": {
+    "message": "Corecție detectată: $1",
+    "description": "Correction state for an automatic correction. $1 is the language label."
+  },
+  "correctionAlreadyCorrect": {
+    "message": "Limba declarată corespunde deja cu cea a paginii",
+    "description": "Correction state when no change is needed."
+  },
+  "correctionExtensionDisabled": {
+    "message": "Extensia este dezactivată",
+    "description": "Correction state when the extension is disabled."
+  },
+  "correctionAutomaticDisabled": {
+    "message": "Detectarea automată este dezactivată",
+    "description": "Correction state when automatic detection is disabled."
+  },
+  "correctionLowConfidence": {
+    "message": "Nivelul de încredere al detectării este sub pragul stabilit",
+    "description": "Correction state when detection confidence is too low."
+  },
+  "correctionNone": {
+    "message": "Nu este activă nicio corectare",
+    "description": "Correction state when no correction is active."
+  },
+  "labelEnableCorrection": {
+    "message": "Activați corectarea limbii",
+    "description": "Checkbox label for enabling the extension."
+  },
+  "labelAutomaticDetection": {
+    "message": "Detectează automat limba paginii",
+    "description": "Checkbox label for automatic detection."
+  },
+  "labelManualOverrideSite": {
+    "message": "Suprascriere manuală pentru acest site",
+    "description": "Label for the manual site override language selector."
+  },
+  "optionChooseLanguage": {
+    "message": "Alegeți o limbă",
+    "description": "Placeholder option in the language selector."
+  },
+  "labelCustomLanguageTag": {
+    "message": "Etichetă de limbă personalizată",
+    "description": "Label for the custom BCP 47 language tag field."
+  },
+  "placeholderCustomLanguageTag": {
+    "message": "Exemplu: fr, uk, zh-CN",
+    "description": "Placeholder examples for the custom language tag field."
+  },
+  "helpCustomLanguageTag": {
+    "message": "O etichetă personalizată înlocuiește valoarea selectată atunci când este completată.",
+    "description": "Help text for the custom language tag field."
+  },
+  "buttonSaveOverride": {
+    "message": "Salvați suprascrierea limbii",
+    "description": "Button that saves a manual language override."
+  },
+  "buttonUseDetected": {
+    "message": "Utilizați limba detectată",
+    "description": "Button that uses the detected language as the manual override."
+  },
+  "buttonClear": {
+    "message": "Ștergeți suprascrierea",
+    "description": "Button that clears the manual override."
+  },
+  "footerLocalDetection": {
+    "message": "Detectarea se efectuează local, în Chrome.",
+    "description": "Privacy note in the popup footer."
+  },
+  "buttonOptions": {
+    "message": "Opțiuni",
+    "description": "Button that opens the options page."
+  },
+  "ariaCurrentPageStatus": {
+    "message": "Starea actuală a limbii paginii",
+    "description": "Accessible label for the popup status section."
+  },
+  "ariaAutomaticSettings": {
+    "message": "Setări de corectare automată",
+    "description": "Accessible label for the popup settings section."
+  },
+  "ariaManualOverride": {
+    "message": "Suprascrierea manuală a limbii",
+    "description": "Accessible label for the popup manual override section."
+  },
+  "optionsTitle": {
+    "message": "Opțiuni de corectare a limbii paginii",
+    "description": "Options page title and heading."
+  },
+  "optionsIntro": {
+    "message": "Controlați detectarea automată și corecțiile de limbă stocate pentru fiecare site.",
+    "description": "Introduction on the options page."
+  },
+  "optionsLoading": {
+    "message": "Se încarcă setările…",
+    "description": "Loading message on the options page."
+  },
+  "headingGeneral": {
+    "message": "Generalități",
+    "description": "Heading for general settings."
+  },
+  "labelRememberDetected": {
+    "message": "Rețineți corecțiile automate fiabile pentru fiecare site în parte",
+    "description": "Checkbox label for remembering confident automatic corrections."
+  },
+  "labelMinimumConfidence": {
+    "message": "Nivel minim de încredere în detectare: $1%",
+    "description": "Label for the confidence threshold. $1 is the percentage number."
+  },
+  "helpMinimumConfidence": {
+    "message": "Valorile mai mari reduc numărul de corecții eronate. Valoarea reprezintă procentajul raportat de detectorul de localizare al Chrome.",
+    "description": "Help text for the confidence threshold."
+  },
+  "headingManualOverrides": {
+    "message": "Suprascrieri manuale",
+    "description": "Heading for manual site overrides."
+  },
+  "emptyManualOverrides": {
+    "message": "Nu se acceptă modificări manuale. Utilizați fereastra pop-up a extensiei pe un site pentru a adăuga una.",
+    "description": "Empty state for manual overrides."
+  },
+  "tableSite": {
+    "message": "Site",
+    "description": "Table header for a site host name."
+  },
+  "tableLanguage": {
+    "message": "Limba",
+    "description": "Table header for a language."
+  },
+  "tableUpdated": {
+    "message": "Actualizat",
+    "description": "Table header for an update time."
+  },
+  "buttonRemove": {
+    "message": "Eliminați",
+    "description": "Button that removes one saved entry."
+  },
+  "headingRememberedCorrections": {
+    "message": "Corecții automate memorate",
+    "description": "Heading for remembered automatic corrections."
+  },
+  "buttonClearAll": {
+    "message": "Ștergeți tot",
+    "description": "Button that clears all remembered corrections."
+  },
+  "emptyRememberedCorrections": {
+    "message": "Deocamdată nu se memorează nicio corecție automată.",
+    "description": "Empty state for remembered corrections."
+  },
+  "tableCorrection": {
+    "message": "Corectare",
+    "description": "Table header for a corrected language."
+  },
+  "tableDeclared": {
+    "message": "Declarate",
+    "description": "Table header for the declared page language."
+  },
+  "confirmClearRemembered": {
+    "message": "Să ștergeți toate corecțiile automate de limbă memorate?",
+    "description": "Confirmation before clearing all remembered corrections."
+  },
+  "statusRemovedOverride": {
+    "message": "S-a eliminat suprascrierea pentru $1.",
+    "description": "Status after removing a manual override. $1 is the site host name."
+  },
+  "statusRemovedRemembered": {
+    "message": "S-a eliminat limba memorată pentru $1.",
+    "description": "Status after removing a remembered correction. $1 is the site host name."
+  },
+  "statusClearedRemembered": {
+    "message": "Corecțiile de limbă memorate au fost eliminate.",
+    "description": "Status after clearing all remembered corrections."
+  },
+  "timestampUnknown": {
+    "message": "Necunoscut",
+    "description": "Empty-state label for a missing timestamp."
+  },
+  "languageNotSet": {
+    "message": "Nu este setat",
+    "description": "Empty-state label for a missing language tag."
+  }
+}

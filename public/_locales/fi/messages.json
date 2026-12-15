@@ -1,0 +1,286 @@
+{
+  "extensionName": {
+    "message": "Sivun kielen korjaus",
+    "description": "Extension name shown in Chrome and the Chrome Web Store."
+  },
+  "extensionDescription": {
+    "message": "Korjaa virheelliset sivun kielitiedot, jotta Chrome Translate käyttää oikeaa lähdekieltä.",
+    "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  },
+  "popupTagline": {
+    "message": "Korjaa Chrome Translate -palvelun käyttämä sivun kieli.",
+    "description": "Short explanation below the popup title."
+  },
+  "statusActive": {
+    "message": "Aktiivinen",
+    "description": "Badge shown when a language correction is active."
+  },
+  "statusWatching": {
+    "message": "Ei korjausta",
+    "description": "Badge shown when no language correction is active."
+  },
+  "statusLoading": {
+    "message": "Luetaan sivun kieltä…",
+    "description": "Loading message in the popup."
+  },
+  "errorUnsupportedPage": {
+    "message": "Tämä laajennus voi tarkistaa vain tavallisia HTTP- ja HTTPS-sivuja. Avaa tavallinen verkkosivu ja yritä uudelleen.",
+    "description": "Popup error for browser pages and unsupported URLs."
+  },
+  "errorContentScriptUnavailable": {
+    "message": "Sivun sisältöscriptiä ei ole käytettävissä. Lataa sivu uudelleen ja yritä sitten uudelleen.",
+    "description": "Popup error when the content script cannot be reached."
+  },
+  "statusReloadPrompt": {
+    "message": "Valmis. Lataa sivu uudelleen, jos Chrome on jo avannut käännöspyynnön.",
+    "description": "Success message after changing page language state."
+  },
+  "statusSettingsSaved": {
+    "message": "Asetukset on tallennettu.",
+    "description": "Success message after saving settings."
+  },
+  "errorSettingsSave": {
+    "message": "Asetuksia ei voitu tallentaa.",
+    "description": "Error message when settings cannot be saved."
+  },
+  "errorInvalidLanguageTag": {
+    "message": "Valitse kieli tai kirjoita kelvollinen BCP 47 -kielitunniste.",
+    "description": "Validation error for the manual language override."
+  },
+  "buttonDetectAgain": {
+    "message": "Tunnista uudelleen",
+    "description": "Button that runs language detection again."
+  },
+  "labelDeclared": {
+    "message": "Ilmoitettu",
+    "description": "Label for the language declared by the page."
+  },
+  "labelCurrentLanguage": {
+    "message": "Nykyinen kieli",
+    "description": "Label for the current HTML lang attribute."
+  },
+  "labelDetected": {
+    "message": "Havaittu",
+    "description": "Label for the detected page language."
+  },
+  "labelCorrection": {
+    "message": "Korjaus",
+    "description": "Label for the active correction decision."
+  },
+  "detectionSummary": {
+    "message": "$1 · $2% · $3",
+    "description": "Detected language summary. $1 is the language label, $2 is the confidence percentage, and $3 is the reliability label."
+  },
+  "detectionReliable": {
+    "message": "luotettava",
+    "description": "Reliability label for a confident detection."
+  },
+  "detectionLowConfidence": {
+    "message": "matala luotettavuus",
+    "description": "Reliability label for a weak detection."
+  },
+  "detectionNoVisibleText": {
+    "message": "Näkyvää tekstiä ei löytynyt",
+    "description": "Detection state when the page has no usable visible text."
+  },
+  "detectionUndetermined": {
+    "message": "Chrome ei pystynyt määrittämään sitä",
+    "description": "Detection state when Chrome cannot determine the language."
+  },
+  "detectionNotRun": {
+    "message": "Tunnistusta ei ole vielä suoritettu",
+    "description": "Detection state before detection starts."
+  },
+  "detectionUnavailable": {
+    "message": "Tunnistusta ei ole käytettävissä",
+    "description": "Detection state when detection is unavailable."
+  },
+  "correctionManualOverride": {
+    "message": "Kielen manuaalinen ohitus: $1",
+    "description": "Correction state for a manual override. $1 is the language label."
+  },
+  "correctionRemembered": {
+    "message": "Tallennettu korjaus: $1",
+    "description": "Correction state for a remembered correction. $1 is the language label."
+  },
+  "correctionDetected": {
+    "message": "Havaittu korjaus: $1",
+    "description": "Correction state for an automatic correction. $1 is the language label."
+  },
+  "correctionAlreadyCorrect": {
+    "message": "Ilmoitettu kieli vastaa jo sivun kieltä",
+    "description": "Correction state when no change is needed."
+  },
+  "correctionExtensionDisabled": {
+    "message": "Laajennus on pois käytöstä",
+    "description": "Correction state when the extension is disabled."
+  },
+  "correctionAutomaticDisabled": {
+    "message": "Automaattinen tunnistus on pois käytöstä",
+    "description": "Correction state when automatic detection is disabled."
+  },
+  "correctionLowConfidence": {
+    "message": "Tunnistuksen luotettavuus on alle kynnysarvon",
+    "description": "Correction state when detection confidence is too low."
+  },
+  "correctionNone": {
+    "message": "Korjauksia ei ole käytössä",
+    "description": "Correction state when no correction is active."
+  },
+  "labelEnableCorrection": {
+    "message": "Ota kielikorjaus käyttöön",
+    "description": "Checkbox label for enabling the extension."
+  },
+  "labelAutomaticDetection": {
+    "message": "Tunnista sivun kieli automaattisesti",
+    "description": "Checkbox label for automatic detection."
+  },
+  "labelManualOverrideSite": {
+    "message": "Manuaalinen ohitus tälle sivustolle",
+    "description": "Label for the manual site override language selector."
+  },
+  "optionChooseLanguage": {
+    "message": "Valitse kieli",
+    "description": "Placeholder option in the language selector."
+  },
+  "labelCustomLanguageTag": {
+    "message": "Mukautettu kielitunniste",
+    "description": "Label for the custom BCP 47 language tag field."
+  },
+  "placeholderCustomLanguageTag": {
+    "message": "Esimerkki: fr, uk, zh-CN",
+    "description": "Placeholder examples for the custom language tag field."
+  },
+  "helpCustomLanguageTag": {
+    "message": "Määritetty tunniste korvaa valintakentän arvon, kun se täytetään.",
+    "description": "Help text for the custom language tag field."
+  },
+  "buttonSaveOverride": {
+    "message": "Tallenna kielen ohitus",
+    "description": "Button that saves a manual language override."
+  },
+  "buttonUseDetected": {
+    "message": "Käytä tunnistettua kieltä",
+    "description": "Button that uses the detected language as the manual override."
+  },
+  "buttonClear": {
+    "message": "Tyhjennä ohitus",
+    "description": "Button that clears the manual override."
+  },
+  "footerLocalDetection": {
+    "message": "Tunnistus tapahtuu paikallisesti Chromessa.",
+    "description": "Privacy note in the popup footer."
+  },
+  "buttonOptions": {
+    "message": "Asetukset",
+    "description": "Button that opens the options page."
+  },
+  "ariaCurrentPageStatus": {
+    "message": "Nykyisen sivun kielitiedot",
+    "description": "Accessible label for the popup status section."
+  },
+  "ariaAutomaticSettings": {
+    "message": "Automaattisen korjauksen asetukset",
+    "description": "Accessible label for the popup settings section."
+  },
+  "ariaManualOverride": {
+    "message": "Kielen manuaalinen ohitus",
+    "description": "Accessible label for the popup manual override section."
+  },
+  "optionsTitle": {
+    "message": "Sivun kielen korjausasetukset",
+    "description": "Options page title and heading."
+  },
+  "optionsIntro": {
+    "message": "Hallitse automaattista tunnistusta ja kullekin sivustolle tallennettuja kielikorjauksia.",
+    "description": "Introduction on the options page."
+  },
+  "optionsLoading": {
+    "message": "Asetuksia ladataan…",
+    "description": "Loading message on the options page."
+  },
+  "headingGeneral": {
+    "message": "Yleistä",
+    "description": "Heading for general settings."
+  },
+  "labelRememberDetected": {
+    "message": "Muista luotettavat automaattiset korjaukset sivustokohtaisesti",
+    "description": "Checkbox label for remembering confident automatic corrections."
+  },
+  "labelMinimumConfidence": {
+    "message": "Tunnistuksen vähimmäisvarmuus: $1%",
+    "description": "Label for the confidence threshold. $1 is the percentage number."
+  },
+  "helpMinimumConfidence": {
+    "message": "Suuremmat arvot vähentävät virheellisiä korjauksia. Arvo on prosenttiosuus, jonka Chromen paikallinen tunnistin ilmoittaa.",
+    "description": "Help text for the confidence threshold."
+  },
+  "headingManualOverrides": {
+    "message": "Manuaaliset ohitukset",
+    "description": "Heading for manual site overrides."
+  },
+  "emptyManualOverrides": {
+    "message": "Manuaalisia ohituksia ei ole. Lisää ohitus käyttämällä laajennuksen ponnahdusikkunaa sivustolla.",
+    "description": "Empty state for manual overrides."
+  },
+  "tableSite": {
+    "message": "Sivusto",
+    "description": "Table header for a site host name."
+  },
+  "tableLanguage": {
+    "message": "Kieli",
+    "description": "Table header for a language."
+  },
+  "tableUpdated": {
+    "message": "Päivitetty",
+    "description": "Table header for an update time."
+  },
+  "buttonRemove": {
+    "message": "Poista",
+    "description": "Button that removes one saved entry."
+  },
+  "headingRememberedCorrections": {
+    "message": "Tallennetut automaattiset korjaukset",
+    "description": "Heading for remembered automatic corrections."
+  },
+  "buttonClearAll": {
+    "message": "Tyhjennä kaikki",
+    "description": "Button that clears all remembered corrections."
+  },
+  "emptyRememberedCorrections": {
+    "message": "Automaattisia korjauksia ei vielä tallenneta muistiin.",
+    "description": "Empty state for remembered corrections."
+  },
+  "tableCorrection": {
+    "message": "Korjaus",
+    "description": "Table header for a corrected language."
+  },
+  "tableDeclared": {
+    "message": "Ilmoitettu",
+    "description": "Table header for the declared page language."
+  },
+  "confirmClearRemembered": {
+    "message": "Poistetaanko kaikki tallennetut automaattiset kielikorjaukset?",
+    "description": "Confirmation before clearing all remembered corrections."
+  },
+  "statusRemovedOverride": {
+    "message": "Poistettu $1:n ohitus.",
+    "description": "Status after removing a manual override. $1 is the site host name."
+  },
+  "statusRemovedRemembered": {
+    "message": "$1:n tallennettu kieli on poistettu.",
+    "description": "Status after removing a remembered correction. $1 is the site host name."
+  },
+  "statusClearedRemembered": {
+    "message": "Tallennetut kielikorjaukset on poistettu.",
+    "description": "Status after clearing all remembered corrections."
+  },
+  "timestampUnknown": {
+    "message": "Tuntematon",
+    "description": "Empty-state label for a missing timestamp."
+  },
+  "languageNotSet": {
+    "message": "Ei määritetty",
+    "description": "Empty-state label for a missing language tag."
+  }
+}

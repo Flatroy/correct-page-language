@@ -1,7 +1,7 @@
 {
   "name": "correct-page-language",
   "displayName": "Correct Page Language",
-  "version": "0.1.0",
+  "version": "0.2.1",
   "description": "Detects the real language of a page and corrects its HTML lang attribute for Chrome Translate.",
   "private": true,
   "type": "module",
